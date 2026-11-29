@@ -129,6 +129,7 @@ const data: PrivateDemoData = {
     visits: [],
 };
 
+console.log("db part...")
 const col = await collected_data_collection();
 
 if (!(await col.findOne({ name: data.name }))) {

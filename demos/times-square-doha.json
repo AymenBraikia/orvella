@@ -1,0 +1,557 @@
+{
+    "slug": "times-square-doha",
+    "locale": "en",
+    "name": "Times Square Doha",
+    "label": "Private demo · Prepared for Times Square Doha · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for Times Square Doha. Payments are in test mode; no real payment is taken.",
+    "description": "Times Square Doha: pre-owned luxury watches. Rolex, Omega, Tudor, Panerai and Jaeger-LeCoultre.",
+    "logo": {
+        "src": "/demos/times-square-doha/logo.png",
+        "width": 440,
+        "height": 352
+    },
+    "logo_icon": {
+        "src": "/demos/times-square-doha/logo-icon.png",
+        "width": 192,
+        "height": 153
+    },
+    "favicon": "/demos/times-square-doha/favicon.png",
+    "hero": {
+        "title": "TIMES SQUARE DOHA",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/demos/times-square-doha/hero-poster.jpg",
+        "desktop_image": "/demos/times-square-doha/hero-desktop.jpg"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/times-square-doha/watch-2.jpg"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/times-square-doha/watch-1.jpg"
+            },
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/times-square-doha/watch-8.jpg"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/times-square-doha/watch-3.jpg"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/times-square-doha/watch-5.jpg"
+            }
+        ]
+    },
+    "trade_image": "/demos/times-square-doha/trade.jpg",
+    "banner": {
+        "light": "/demos/times-square-doha/banner-light.jpg",
+        "dark": "/demos/times-square-doha/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "Times Square Doha is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Omega, Tudor, Panerai and Jaeger-LeCoultre, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-cosmograph-daytona-116523",
+            "brand": "rolex",
+            "model": "Cosmograph Daytona",
+            "price": 99999,
+            "description": "Rolex Cosmograph Daytona in steel & gold, 2013. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-1.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/1-2.jpg"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "116523",
+                "year": 2013,
+                "movement": "Automatic",
+                "caseMaterial": "Steel & Gold",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-116300",
+            "brand": "rolex",
+            "model": "Datejust 41",
+            "price": 99999,
+            "description": "Rolex Datejust 41 mm, 2019. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-2.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/2-2.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "116300",
+                "year": 2019,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-explorer-214270",
+            "brand": "rolex",
+            "model": "Explorer",
+            "price": 99999,
+            "description": "Rolex Explorer 39 mm, 2020. Watch only.",
+            "images": [
+                "/demos/times-square-doha/watch-3.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/3-2.jpg"
+            ],
+            "collection": "gmt",
+            "details": {
+                "reference": "214270",
+                "year": 2020,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 39,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-oyster-perpetual-114300",
+            "brand": "rolex",
+            "model": "Oyster Perpetual 39",
+            "price": 99999,
+            "description": "Rolex Oyster Perpetual 39 mm, 2016. Full set with box and warranty card. Unworn.",
+            "images": [
+                "/demos/times-square-doha/watch-4.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/4-2.jpg",
+                "demo_assets/TimesSquareDoha/.web/4-3.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "114300",
+                "year": 2016,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 39,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "New",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-yacht-master-ii-116680",
+            "brand": "rolex",
+            "model": "Yacht-Master II",
+            "price": 99999,
+            "description": "Rolex Yacht-Master II 44 mm with a white dial, 2013. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-5.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/5-2.jpg",
+                "demo_assets/TimesSquareDoha/.web/5-3.jpg"
+            ],
+            "collection": "sport",
+            "dial": "White",
+            "details": {
+                "reference": "116680",
+                "year": 2013,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 44,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-speedmaster-moonwatch-6",
+            "brand": "omega",
+            "model": "Speedmaster Moonwatch",
+            "price": 99999,
+            "description": "Omega Speedmaster Moonwatch 42 mm, 2022. Full set with box and warranty card. With see-through caseback.",
+            "images": [
+                "/demos/times-square-doha/watch-6.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/6-2.jpg"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 42,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "tudor-black-bay-chronograph-7",
+            "brand": "tudor",
+            "model": "Black Bay Chronograph “Panda”",
+            "price": 99999,
+            "description": "Tudor Black Bay Chronograph with a black dial, 2021. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-7.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/7-2.jpg"
+            ],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "year": 2021,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "panerai-luminor-gmt-pam",
+            "brand": "panerai",
+            "model": "Luminor GMT",
+            "price": 99999,
+            "description": "Panerai Luminor GMT 42 mm, 2019. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-8.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/8-2.jpg"
+            ],
+            "collection": "diver",
+            "details": {
+                "reference": "PAM",
+                "year": 2019,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 42,
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 300,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "panerai-gmt-pam",
+            "brand": "panerai",
+            "model": "GMT",
+            "price": 99999,
+            "description": "Panerai GMT 45 mm in titanium, 2019. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-9.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/9-2.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "PAM",
+                "year": 2019,
+                "movement": "Automatic",
+                "caseMaterial": "Titanium",
+                "caseDiameterMm": 45,
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-yacht-master-116622",
+            "brand": "rolex",
+            "model": "Yacht-Master 40",
+            "price": 99999,
+            "description": "Rolex Yacht-Master 40 mm, 2019. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-10.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/10-2.jpg"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "116622",
+                "year": 2019,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-116710blnr",
+            "brand": "rolex",
+            "model": "GMT-Master II “Batman”",
+            "price": 99999,
+            "description": "Rolex GMT-Master II, 2017. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-11.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/11-2.jpg"
+            ],
+            "collection": "gmt",
+            "details": {
+                "reference": "116710BLNR",
+                "year": 2017,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-sea-dweller-deepsea-116660",
+            "brand": "rolex",
+            "model": "Sea-Dweller Deepsea",
+            "price": 99999,
+            "description": "Rolex Sea-Dweller Deepsea 44 mm, 2012. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-12.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/12-2.jpg"
+            ],
+            "collection": "diver",
+            "details": {
+                "reference": "116660",
+                "year": 2012,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 44,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 300,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "tudor-black-bay-chronograph-13",
+            "brand": "tudor",
+            "model": "Black Bay Chronograph “Panda”",
+            "price": 99999,
+            "description": "Tudor Black Bay Chronograph with a black dial, 2022. Full set with box and warranty card. Unworn.",
+            "images": [
+                "/demos/times-square-doha/watch-13.jpg"
+            ],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "New",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-seamaster-diver-300m-no-time-to-die-14",
+            "brand": "omega",
+            "model": "Seamaster Diver 300M \"No Time To Die\" “No Time To Die”",
+            "price": 99999,
+            "description": "Omega Seamaster Diver 300M \"No Time To Die\" 42 mm in titanium, 2022. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-14.jpg"
+            ],
+            "collection": "diver",
+            "details": {
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Titanium",
+                "caseDiameterMm": 42,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 300,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "jaeger-lecoultre-polaris-15",
+            "brand": "jaeger-lecoultre",
+            "model": "Polaris",
+            "price": 99999,
+            "description": "Jaeger-LeCoultre Polaris 41 mm, 2022. Full set with box and warranty card.",
+            "images": [
+                "/demos/times-square-doha/watch-15.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/15-2.jpg",
+                "demo_assets/TimesSquareDoha/.web/15-3.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-submariner-date-126610ln",
+            "brand": "rolex",
+            "model": "Submariner Date",
+            "price": 99999,
+            "description": "Rolex Submariner Date 41 mm, 2022. Full set with box and warranty card. Unworn.",
+            "images": [
+                "/demos/times-square-doha/watch-16.jpg"
+            ],
+            "collection": "diver",
+            "details": {
+                "reference": "126610LN",
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 300,
+                "condition": "New",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-126334",
+            "brand": "rolex",
+            "model": "Datejust 41",
+            "price": 99999,
+            "description": "Rolex Datejust 41 mm, 2022. Full set with box and warranty card. Unworn.",
+            "images": [
+                "/demos/times-square-doha/watch-17.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "126334",
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "New",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-126334-18",
+            "brand": "rolex",
+            "model": "Datejust 41",
+            "price": 99999,
+            "description": "Rolex Datejust 41 mm, 2022. Full set with box and warranty card. Unworn.",
+            "images": [
+                "/demos/times-square-doha/watch-18.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/TimesSquareDoha/.web/18-2.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "126334",
+                "year": 2022,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "New",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        }
+    ]
+}

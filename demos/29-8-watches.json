@@ -1,0 +1,713 @@
+{
+    "slug": "29-8-watches",
+    "locale": "en",
+    "name": "29.8 Watches",
+    "label": "Private demo · Prepared for 29.8 Watches · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for 29.8 Watches. Payments are in test mode; no real payment is taken.",
+    "description": "29.8 Watches: pre-owned luxury watches. Rolex, Patek Philippe, Breguet, Cartier, Vacheron Constantin and Audemars Piguet.",
+    "logo": {
+        "src": "/demos/29-8-watches/logo.png",
+        "width": 440,
+        "height": 449
+    },
+    "logo_icon": {
+        "src": "/demos/29-8-watches/logo-icon.png",
+        "width": 192,
+        "height": 196
+    },
+    "favicon": "/demos/29-8-watches/favicon.png",
+    "hero": {
+        "title": "29.8 WATCHES",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/demos/29-8-watches/hero-poster.jpg",
+        "desktop_image": "/demos/29-8-watches/hero-desktop.jpg"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/29-8-watches/watch-1.jpg"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/29-8-watches/watch-6.jpg"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/29-8-watches/watch-21.jpg"
+            }
+        ]
+    },
+    "trade_image": "/demos/29-8-watches/trade.jpg",
+    "banner": {
+        "light": "/demos/29-8-watches/banner-light.jpg",
+        "dark": "/demos/29-8-watches/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "29.8 Watches is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Patek Philippe, Breguet, Cartier, Vacheron Constantin and Audemars Piguet, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-day-date-1803",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "When it comes to vintage day-dates, it’s often the dial that makes all the difference. This Rolex ref. 1803 is a perfect example, featuring an exceptionally rare, factory-original matte lemon yellow dial, affectionately known among collectors as “limoncello.”. A colour that inevitably brings to mind the amalfi coast, its lemons and the unmistakable warmth of southern italy. Beyond its unusual shade, the numbered minute track with quarter markings adds another layer of interest to an already uncommon configuration. Equally impressive is the overall condition. a sharp case, beautifully defined fluted bezel and remarkably well-preserved president bracelet make this example particularly appealing. A rare dial, outstanding preservation and just the right touch of italian character. Watch only.",
+            "images": ["/demos/29-8-watches/watch-1.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/1-2.jpg", "demo_assets/29.8_watches/.web/1-3.jpg", "demo_assets/29.8_watches/.web/1-4.jpg", "demo_assets/29.8_watches/.web/1-5.jpg", "demo_assets/29.8_watches/.web/1-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1803",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "President bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "patek-philippe-watch-3633",
+            "brand": "patek philippe",
+            "model": "Watch",
+            "price": 99999,
+            "description": "The first series is also the rarest expression of the reference, produced in extremely limited numbers. Looking at the 3633, the connection feels almost inevitable. Watch only.",
+            "images": ["/demos/29-8-watches/watch-2.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/2-2.jpg", "demo_assets/29.8_watches/.web/2-3.jpg", "demo_assets/29.8_watches/.web/2-4.jpg", "demo_assets/29.8_watches/.web/2-5.jpg", "demo_assets/29.8_watches/.web/2-6.jpg"],
+            "collection": "classic",
+            "dial": "Black",
+            "details": {
+                "reference": "3633",
+                "movement": "Manual",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "breguet-watch-3290",
+            "brand": "breguet",
+            "model": "Watch",
+            "price": 99999,
+            "description": "1 november 1994. a date handwritten on the original guarantee, more than three decades ago. The reference 3290 carries something of an earlier era into the 1990s. white enamel, applied Breguet numerals and slender blued hands recall the intimacy of a pocket watch. up close, the numerals become small sculptures, catching the light above the enamel. Turn it over and the protective sticker remains on the caseback. presented in like-new condition, alongside its original guarantee, it has the air of an object carefully kept for a special occasion. Watch only.",
+            "images": ["/demos/29-8-watches/watch-3.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/3-2.jpg", "demo_assets/29.8_watches/.web/3-3.jpg", "demo_assets/29.8_watches/.web/3-4.jpg", "demo_assets/29.8_watches/.web/3-5.jpg", "demo_assets/29.8_watches/.web/3-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "3290",
+                "year": 1994,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "patek-philippe-watch-3445",
+            "brand": "patek philippe",
+            "model": "Watch",
+            "price": 50,
+            "description": "This particular example dates to 1964, placing it among the early production of the reference, and is cased in 18k white gold, a considerably less common configuration than its yellow-gold counterpart. Its Patek Philippe extract from the archives confirms its production in 1964 and subsequent sale on april 2nd of the same year. The case has survived with remarkably strong proportions, sharp faceted lugs and a beautifully visible hallmark, while the silvered dial remains exceptionally clean, giving the watch the almost monochromatic appearance that makes the white-gold 3445 so distinctive. And somehow, the market still seems to overlook it. Watch only.",
+            "images": ["/demos/29-8-watches/watch-4.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/4-2.jpg", "demo_assets/29.8_watches/.web/4-3.jpg", "demo_assets/29.8_watches/.web/4-4.jpg", "demo_assets/29.8_watches/.web/4-5.jpg", "demo_assets/29.8_watches/.web/4-6.jpg"],
+            "collection": "classic",
+            "dial": "Silver",
+            "details": {
+                "reference": "3445",
+                "year": 1961,
+                "movement": "Automatic",
+                "caseMaterial": "18k White Gold",
+                "caseDiameterMm": 35,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-different",
+            "brand": "rolex",
+            "model": "Day-Date 36",
+            "price": 99999,
+            "description": "Look closer, and they tell the story of how the model evolved. During the early 1960s, Rolex often overlapped different dials, hands and luminous configurations. that is exactly why two watches with the same reference can look surprisingly different. Even the small “swiss” signature at 6 tells part of the story. soon after, as tritium became standard, the familiar “t swiss t” began to appear. And that is why, in vintage Rolex, the reference number is only the beginning. Which detail do you think defines the better early 1803?. Watch only.",
+            "images": ["/demos/29-8-watches/watch-5.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/5-2.jpg", "demo_assets/29.8_watches/.web/5-3.jpg", "demo_assets/29.8_watches/.web/5-4.jpg", "demo_assets/29.8_watches/.web/5-5.jpg", "demo_assets/29.8_watches/.web/5-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "DIFFERENT",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 36,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-cosmograph-daytona-16523",
+            "brand": "rolex",
+            "model": "Cosmograph Daytona",
+            "price": 99999,
+            "description": "But what really sets this one apart is the condition. The black dial is exceptionally deep and glossy, almost enamel-like. under the light, the gilt printing seems to float above the surface, framed by champagne registers and the unmistakable red Daytona signature. Years in the cold of germany have given it a beautiful warm patina, particularly visible on the bracelet, richer and softer than freshly polished yellow gold, and incredibly attractive against the steel and black dial. A late zenith Daytona preserved exactly the way we like to find them. Watch only.",
+            "images": ["/demos/29-8-watches/watch-6.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/6-2.jpg", "demo_assets/29.8_watches/.web/6-3.jpg", "demo_assets/29.8_watches/.web/6-4.jpg", "demo_assets/29.8_watches/.web/6-5.jpg", "demo_assets/29.8_watches/.web/6-6.jpg"],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "reference": "16523",
+                "year": 1999,
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-5",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "What makes this example special is not one detail, but the combination. Instead of the president we normally associate with the day-date, this example is fitted with a rare riveted Oyster bracelet, giving one of Rolex’s most elegant watches an unexpectedly strong, almost sporty presence. The result feels very much of its era, a time when the day-date was still evolving into the icon we know today. A day-date for those who already know the day-date. Watch only.",
+            "images": ["/demos/29-8-watches/watch-7.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/7-2.jpg", "demo_assets/29.8_watches/.web/7-3.jpg", "demo_assets/29.8_watches/.web/7-4.jpg"],
+            "collection": "classic",
+            "dial": "Silver",
+            "details": {
+                "reference": "1803/5",
+                "movement": "Automatic",
+                "caseMaterial": "18k Rose Gold",
+                "braceletMaterial": "President bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-8",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "This early Rolex day-date ref. 1803 belongs to that short transitional chapter before the familiar t swiss t signature became standard. Even the discreet single external hallmark remains visible, another small detail consistent with the early case construction. The warm oxidation of the 18k gold has been left exactly where time placed it. Coming from its first owner, a successful italian engineer, the watch spent most of its life away from the market, carefully preserved rather than restored. A day-date from the brief moment before the t. Watch only.",
+            "images": ["/demos/29-8-watches/watch-8.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/8-2.jpg", "demo_assets/29.8_watches/.web/8-3.jpg", "demo_assets/29.8_watches/.web/8-4.jpg", "demo_assets/29.8_watches/.web/8-5.jpg", "demo_assets/29.8_watches/.web/8-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1803",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-datejust-1601-8",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "According to its provenance, the watch was specially requested in this configuration by an influential tokyo businessman, a remarkably restrained specification for what was, at the time, already an expensive and highly exclusive Rolex. The dial remains beautifully preserved, while the case retains strong proportions, sharp definition and clearly visible hallmarks. Watch only.",
+            "images": ["/demos/29-8-watches/watch-9.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/9-2.jpg", "demo_assets/29.8_watches/.web/9-3.jpg", "demo_assets/29.8_watches/.web/9-4.jpg", "demo_assets/29.8_watches/.web/9-5.jpg", "demo_assets/29.8_watches/.web/9-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1601/8",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-cosmograph-daytona-16520",
+            "brand": "rolex",
+            "model": "Cosmograph Daytona",
+            "price": 99999,
+            "description": "Rolex Cosmograph Daytona with a black dial, 2018. Watch only.",
+            "images": ["/demos/29-8-watches/watch-10.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/10-2.jpg", "demo_assets/29.8_watches/.web/10-3.jpg", "demo_assets/29.8_watches/.web/10-4.jpg", "demo_assets/29.8_watches/.web/10-5.jpg", "demo_assets/29.8_watches/.web/10-6.jpg"],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "reference": "16520",
+                "year": 2018,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "patek-philippe-calatrava-2481",
+            "brand": "patek philippe",
+            "model": "Calatrava",
+            "price": 99999,
+            "description": "Long before oversized watches became the norm, Patek Philippe had already made one. This example was manufactured in 1961 and sold on april 28th of the same year, as confirmed by its freshly issued 2026 Patek Philippe extract from the archives. Its provenance is equally charming. the watch originally belonged to an italian physician who ran a private clinic in switzerland. it remained in his family for decades before passing to his son, from whom we were fortunate enough to acquire it directly. Watch only.",
+            "images": ["/demos/29-8-watches/watch-11.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/11-2.jpg", "demo_assets/29.8_watches/.web/11-3.jpg", "demo_assets/29.8_watches/.web/11-4.jpg", "demo_assets/29.8_watches/.web/11-5.jpg", "demo_assets/29.8_watches/.web/11-6.jpg"],
+            "collection": "classic",
+            "dial": "Silver",
+            "details": {
+                "reference": "2481",
+                "year": 1950,
+                "movement": "Manual",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 37,
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "cartier-santos-dumont-78097",
+            "brand": "cartier",
+            "model": "Santos-Dumont",
+            "price": 99999,
+            "description": "It was not simply a festive gift. it was a gesture of trust, gratitude, and recognition. the kind of present that says more about a relationship than any written dedication ever could. This is a rare Cartier santos-dumont reference 78097, crafted in 18k yellow gold and dating to circa 1987. an especially interesting transitional example, it belongs to the pre-cpcp period, before Cartier would later revisit many of its historical designs through a more formal collector lens. The dial is where much of its charm lies. swiss-signed, matte, and beautifully restrained, it predates the later guilloché executions and gives the watch a cleaner, almost more severe elegance. roman numerals, blued hands, exposed screws and the unmistakable santos-dumont case architecture are all present, but expressed with remarkable understatement. Here, with the right metal, the right documents, the correct gold clasp and a story rooted in trust, industry and gratitude, it becomes something more than an elegant object. Watch only.",
+            "images": ["/demos/29-8-watches/watch-12.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/12-2.jpg", "demo_assets/29.8_watches/.web/12-3.jpg", "demo_assets/29.8_watches/.web/12-4.jpg", "demo_assets/29.8_watches/.web/12-5.jpg", "demo_assets/29.8_watches/.web/12-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "78097",
+                "year": 1993,
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 30,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "breguet-chronograph-13",
+            "brand": "breguet",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Introduced in 1939, the 95m became one of the defining chronograph movements of movado’s golden era - a sophisticated three-register construction developed around a movado base movement with the help of frédéric piguet. What was once a silvered surface has aged over more than seven decades into an extraordinary warm, almost parchment-like patina. completely irregular, completely natural, and impossible to recreate. the gold Breguet numerals almost disappear into it, while the red chronograph hands and scales provide just enough contrast. Some watches survive the years. others become more interesting because of them. Watch only.",
+            "images": ["/demos/29-8-watches/watch-13.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/13-2.jpg", "demo_assets/29.8_watches/.web/13-3.jpg", "demo_assets/29.8_watches/.web/13-4.jpg", "demo_assets/29.8_watches/.web/13-5.jpg", "demo_assets/29.8_watches/.web/13-6.jpg"],
+            "collection": "chronograph",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-datejust-1601",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Just as pleasing is the condition. the dial is beautifully preserved, with all tritium plots fully intact, while the tritium in the hands has aged equally well, taking on a warm and even patina that sits perfectly against the cooler tone of the dial. A particularly attractive and honest 1601, with far more personality than one might expect from such a classic Rolex reference. Watch only.",
+            "images": ["/demos/29-8-watches/watch-14.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/14-2.jpg", "demo_assets/29.8_watches/.web/14-3.jpg", "demo_assets/29.8_watches/.web/14-4.jpg", "demo_assets/29.8_watches/.web/14-5.jpg", "demo_assets/29.8_watches/.web/14-6.jpg"],
+            "collection": "classic",
+            "dial": "Blue",
+            "details": {
+                "reference": "1601",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "patek-philippe-watch-15",
+            "brand": "patek philippe",
+            "model": "Watch",
+            "price": 1800,
+            "description": "Not every remarkable case had to carry the name patek or vacheron. The longines marshall was created for the american market in the early 1950s and, at $210 in 1952, was already a serious watch for its time. This example comes directly from its first owner, an italian food entrepreneur who bought it in new york. he was immediately drawn to its unusual case, which reminded him of a crab he used to play with as a child among the rocks of his hometown. Made in 14k yellow gold, its spectacular crab-claw lugs were crafted by eggly & cie of geneva, identified by the geneva key no. 23 - the same casemaker responsible for important cases made for Patek Philippe and vacheron constantin. The watch has survived in remarkable condition. the case remains beautifully defined, with a warm untouched patina, while the original honeycomb dial retains all the character collectors look for. Inside sits the manually wound longines calibre 23z, with the lxw import mark for the u.s. market. Watch only.",
+            "images": ["/demos/29-8-watches/watch-15.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/15-2.jpg", "demo_assets/29.8_watches/.web/15-3.jpg", "demo_assets/29.8_watches/.web/15-4.jpg", "demo_assets/29.8_watches/.web/15-5.jpg", "demo_assets/29.8_watches/.web/15-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "year": 1952,
+                "movement": "Manual",
+                "caseMaterial": "14k Yellow Gold",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-16",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Produced only in limited numbers around the late 1960s and very early 1970s, these dials are seldom seen today. and while some examples have been paired with watches later in life, this one has a much more coherent story. The 18k yellow-gold case remains remarkably sharp, with strong proportions and beautifully preserved character. the dial carries only a few very fine traces around its centre, subtle signs of nearly sixty years of life, without taking away from the purity of the overall appearance. And four little red numbers that make all the difference. Watch only.",
+            "images": ["/demos/29-8-watches/watch-16.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/16-2.jpg", "demo_assets/29.8_watches/.web/16-3.jpg", "demo_assets/29.8_watches/.web/16-4.jpg", "demo_assets/29.8_watches/.web/16-5.jpg", "demo_assets/29.8_watches/.web/16-6.jpg"],
+            "collection": "classic",
+            "dial": "Red",
+            "details": {
+                "reference": "1803",
+                "year": 1968,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "patek-philippe-calatrava-2451",
+            "brand": "patek philippe",
+            "model": "Calatrava",
+            "price": 1850,
+            "description": "At first glance, the ref. 2451 feels closely related to the ref. 96. Where the 96 is the archetypal dress calatrava, the ref. 2451 brings a more practical construction, with a screw-down caseback and a case conceived with water resistance in mind. not a sports watch, but a slightly more robust interpretation of the same essential idea. This example, cased in 18k yellow gold, is particularly striking for its state of preservation. the silvered dial, dauphine hands and subsidiary seconds remain beautifully composed, whilst the case retains the kind of presence rarely seen on watches of this period. Inside is Patek Philippe’s hand-wound calibre 10’’’-200, one of the manufacture’s classic mid-century movements. the christie’s catalogue describes the watch as signed on the case, dial and movement, and offered it in new york on 28 october 1991 as lot 13, where it sold for $5,280. Watch only.",
+            "images": ["/demos/29-8-watches/watch-17.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/17-2.jpg", "demo_assets/29.8_watches/.web/17-3.jpg", "demo_assets/29.8_watches/.web/17-4.jpg", "demo_assets/29.8_watches/.web/17-5.jpg", "demo_assets/29.8_watches/.web/17-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "2451",
+                "year": 1991,
+                "movement": "Manual",
+                "caseMaterial": "18k Yellow Gold",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-cosmograph-daytona-16520-18",
+            "brand": "rolex",
+            "model": "Cosmograph Daytona",
+            "price": 8800,
+            "description": "Its first owner, a passionate collector of motor cars, was in the city on business when he made an unplanned stop at lucky plaza. He left the store $9,500 lighter - certainly no small sum at the time - and with what would become, quite literally, his lucky watch. An s9 serial zenith Daytona, powered by Rolex calibre 4030 and belonging to the legendary first generation of automatic cosmographs. More than thirty years later, the remarkable part is how little has been lost. The watch remains in near-new condition, accompanied by its original guarantee, booklets, retailer paperwork, tax-free documents and even the credit-card receipts from that day in singapore. Watch only.",
+            "images": ["/demos/29-8-watches/watch-18.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/18-2.jpg", "demo_assets/29.8_watches/.web/18-3.jpg", "demo_assets/29.8_watches/.web/18-4.jpg", "demo_assets/29.8_watches/.web/18-5.jpg", "demo_assets/29.8_watches/.web/18-6.jpg"],
+            "collection": "chronograph",
+            "dial": "White",
+            "details": {
+                "reference": "16520",
+                "year": 1995,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": true
+            }
+        },
+        {
+            "slug": "vacheron-constantin-watch-4537",
+            "brand": "vacheron constantin",
+            "model": "Watch",
+            "price": 99999,
+            "description": "This Vacheron Constantin reference 4537 belongs to the latter category. Its rarity is central to its appeal. only 504 examples were produced across all metals, with yellow gold accounting for just 246 pieces, fewer than the 258 examples made in pink gold. The case has softened gently through years of honest wear, later taking on the warm oxidation one might expect from time spent resting in a drawer near the ligurian coast. the dial, with its hard-enamel vacheron signature, carries the quiet traces of age, not as a distraction, but as part of the watch’s depth and atmosphere. For the collector who values rarity, proportion and honest character in equal measure. Watch only.",
+            "images": ["/demos/29-8-watches/watch-19.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/19-2.jpg", "demo_assets/29.8_watches/.web/19-3.jpg", "demo_assets/29.8_watches/.web/19-4.jpg", "demo_assets/29.8_watches/.web/19-5.jpg", "demo_assets/29.8_watches/.web/19-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "4537",
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "caseDiameterMm": 38,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-20",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Delivered in italy in 1961, this early reference 1803/5 is configured in 18k pink gold, a quieter and less conventional choice than yellow gold, giving the watch a warmer, softer and more aristocratic presence. It features a light pale rose soleil dial, signed swiss only, with applied claw indexes, leaf hands, an italian calendar and the fine early fluted bezel associated with the first generation of the reference. The bracelet is perhaps its most remarkable detail. rather than the president bracelet most commonly associated with the day-date, this example is fitted with a period-correct Rolex expandable Oyster rivet bracelet in matching 18k pink gold, with 76 end links, a configuration most commonly catalogued as ref. 6636/5. to our knowledge, this is only the second publicly documented early pink-gold day-date 1803 to appear with this bracelet configuration. Its known provenance traces back to a wealthy and aristocratic businessman from southern italy. he chose pink gold for its discretion, and selected the italian calendar (one of the eleven day-date languages available at the time) as a quiet reminder of his origins, wherever he travelled. What makes this watch particularly compelling is its coherence. case, dial, hands, bezel, calendar and bracelet all speak the same early-1960s Rolex language. it does not feel assembled around rarity; it feels preserved exactly as it was intended. In excellent condition rarely encountered on a day-date from this period, this is a highly coherent, collector-grade example from one of the most attractive and least obvious chapters of the model’s history. Watch only.",
+            "images": ["/demos/29-8-watches/watch-20.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/20-2.jpg", "demo_assets/29.8_watches/.web/20-3.jpg", "demo_assets/29.8_watches/.web/20-4.jpg", "demo_assets/29.8_watches/.web/20-5.jpg", "demo_assets/29.8_watches/.web/20-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1803",
+                "year": 1961,
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "braceletMaterial": "President bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "vacheron-constantin-royal-oak-42040",
+            "brand": "vacheron constantin",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "Introduced in 1996, the overseas was Vacheron Constantin’s successor to the celebrated 222, carrying forward the maison’s interpretation of the integrated-bracelet sports watch. with its stainless steel case, sculpted bezel inspired by the maltese cross and quietly nautical character, the first-generation overseas remains one of the more understated designs of its period. This example did not merely suggest life by the water. It comes from its original owner, a lifelong man of the sea from the gulf of sicily, who wore the watch while boating and spearfishing in the mediterranean. sun, salt air and years of genuine use have left their mark in the most compelling way. The result is a uniformly tropical tritium dial, now transformed into a rich aubergine hue. not manufactured, not forced, not restored. simply earned. Its condition is just as important. untouched, with honest surfaces, intact proportions and the quiet authority that only originality can give. The overseas 42040 is not merely an alternative to a royal oak or nautilus. it is Vacheron Constantin’s more discreet, more considered expression of the integrated sports watch and, in first-generation form, still one of the most overlooked. Watch only.",
+            "images": ["/demos/29-8-watches/watch-21.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/21-2.jpg", "demo_assets/29.8_watches/.web/21-3.jpg", "demo_assets/29.8_watches/.web/21-4.jpg", "demo_assets/29.8_watches/.web/21-5.jpg", "demo_assets/29.8_watches/.web/21-6.jpg"],
+            "collection": "sport",
+            "details": {
+                "reference": "42040",
+                "year": 1996,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-9",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Originally sold in switzerland, this Rolex day-date ref. 1803/9 remains in remarkably attractive condition. its white-gold case is paired with a rare doorstop dial, distinguished by its sculptural hour markers and beautifully balanced proportions. Most compelling is the original tritium, which has aged evenly to a rich, deep orange. a natural patina developed over almost six decades, lending warmth and character to an otherwise restrained monochromatic configuration. An uncommon and quietly elegant expression of the day-date. Watch only.",
+            "images": ["/demos/29-8-watches/watch-22.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/22-2.jpg", "demo_assets/29.8_watches/.web/22-3.jpg", "demo_assets/29.8_watches/.web/22-4.jpg", "demo_assets/29.8_watches/.web/22-5.jpg", "demo_assets/29.8_watches/.web/22-6.jpg"],
+            "collection": "classic",
+            "dial": "Red",
+            "details": {
+                "reference": "1803/9",
+                "year": 1967,
+                "movement": "Automatic",
+                "caseMaterial": "18k White Gold",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-datejust-1603",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Rolex Datejust ref. 1603, dating to the very first months of 1964. Rather, the result of light, humidity, temperature, and a life well lived. Watch only.",
+            "images": ["/demos/29-8-watches/watch-23.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/23-2.jpg", "demo_assets/29.8_watches/.web/23-3.jpg", "demo_assets/29.8_watches/.web/23-4.jpg", "demo_assets/29.8_watches/.web/23-5.jpg", "demo_assets/29.8_watches/.web/23-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1603",
+                "year": 1964,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Jubilee bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "cartier-tank-96065",
+            "brand": "cartier",
+            "model": "Tank",
+            "price": 99999,
+            "description": "This Cartier extra plate ref. 96065 belongs to the earliest production run, distinguished by its sought-after “paris” dial, a detail rooted in the purest language of vintage Cartier. This example comes directly from the widow of its original owner, a senior executive at fidinam, who received it as a gift for ten years of distinguished service. the caseback still carries the quiet evidence of that moment, a discreet engraving, but a meaningful one, turning this rare Cartier into an object with traceable provenance, personal context and an intact story. Direct provenance from the family of the original owner. Full set with box and warranty card.",
+            "images": ["/demos/29-8-watches/watch-24.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/24-2.jpg", "demo_assets/29.8_watches/.web/24-3.jpg", "demo_assets/29.8_watches/.web/24-4.jpg", "demo_assets/29.8_watches/.web/24-5.jpg", "demo_assets/29.8_watches/.web/24-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "96065",
+                "movement": "Manual",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 30,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-25",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Presidents, boardrooms, yellow gold, and a certain idea of authority have followed the model for decades. yet every now and then, a configuration appears that softens the whole proposition. The italian calendar sets the tone immediately. not wednesday, but mercoledì. a small linguistic detail, but one that moves the watch away from the usual formality of the day-date and towards something warmer, more mediterranean. It is not difficult to imagine it on the costiera amalfitana. a linen shirt, late afternoon heat, a terrace above the sea, and the quiet confidence of yellow gold worn without ceremony. Watch only.",
+            "images": ["/demos/29-8-watches/watch-25.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/25-2.jpg", "demo_assets/29.8_watches/.web/25-3.jpg", "demo_assets/29.8_watches/.web/25-4.jpg", "demo_assets/29.8_watches/.web/25-5.jpg", "demo_assets/29.8_watches/.web/25-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1803",
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "braceletMaterial": "President bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-14790st",
+            "brand": "audemars piguet",
+            "model": "Royal Oak “Chocolate”",
+            "price": 99999,
+            "description": "A uniform, stable transformation that enhances the original petite tapisserie rather than obscuring it. Designed by gérald genta, the royal oak redefined the concept of the steel sports watch, not only aesthetically, but in positioning. At the time, it was the most expensive steel watch on the market. Delivered in germany in the mid-90s, this example was originally owned by a naval engineer, drawn to the design for its resemblance to a ship’s porthole, a detail that quietly echoes the model’s own origin story. Full set with box and warranty card.",
+            "images": ["/demos/29-8-watches/watch-26.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/26-2.jpg", "demo_assets/29.8_watches/.web/26-3.jpg", "demo_assets/29.8_watches/.web/26-4.jpg", "demo_assets/29.8_watches/.web/26-5.jpg", "demo_assets/29.8_watches/.web/26-6.jpg"],
+            "collection": "sport",
+            "dial": "Chocolate",
+            "details": {
+                "reference": "14790ST",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "cartier-watch-2606",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "This Cartier baignoire allongée, ref. 2606, made in france, feels less like a watch and more like a perfectly orchestrated intention. Comes with the box.",
+            "images": ["/demos/29-8-watches/watch-27.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/27-2.jpg", "demo_assets/29.8_watches/.web/27-3.jpg", "demo_assets/29.8_watches/.web/27-4.jpg", "demo_assets/29.8_watches/.web/27-5.jpg", "demo_assets/29.8_watches/.web/27-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "2606",
+                "year": 2005,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 30,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-day-date-1803-28",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "The rare doré dial, with its warm champagne tone and subtle sunburst finish, draws the case and bracelet into one continuous language. gold on gold, yet never loud. instead, the watch carries a softness, a balance, and a quiet richness that feels entirely its own. Watch only.",
+            "images": ["/demos/29-8-watches/watch-28.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/28-2.jpg", "demo_assets/29.8_watches/.web/28-3.jpg", "demo_assets/29.8_watches/.web/28-4.jpg", "demo_assets/29.8_watches/.web/28-5.jpg", "demo_assets/29.8_watches/.web/28-6.jpg"],
+            "collection": "classic",
+            "details": {
+                "reference": "1803",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "braceletMaterial": "Jubilee bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-datejust-29",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "This 1960s Rolex Datejust in 14k yellow gold is one of those quieter exceptions. produced in far smaller numbers than its 18k counterparts, these 14k cases were largely intended for specific markets, most notably the united states. many have not survived in honest condition - polished away, altered, or simply lost to the intrinsic value of the gold itself. The watch itself remains remarkably untouched. its champagne dial has aged with a soft, granular patina, complemented by rare double-faceted indexes and a completely no-lume configuration across both dial and hands. the result is unusually clean, architectural, and restrained. Its provenance adds another layer. originally owned by an italian who emigrated to america, the watch later returned with him to the amalfi coast, where it was eventually acquired through his grandson. A 14k Datejust, still carrying its squirrel, its surface, and its story. quietly rare and all the better for it. Watch only.",
+            "images": ["/demos/29-8-watches/watch-29.jpg"],
+            "import_photos": ["demo_assets/29.8_watches/.web/29-2.jpg", "demo_assets/29.8_watches/.web/29-3.jpg", "demo_assets/29.8_watches/.web/29-4.jpg", "demo_assets/29.8_watches/.web/29-5.jpg", "demo_assets/29.8_watches/.web/29-6.jpg"],
+            "collection": "classic",
+            "dial": "Champagne",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "14k Yellow Gold",
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        }
+    ]
+}

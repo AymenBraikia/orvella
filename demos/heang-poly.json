@@ -1,0 +1,525 @@
+{
+    "slug": "heang-poly",
+    "locale": "en",
+    "name": "Heang Poly",
+    "accent": "#88A8D3",
+    "label": "Private demo · Prepared for Heang Poly · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for Heang Poly. Payments are in test mode; no real payment is taken.",
+    "description": "Heang Poly: pre-owned luxury watches. Rolex, Audemars Piguet, Hublot, Tudor, Omega and Cartier.",
+    "logo": {
+        "src": "/demos/heang-poly/logo.png",
+        "width": 440,
+        "height": 440
+    },
+    "logo_icon": {
+        "src": "/demos/heang-poly/logo-icon.png",
+        "width": 192,
+        "height": 192
+    },
+    "favicon": "/demos/heang-poly/favicon.png",
+    "hero": {
+        "title": "HEANG POLY",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/demos/heang-poly/hero-poster.jpg",
+        "desktop_image": "/demos/heang-poly/hero-desktop.jpg"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/heang-poly/watch-3.jpg"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/heang-poly/watch-6.jpg"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/heang-poly/watch-1.jpg"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/heang-poly/watch-8.jpg"
+            },
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/heang-poly/watch-7.jpg"
+            }
+        ]
+    },
+    "trade_image": "/demos/heang-poly/trade.jpg",
+    "banner": {
+        "light": "/demos/heang-poly/banner-light.jpg",
+        "dark": "/demos/heang-poly/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "Heang Poly is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Audemars Piguet, Hublot, Tudor, Omega and Cartier, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-gmt-master-ii-1",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "Rolex GMT-Master II 40 mm. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-1.jpg"
+            ],
+            "collection": "gmt",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "audemars-piguet-watch-3",
+            "brand": "audemars piguet",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Audemars Piguet Watch 40 mm in 18k rose gold. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-3.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/3-2.jpg",
+                "demo_assets/heang_poly/.web/3-3.jpg",
+                "demo_assets/heang_poly/.web/3-4.jpg",
+                "demo_assets/heang_poly/.web/3-5.jpg",
+                "demo_assets/heang_poly/.web/3-6.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "18k Rose Gold",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "audemars-piguet-datejust-16013",
+            "brand": "audemars piguet",
+            "model": "Datejust 36",
+            "price": 99999,
+            "description": "Audemars Piguet Datejust 36 mm. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-4.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/4-2.jpg",
+                "demo_assets/heang_poly/.web/4-3.jpg",
+                "demo_assets/heang_poly/.web/4-4.jpg",
+                "demo_assets/heang_poly/.web/4-5.jpg",
+                "demo_assets/heang_poly/.web/4-6.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "16013",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 36,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "audemars-piguet-watch-5",
+            "brand": "audemars piguet",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Audemars Piguet Watch 33 mm with a mother of pearl diamond dial. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-5.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/5-2.jpg",
+                "demo_assets/heang_poly/.web/5-3.jpg",
+                "demo_assets/heang_poly/.web/5-4.jpg",
+                "demo_assets/heang_poly/.web/5-5.jpg",
+                "demo_assets/heang_poly/.web/5-6.jpg"
+            ],
+            "collection": "classic",
+            "dial": "Mother Of Pearl Diamond",
+            "details": {
+                "movement": "Quartz",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 33,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Women",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "hublot-big-bang-6",
+            "brand": "hublot",
+            "model": "Big Bang",
+            "price": 99999,
+            "description": "Hublot Big Bang 44 mm in titanium with a blue dial. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-6.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/6-2.jpg",
+                "demo_assets/heang_poly/.web/6-3.jpg",
+                "demo_assets/heang_poly/.web/6-4.jpg",
+                "demo_assets/heang_poly/.web/6-5.jpg",
+                "demo_assets/heang_poly/.web/6-6.jpg"
+            ],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Titanium",
+                "caseDiameterMm": 44,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "tudor-pelagos-7",
+            "brand": "tudor",
+            "model": "Pelagos",
+            "price": 99999,
+            "description": "Tudor Pelagos 43 mm with a black dial. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-7.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/7-2.jpg",
+                "demo_assets/heang_poly/.web/7-3.jpg",
+                "demo_assets/heang_poly/.web/7-4.jpg",
+                "demo_assets/heang_poly/.web/7-5.jpg",
+                "demo_assets/heang_poly/.web/7-6.jpg"
+            ],
+            "collection": "diver",
+            "dial": "Black",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 43,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 300,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "rolex-yacht-master-126622",
+            "brand": "rolex",
+            "model": "Yacht-Master 40",
+            "price": 99999,
+            "description": "Rolex Yacht-Master 40 mm with a blue dial, 2025. Watch only. Unworn.",
+            "images": [
+                "/demos/heang-poly/watch-8.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/8-2.jpg",
+                "demo_assets/heang_poly/.web/8-3.jpg",
+                "demo_assets/heang_poly/.web/8-4.jpg",
+                "demo_assets/heang_poly/.web/8-5.jpg",
+                "demo_assets/heang_poly/.web/8-6.jpg"
+            ],
+            "collection": "sport",
+            "dial": "Blue",
+            "details": {
+                "reference": "126622",
+                "year": 2025,
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "New",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "audemars-piguet-gmt-master-ii-9",
+            "brand": "audemars piguet",
+            "model": "GMT-Master II “Pepsi”",
+            "price": 99999,
+            "description": "Audemars Piguet GMT-Master II 40 mm. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-9.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/9-2.jpg",
+                "demo_assets/heang_poly/.web/9-3.jpg",
+                "demo_assets/heang_poly/.web/9-4.jpg",
+                "demo_assets/heang_poly/.web/9-5.jpg"
+            ],
+            "collection": "gmt",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Jubilee bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-day-date-18238",
+            "brand": "rolex",
+            "model": "Day-Date 36",
+            "price": 99999,
+            "description": "Rolex Day-Date 36 mm in 18k yellow gold. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-10.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/10-2.jpg",
+                "demo_assets/heang_poly/.web/10-3.jpg",
+                "demo_assets/heang_poly/.web/10-4.jpg",
+                "demo_assets/heang_poly/.web/10-5.jpg",
+                "demo_assets/heang_poly/.web/10-6.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "18238",
+                "movement": "Automatic",
+                "caseMaterial": "18k Yellow Gold",
+                "caseDiameterMm": 36,
+                "braceletMaterial": "Oyster bracelet",
+                "waterResistanceM": 100,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "omega-de-ville-11",
+            "brand": "omega",
+            "model": "De Ville",
+            "price": 99999,
+            "description": "Omega De Ville 39 mm in 18k rose gold. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-11.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/11-2.jpg",
+                "demo_assets/heang_poly/.web/11-3.jpg",
+                "demo_assets/heang_poly/.web/11-4.jpg",
+                "demo_assets/heang_poly/.web/11-5.jpg",
+                "demo_assets/heang_poly/.web/11-6.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "18k Rose Gold",
+                "caseDiameterMm": 39,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "audemars-piguet-chronograph-12",
+            "brand": "audemars piguet",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Audemars Piguet Chronograph 44 mm. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-12.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/12-2.jpg",
+                "demo_assets/heang_poly/.web/12-3.jpg",
+                "demo_assets/heang_poly/.web/12-4.jpg",
+                "demo_assets/heang_poly/.web/12-5.jpg",
+                "demo_assets/heang_poly/.web/12-6.jpg"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "movement": "Quartz",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 44,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "audemars-piguet-datejust-126334",
+            "brand": "audemars piguet",
+            "model": "Datejust 41",
+            "price": 99999,
+            "description": "Audemars Piguet Datejust 41 mm in 18k white gold with a black diamond dial. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-13.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/13-2.jpg",
+                "demo_assets/heang_poly/.web/13-3.jpg",
+                "demo_assets/heang_poly/.web/13-4.jpg",
+                "demo_assets/heang_poly/.web/13-5.jpg",
+                "demo_assets/heang_poly/.web/13-6.jpg"
+            ],
+            "collection": "classic",
+            "dial": "Black Diamond",
+            "details": {
+                "reference": "126334",
+                "movement": "Automatic",
+                "caseMaterial": "18k White Gold",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "cartier-santos-14",
+            "brand": "cartier",
+            "model": "Santos",
+            "price": 99999,
+            "description": "Cartier Santos. Watch only.",
+            "images": [
+                "/demos/heang-poly/watch-14.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/14-2.jpg",
+                "demo_assets/heang_poly/.web/14-3.jpg",
+                "demo_assets/heang_poly/.web/14-4.jpg",
+                "demo_assets/heang_poly/.web/14-5.jpg",
+                "demo_assets/heang_poly/.web/14-6.jpg"
+            ],
+            "collection": "sport",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "braceletMaterial": "Leather strap",
+                "waterResistanceM": 30,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": false,
+                "papers": false
+            }
+        },
+        {
+            "slug": "audemars-piguet-chronograph-15",
+            "brand": "audemars piguet",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Audemars Piguet Chronograph 41 mm with a blue dial, 2024. Full set with box and warranty card.",
+            "images": [
+                "/demos/heang-poly/watch-15.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/15-2.jpg",
+                "demo_assets/heang_poly/.web/15-3.jpg",
+                "demo_assets/heang_poly/.web/15-4.jpg",
+                "demo_assets/heang_poly/.web/15-5.jpg",
+                "demo_assets/heang_poly/.web/15-6.jpg"
+            ],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "year": 2024,
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "audemars-piguet-de-ville-16",
+            "brand": "audemars piguet",
+            "model": "De Ville",
+            "price": 99999,
+            "description": "Audemars Piguet De Ville 40 mm. Comes with the box.",
+            "images": [
+                "/demos/heang-poly/watch-16.jpg"
+            ],
+            "import_photos": [
+                "demo_assets/heang_poly/.web/16-2.jpg",
+                "demo_assets/heang_poly/.web/16-3.jpg",
+                "demo_assets/heang_poly/.web/16-4.jpg",
+                "demo_assets/heang_poly/.web/16-5.jpg",
+                "demo_assets/heang_poly/.web/16-6.jpg"
+            ],
+            "collection": "classic",
+            "details": {
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Steel bracelet",
+                "waterResistanceM": 50,
+                "condition": "Pre-Owned",
+                "gender": "Men",
+                "box": true,
+                "papers": false
+            }
+        }
+    ]
+}

@@ -37,16 +37,25 @@ export interface ParsedCaption {
 /** Brand: how it is written in captions (regex) → store spelling (lowercase, like the catalogue). */
 const BRANDS: [RegExp, string][] = [
     [/\baudemars\s*piguet\b|\bAP\s+ROYAL\b/i, "audemars piguet"],
-    [/\bpatek\s*philippe\b/i, "patek philippe"],
-    [/\brichard\s*mille\b/i, "richard mille"],
+    [/\bvan\s*cleef\s*(?:&|and)\s*arpels\b/i, "van cleef & arpels"],
     [/\bvacheron\s*constantin\b/i, "vacheron constantin"],
     [/\bjaeger[\s-]*le\s*coultre\b/i, "jaeger-lecoultre"],
+    [/\bpatek\s*philippe\b/i, "patek philippe"],
+    [/\brichard\s*mille\b/i, "richard mille"],
     [/\ba\.?\s*lange\b/i, "a. lange & söhne"],
     [/\btag\s*heuer\b/i, "tag heuer"],
     [/\bgrand\s*seiko\b/i, "grand seiko"],
     [/\bulysse\s*nardin\b/i, "ulysse nardin"],
     [/\bfranck\s*muller\b/i, "franck muller"],
     [/\bgirard[\s-]*perregaux\b/i, "girard-perregaux"],
+    [/\bbell\s*(?:&|and)\s*ross\b/i, "bell & ross"],
+    [/\blacloche(?:\s+paris)?\b/i, "lacloche paris"],
+    [/\bdelaneau\b/i, "delaneau"],
+    [/\brodania\b/i, "rodania"],
+    [/\bfossil\b/i, "fossil"],
+    [/\bseiko\b/i, "seiko"],
+    [/\baigner\b/i, "aigner"],
+    [/\bglycine\b/i, "glycine"],
     [/\brolex\b/i, "rolex"],
     [/\bomega\b/i, "omega"],
     [/\bpanerai\b/i, "panerai"],
@@ -62,6 +71,20 @@ const BRANDS: [RegExp, string][] = [
     [/\bbvlgari\b|\bbulgari\b/i, "bvlgari"],
     [/\bblancpain\b/i, "blancpain"],
 ];
+
+/** Prefer the explicit Brand field so a strap/accessory mention cannot mislabel the watch. */
+function canonical_brand(value: string): string {
+    const cleaned = value.replace(/[.\s]+$/, "").trim();
+    return BRANDS.find(([rx]) => rx.test(cleaned))?.[1] ?? cleaned.toLowerCase().replace(/\s+/g, " ");
+}
+
+/** Reads the explicit Model field written into prepared seller captions. */
+function explicit_model(lines: string[]): string | undefined {
+    const line = lines.find((value) => /^model\s*:/i.test(value));
+    if (!line) return undefined;
+    const value = line.replace(/^model\s*:\s*/i, "").trim();
+    return value.replace(/[.;,\s]+$/, "").trim() || undefined;
+}
 
 /** Model families, longest first so "GMT-Master II" wins over "GMT". [regex, name, collection]. */
 export type Collection = "diver" | "gmt" | "chronograph" | "classic" | "sport";
@@ -92,6 +115,7 @@ const FAMILIES: [RegExp, string, Collection][] = [
     [/luminor/i, "Luminor", "diver"],
     [/radiomir/i, "Radiomir", "classic"],
     [/submersible/i, "Submersible", "diver"],
+    [/\bdiver\b/i, "Diver", "diver"],
     [/tank/i, "Tank", "classic"],
     [/santos[\s-]*dumont/i, "Santos-Dumont", "classic"],
     [/santos/i, "Santos", "sport"],
@@ -165,10 +189,17 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
     const upper = text.toUpperCase();
     const out: ParsedCaption = { box: false, papers: false, is_new: false, extras: [], sentences: [] };
 
-    out.brand = BRANDS.find(([rx]) => rx.test(text))?.[1];
+    const brand_line = lines.find((line) => /^brand\s*:/i.test(line));
+    const explicit_brand = brand_line?.replace(/^brand\s*:\s*/i, "").trim();
+    out.brand = explicit_brand
+        ? canonical_brand(explicit_brand)
+        : BRANDS.find(([rx]) => rx.test(text))?.[1];
 
     const family = FAMILIES.find(([rx]) => rx.test(text));
-    out.family = family?.[1];
+    out.model = explicit_model(lines);
+    // The builder uses `family` as its display model. Use the explicit Model field
+    // whenever present, falling back to the legacy family recognizer for old captions.
+    out.family = out.model ?? family?.[1];
     out.collection = family?.[2];
 
     // Size: "41MM", "41 mm", "41MM X 31MM" (the first number is the case size).

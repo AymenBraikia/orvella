@@ -36,7 +36,7 @@ const details_schema = z.object({
 });
 
 const piece_schema = z.object({
-    id: z.string().regex(/^[a-z0-9-]{3,40}$/),
+    id: z.string().regex(/^[a-z0-9-]{3,80}$/),
     title: z.string().trim().min(1, "Enter a title").max(120),
     price: z.number("Enter a price").positive("Enter a positive price").max(1e9),
     description: z.string().trim().min(1, "Enter a description").max(3000),
