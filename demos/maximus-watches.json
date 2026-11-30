@@ -7,16 +7,16 @@
     "footer_note": "This page is a private demo prepared for Maximus Watches. Payments are in test mode; no real payment is taken.",
     "description": "Maximus Watches: pre-owned luxury watches. Fossil, Seiko, Patek Philippe, Aigner, Bell & Ross and TAG Heuer.",
     "logo": {
-        "src": "/demos/maximus-watches/logo.png",
-        "width": 440,
-        "height": 440
+        "src": "/logo.svg",
+        "width": 200,
+        "height": 150
     },
     "logo_icon": {
-        "src": "/demos/maximus-watches/logo-icon.png",
-        "width": 192,
-        "height": 192
+        "src": "/logo_simple.svg",
+        "width": 100,
+        "height": 100
     },
-    "favicon": "/demos/maximus-watches/favicon.png",
+    "favicon": "/favicon.ico",
     "hero": {
         "title": "MAXIMUS WATCHES",
         "subtitle": "Pre-owned luxury watches",
@@ -79,9 +79,7 @@
             "model": "Skeleton Automatic",
             "price": 99999,
             "description": "The watch is shown from the front, sides and caseback. the original folder also contains photos of a separate rubber strap; those photos are not part of this watch description. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-1.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-1.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/1-2.jpg",
                 "demo_assets/Maximuswatches/.web/1-3.jpg",
@@ -107,9 +105,7 @@
             "model": "Diver Samurai",
             "price": 99999,
             "description": "The watch is photographed with its Seiko presentation tin and additional bracelet links. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-2.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-2.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/2-2.jpg",
                 "demo_assets/Maximuswatches/.web/2-3.jpg",
@@ -137,9 +133,7 @@
             "model": "Gondolo",
             "price": 99999,
             "description": "The original seller caption lists two gondolo variants in this folder:. The photos include both examples. confirm which reference is being offered before assigning a single reference or case size to this product. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-3.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-3.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/3-2.jpg",
                 "demo_assets/Maximuswatches/.web/3-3.jpg",
@@ -167,9 +161,7 @@
             "model": "Seiko Diver (the exact variant needs confirmation)",
             "price": 99999,
             "description": "The original seller caption names both the skxa53 (diver bullet) and skx007. the exact reference for the photographed watch is not established by the caption, so neither reference is assigned as definitive. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-4.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-4.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/4-2.jpg",
                 "demo_assets/Maximuswatches/.web/4-3.jpg",
@@ -197,9 +189,7 @@
             "model": "6139-6002 automatic chronograph (commonly called the Pogue) “Pepsi”",
             "price": 99999,
             "description": "Seiko 6139-6002 automatic chronograph (commonly called the Pogue) in stainless steel. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-5.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-5.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/5-2.jpg",
                 "demo_assets/Maximuswatches/.web/5-3.jpg",
@@ -226,9 +216,7 @@
             "model": "SRP043, also referred to in the original seller caption as the Spork / Tuxedo",
             "price": 99999,
             "description": "Seiko SRP043, also referred to in the original seller caption as the Spork / Tuxedo in stainless steel. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-6.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-6.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/6-2.jpg",
                 "demo_assets/Maximuswatches/.web/6-3.jpg",
@@ -255,9 +243,7 @@
             "model": "Bari Chrono",
             "price": 99999,
             "description": "An Aigner presentation box and printed material are shown with the watch. Comes with the box.",
-            "images": [
-                "/demos/maximus-watches/watch-7.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-7.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/7-2.jpg",
                 "demo_assets/Maximuswatches/.web/7-3.jpg",
@@ -283,15 +269,8 @@
             "model": "BRV123 DS",
             "price": 99999,
             "description": "Bell & Ross BRV123 DS 38 mm in stainless steel. Full set with box and warranty card. Condition 9.5/10.",
-            "images": [
-                "/demos/maximus-watches/watch-8.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/Maximuswatches/.web/8-2.jpg",
-                "demo_assets/Maximuswatches/.web/8-3.jpg",
-                "demo_assets/Maximuswatches/.web/8-4.jpg",
-                "demo_assets/Maximuswatches/.web/8-5.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-8.jpg"],
+            "import_photos": ["demo_assets/Maximuswatches/.web/8-2.jpg", "demo_assets/Maximuswatches/.web/8-3.jpg", "demo_assets/Maximuswatches/.web/8-4.jpg", "demo_assets/Maximuswatches/.web/8-5.jpg"],
             "collection": "classic",
             "details": {
                 "movement": "Automatic",
@@ -311,9 +290,7 @@
             "model": "Aquaracer Chronograph",
             "price": 99999,
             "description": "TAG Heuer Aquaracer Chronograph in stainless steel. Watch only.",
-            "images": [
-                "/demos/maximus-watches/watch-9.jpg"
-            ],
+            "images": ["/demos/maximus-watches/watch-9.jpg"],
             "import_photos": [
                 "demo_assets/Maximuswatches/.web/9-2.jpg",
                 "demo_assets/Maximuswatches/.web/9-3.jpg",

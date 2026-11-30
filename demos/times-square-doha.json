@@ -6,16 +6,16 @@
     "footer_note": "This page is a private demo prepared for Times Square Doha. Payments are in test mode; no real payment is taken.",
     "description": "Times Square Doha: pre-owned luxury watches. Rolex, Omega, Tudor, Panerai and Jaeger-LeCoultre.",
     "logo": {
-        "src": "/demos/times-square-doha/logo.png",
-        "width": 440,
-        "height": 352
+        "src": "/logo.svg",
+        "width": 200,
+        "height": 150
     },
     "logo_icon": {
-        "src": "/demos/times-square-doha/logo-icon.png",
-        "width": 192,
-        "height": 153
+        "src": "/logo_simple.svg",
+        "width": 100,
+        "height": 100
     },
-    "favicon": "/demos/times-square-doha/favicon.png",
+    "favicon": "/favicon.ico",
     "hero": {
         "title": "TIMES SQUARE DOHA",
         "subtitle": "Pre-owned luxury watches",
@@ -88,12 +88,8 @@
             "model": "Cosmograph Daytona",
             "price": 99999,
             "description": "Rolex Cosmograph Daytona in steel & gold, 2013. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-1.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/1-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-1.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/1-2.jpg"],
             "collection": "chronograph",
             "details": {
                 "reference": "116523",
@@ -114,12 +110,8 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust 41 mm, 2019. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-2.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/2-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-2.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/2-2.jpg"],
             "collection": "classic",
             "details": {
                 "reference": "116300",
@@ -141,12 +133,8 @@
             "model": "Explorer",
             "price": 99999,
             "description": "Rolex Explorer 39 mm, 2020. Watch only.",
-            "images": [
-                "/demos/times-square-doha/watch-3.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/3-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-3.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/3-2.jpg"],
             "collection": "gmt",
             "details": {
                 "reference": "214270",
@@ -168,13 +156,8 @@
             "model": "Oyster Perpetual 39",
             "price": 99999,
             "description": "Rolex Oyster Perpetual 39 mm, 2016. Full set with box and warranty card. Unworn.",
-            "images": [
-                "/demos/times-square-doha/watch-4.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/4-2.jpg",
-                "demo_assets/TimesSquareDoha/.web/4-3.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-4.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/4-2.jpg", "demo_assets/TimesSquareDoha/.web/4-3.jpg"],
             "collection": "classic",
             "details": {
                 "reference": "114300",
@@ -196,13 +179,8 @@
             "model": "Yacht-Master II",
             "price": 99999,
             "description": "Rolex Yacht-Master II 44 mm with a white dial, 2013. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-5.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/5-2.jpg",
-                "demo_assets/TimesSquareDoha/.web/5-3.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-5.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/5-2.jpg", "demo_assets/TimesSquareDoha/.web/5-3.jpg"],
             "collection": "sport",
             "dial": "White",
             "details": {
@@ -225,12 +203,8 @@
             "model": "Speedmaster Moonwatch",
             "price": 99999,
             "description": "Omega Speedmaster Moonwatch 42 mm, 2022. Full set with box and warranty card. With see-through caseback.",
-            "images": [
-                "/demos/times-square-doha/watch-6.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/6-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-6.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/6-2.jpg"],
             "collection": "chronograph",
             "details": {
                 "year": 2022,
@@ -251,12 +225,8 @@
             "model": "Black Bay Chronograph “Panda”",
             "price": 99999,
             "description": "Tudor Black Bay Chronograph with a black dial, 2021. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-7.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/7-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-7.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/7-2.jpg"],
             "collection": "chronograph",
             "dial": "Black",
             "details": {
@@ -277,12 +247,8 @@
             "model": "Luminor GMT",
             "price": 99999,
             "description": "Panerai Luminor GMT 42 mm, 2019. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-8.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/8-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-8.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/8-2.jpg"],
             "collection": "diver",
             "details": {
                 "reference": "PAM",
@@ -304,12 +270,8 @@
             "model": "GMT",
             "price": 99999,
             "description": "Panerai GMT 45 mm in titanium, 2019. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-9.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/9-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-9.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/9-2.jpg"],
             "collection": "classic",
             "details": {
                 "reference": "PAM",
@@ -331,12 +293,8 @@
             "model": "Yacht-Master 40",
             "price": 99999,
             "description": "Rolex Yacht-Master 40 mm, 2019. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-10.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/10-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-10.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/10-2.jpg"],
             "collection": "sport",
             "details": {
                 "reference": "116622",
@@ -358,12 +316,8 @@
             "model": "GMT-Master II “Batman”",
             "price": 99999,
             "description": "Rolex GMT-Master II, 2017. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-11.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/11-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-11.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/11-2.jpg"],
             "collection": "gmt",
             "details": {
                 "reference": "116710BLNR",
@@ -384,12 +338,8 @@
             "model": "Sea-Dweller Deepsea",
             "price": 99999,
             "description": "Rolex Sea-Dweller Deepsea 44 mm, 2012. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-12.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/12-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-12.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/12-2.jpg"],
             "collection": "diver",
             "details": {
                 "reference": "116660",
@@ -411,9 +361,7 @@
             "model": "Black Bay Chronograph “Panda”",
             "price": 99999,
             "description": "Tudor Black Bay Chronograph with a black dial, 2022. Full set with box and warranty card. Unworn.",
-            "images": [
-                "/demos/times-square-doha/watch-13.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-13.jpg"],
             "collection": "chronograph",
             "dial": "Black",
             "details": {
@@ -434,9 +382,7 @@
             "model": "Seamaster Diver 300M \"No Time To Die\" “No Time To Die”",
             "price": 99999,
             "description": "Omega Seamaster Diver 300M \"No Time To Die\" 42 mm in titanium, 2022. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-14.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-14.jpg"],
             "collection": "diver",
             "details": {
                 "year": 2022,
@@ -457,13 +403,8 @@
             "model": "Polaris",
             "price": 99999,
             "description": "Jaeger-LeCoultre Polaris 41 mm, 2022. Full set with box and warranty card.",
-            "images": [
-                "/demos/times-square-doha/watch-15.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/15-2.jpg",
-                "demo_assets/TimesSquareDoha/.web/15-3.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-15.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/15-2.jpg", "demo_assets/TimesSquareDoha/.web/15-3.jpg"],
             "collection": "classic",
             "details": {
                 "year": 2022,
@@ -484,9 +425,7 @@
             "model": "Submariner Date",
             "price": 99999,
             "description": "Rolex Submariner Date 41 mm, 2022. Full set with box and warranty card. Unworn.",
-            "images": [
-                "/demos/times-square-doha/watch-16.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-16.jpg"],
             "collection": "diver",
             "details": {
                 "reference": "126610LN",
@@ -508,9 +447,7 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust 41 mm, 2022. Full set with box and warranty card. Unworn.",
-            "images": [
-                "/demos/times-square-doha/watch-17.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-17.jpg"],
             "collection": "classic",
             "details": {
                 "reference": "126334",
@@ -532,12 +469,8 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust 41 mm, 2022. Full set with box and warranty card. Unworn.",
-            "images": [
-                "/demos/times-square-doha/watch-18.jpg"
-            ],
-            "import_photos": [
-                "demo_assets/TimesSquareDoha/.web/18-2.jpg"
-            ],
+            "images": ["/demos/times-square-doha/watch-18.jpg"],
+            "import_photos": ["demo_assets/TimesSquareDoha/.web/18-2.jpg"],
             "collection": "classic",
             "details": {
                 "reference": "126334",

@@ -7,16 +7,16 @@
     "footer_note": "This page is a private demo prepared for Willions London. Payments are in test mode; no real payment is taken.",
     "description": "Willions London: pre-owned luxury watches. Vacheron Constantin, Rolex, Audemars Piguet, Lacloche Paris, Jaeger-LeCoultre, Glycine, Delaneau, Zenith, Cartier and Van Cleef & Arpels.",
     "logo": {
-        "src": "/demos/willions-london/logo.png",
-        "width": 440,
-        "height": 440
+        "src": "/logo.svg",
+        "width": 200,
+        "height": 150
     },
     "logo_icon": {
-        "src": "/demos/willions-london/logo-icon.png",
-        "width": 192,
-        "height": 192
+        "src": "/logo_simple.svg",
+        "width": 100,
+        "height": 100
     },
-    "favicon": "/demos/willions-london/favicon.png",
+    "favicon": "/favicon.ico",
     "hero": {
         "title": "WILLIONS LONDON",
         "subtitle": "Pre-owned luxury watches",
