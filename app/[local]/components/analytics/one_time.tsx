@@ -1,25 +1,52 @@
+// runs one time
 "use client";
 
 import { track_visit } from "@/app/server/track_visit";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+
+// Not demo pages: add any other non-seller routes you have.
+const RESERVED = new Set(["en", "ar", "es", "de", "fr", "it", "tr", "admin", "auth", "why", "not_found"]);
 
 export default function AnalyticsOneTime() {
-    const [name, set_name] = useState<string | null>(null);
-    const [device, set_device] = useState<{
-        type: "Desktop" | "Laptop" | "Tablet" | "Mobile";
-        width: number;
-        height: number;
-        os: string;
-    } | null>(null);
-    const [local_date, set_local_date] = useState<Date | null>(null);
-
     useEffect(() => {
-        if (!name && location.pathname.split("/")[2]) set_name(location.pathname.split("/")[2]);
-        if (!device && get_device_info()) set_device(get_device_info());
-        if (!local_date) set_local_date(new Date());
+        const name = location.pathname.match(/^\/(?:(?:en|ar|es|de|fr|it|tr)\/)?([\w-]+)/i)?.[1];
+        if (!name || RESERVED.has(name.toLowerCase())) return;
 
-        if (local_date && name && device) track_visit(name, device, local_date);
-    }, [local_date, name, device]);
+        const device = get_device_info();
+        const local_date = new Date();
+        let sent = false;
+        let timer: ReturnType<typeof setTimeout> | undefined;
+
+        const send = (signal: "interaction" | "dwell") => {
+            if (sent) return;
+            sent = true;
+            cleanup();
+            track_visit(name, device, local_date, { signal, webdriver: navigator.webdriver === true }).catch(() => {});
+        };
+
+        const onInteract = () => send("interaction");
+        const onScroll = () => {
+            if (window.scrollY > 0) send("interaction");
+        };
+        const arm = () => {
+            clearTimeout(timer);
+            if (document.visibilityState === "visible") timer = setTimeout(() => send("dwell"), 4000);
+        };
+
+        const events = ["pointerdown", "touchstart", "keydown"] as const;
+        events.forEach((e) => window.addEventListener(e, onInteract, { passive: true }));
+        window.addEventListener("scroll", onScroll, { passive: true });
+        document.addEventListener("visibilitychange", arm);
+        arm();
+
+        function cleanup() {
+            events.forEach((e) => window.removeEventListener(e, onInteract));
+            window.removeEventListener("scroll", onScroll);
+            document.removeEventListener("visibilitychange", arm);
+            clearTimeout(timer);
+        }
+        return cleanup;
+    }, []);
 
     return null;
 }

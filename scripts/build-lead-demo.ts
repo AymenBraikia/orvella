@@ -236,7 +236,7 @@ for (const [i, dir] of dirs.entries()) {
 }
 
 if (!built.length) {
-    console.log(built)
+    console.log(built);
     console.error("No watches found (each needs a folder with photos and a caption naming a known brand).");
     process.exit(1);
 }
@@ -304,6 +304,7 @@ if (existsSync(path.join(folder, "favicon.ico"))) {
 
 /** The logo's main bright colour (its gold, its blue…), used instead of the store's gold. */
 async function accent_of(file: string): Promise<string | undefined> {
+    return "#bf953f";
     const { data } = await sharp(file).resize(120, 120, { fit: "inside" }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
     const buckets = new Map<number, { n: number; r: number; g: number; b: number }>();
     for (let i = 0; i < data.length; i += 4) {

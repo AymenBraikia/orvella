@@ -120,7 +120,8 @@ export interface PrivateDemoData {
 
 interface visit {
     session_id: string;
-
+    verdict: "human" | "likely" | "suspect" | "bot" | "owner";
+    signal: "interaction" | "dwell";
     device?: {
         type: "Desktop" | "Laptop" | "Tablet" | "Mobile";
         width: number;

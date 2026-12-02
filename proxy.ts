@@ -59,7 +59,7 @@ export default function proxy(request: NextRequest) {
     const response = handleI18nRouting(request);
 
     if (!request.cookies.get("Currency")?.value) {
-        const country = (request.headers.get("x-vercel-ip-country") as Supported_Countries) || "US";
+        const country = ((request.headers.get("cf-ipcountry") || request.headers.get("x-vercel-ip-country") || "").toUpperCase() as Supported_Countries) || "US";
         const currency: Supported_Currencies = country_to_currency.get(country_to_currency.has(country) ? country : "US") || "USD";
 
         response.cookies.set("Currency", currency, { path: "/", maxAge: 60 * 60 * 24 * 30, sameSite: "lax" });
@@ -67,12 +67,11 @@ export default function proxy(request: NextRequest) {
 
     console.clear();
     // Pitch links exist on the demo only: a dealer's shop ignores ?ref= and stores no visitor data.
-    if (DISABLE_DZ && (request.headers.get("x-vercel-ip-country") || request.headers.get("cf-ipcountry") || "").toUpperCase() == "DZ") {
+    if (DISABLE_DZ && (request.headers.get("cf-ipcountry") || request.headers.get("x-vercel-ip-country") || "").toUpperCase() == "DZ") {
         console.log("skipped algerian ip");
         return response;
-    } else if (!request.cookies.get("i")?.value) {
-        const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || request.headers.get("x-real-ip") || "";
-        
+    } else if (!request.cookies.get("ip")?.value) {
+        const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
 
         if (ip)
             response.cookies.set("ip", ip, {
@@ -82,7 +81,6 @@ export default function proxy(request: NextRequest) {
                 path: "/",
             });
     }
-
 
     return response;
 }
