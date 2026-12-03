@@ -11,7 +11,9 @@
  *   favicon.ico                          optional. Else made from the icon.
  *   hero_vid.mp4                         optional: the phones' hero video, copied as it is (trim and
  *                                        compress it first; the hero falls back to photos).
- *   <n>/*.jpg + <n>/caption.txt          one folder per watch: its photos and its Instagram caption.
+ *   <n>/*.jpg + <n>/caption.txt          one folder per watch: its photos and optional caption.
+ *                                        A missing/unrecognized caption never causes a watch folder
+ *                                        with photos to be skipped; it gets safe fallback metadata.
  *
  * Options: --name "Store Name" (default: the folder name), --slug, --locale en, --instagram handle,
  * --rate INR=98 (units of a currency per euro; prices are stored in EUR), --photos 6 (per watch),
@@ -75,34 +77,146 @@ const COLLECTION_NAMES: Record<Collection, string> = { diver: "Diver", gmt: "GMT
 /** Families named with their case size, like the catalogue ("Datejust 41"). */
 const SIZED = /^(Datejust|Day-Date|Yacht-Master|Oyster Perpetual|Constellation)$/;
 const PROPER = [
-    "Rolex",
-    "Omega",
-    "Panerai",
-    "Cartier",
-    "Tudor",
-    "IWC",
-    "Hublot",
-    "Breitling",
-    "Patek Philippe",
-    "Audemars Piguet",
-    "Cerachrom",
-    "Rolesor",
-    "Everose",
-    "Oyster",
-    "Jubilee",
-    "Oysterflex",
-    "Luminor",
-    "Marina",
-    "Submariner",
-    "Daytona",
-    "Datejust",
-    "GMT-Master II",
-    "Sky-Dweller",
-    "Yacht-Master",
-    "Constellation",
-    "Co-Axial",
-    "Tank",
+    "Rolex", "Omega", "Panerai", "Cartier", "Tudor", "IWC", "Hublot", "Breitling",
+    "Patek Philippe", "Audemars Piguet", "Seiko", "Fossil", "Aigner", "Bell & Ross", "TAG Heuer",
+    "Longines", "Tissot", "Citizen", "Casio", "Oris", "Rado", "Zenith", "Hamilton", "Grand Seiko",
+    "Jaeger-LeCoultre", "Vacheron Constantin", "Richard Mille", "Blancpain", "Breguet", "Nomos", "Mido", "Orient",
+    "Cerachrom", "Rolesor", "Everose", "Oyster", "Jubilee", "Oysterflex", "Luminor", "Marina",
+    "Submariner", "Daytona", "Datejust", "GMT-Master II", "Sky-Dweller", "Yacht-Master", "Constellation", "Co-Axial", "Tank",
 ];
+
+/** Brand names are detected in the first caption paragraph only. This avoids mistaking an accessory
+ * mentioned later (for example, a Rolex strap) for the watch being sold. */
+const BRAND_PATTERNS: { brand: string; pattern: RegExp }[] = [
+    { brand: "patek-philippe", pattern: /\bpatek\s+philippe\b/i },
+    { brand: "audemars-piguet", pattern: /\baud(e)?mars\s+piguet\b/i },
+    { brand: "bell-ross", pattern: /\bbell\s*(?:&|and)\s*ross\b/i },
+    { brand: "tag-heuer", pattern: /\btag\s*heuer\b/i },
+    { brand: "jaeger-lecoultre", pattern: /\bjaeger[-\s]lecoultre\b/i },
+    { brand: "vacheron-constantin", pattern: /\bvacheron\s+constantin\b/i },
+    { brand: "richard-mille", pattern: /\brichard\s+mille\b/i },
+    { brand: "grand-seiko", pattern: /\bgrand\s+seiko\b/i },
+    { brand: "rolex", pattern: /\brolex\b/i },
+    { brand: "omega", pattern: /\bomega\b/i },
+    { brand: "panerai", pattern: /\bpanerai\b/i },
+    { brand: "cartier", pattern: /\bcartier\b/i },
+    { brand: "tudor", pattern: /\btudor\b/i },
+    { brand: "iwc", pattern: /\biwc\b/i },
+    { brand: "hublot", pattern: /\bhublot\b/i },
+    { brand: "breitling", pattern: /\bbreitling\b/i },
+    { brand: "seiko", pattern: /\bseiko\b/i },
+    { brand: "fossil", pattern: /\bfossil\b/i },
+    { brand: "aigner", pattern: /\baigner\b/i },
+    { brand: "longines", pattern: /\blongines\b/i },
+    { brand: "tissot", pattern: /\btissot\b/i },
+    { brand: "citizen", pattern: /\bcitizen\b/i },
+    { brand: "casio", pattern: /\bcasio\b/i },
+    { brand: "oris", pattern: /\boris\b/i },
+    { brand: "rado", pattern: /\brado\b/i },
+    { brand: "zenith", pattern: /\bzenith\b/i },
+    { brand: "hamilton", pattern: /\bhamilton\b/i },
+    { brand: "blancpain", pattern: /\bblancpain\b/i },
+    { brand: "breguet", pattern: /\bbreguet\b/i },
+    { brand: "nomos", pattern: /\bnomos\b/i },
+    { brand: "mido", pattern: /\bmido\b/i },
+    { brand: "orient", pattern: /\borient\b/i },
+];
+
+/** Convert stylised social-media lettering to plain text before matching names. */
+function normalise_caption_heading(value: string): string {
+    return value
+        .normalize("NFKC")
+        .replace(/\p{Extended_Pictographic}|\u{FE0F}|\u{200D}|[\u{1F1E6}-\u{1F1FF}]/gu, "")
+        .replace(/[*_]+/g, "")
+        .replace(/[–—]/g, "-")
+        .replace(/^[^\p{L}\p{N}]+/gmu, "")
+        .replace(/[ \t]+/g, " ")
+        .trim();
+}
+
+/** A placeholder or a sentence must never be used as a model name or a URL slug. */
+function safe_model_name(value: string | undefined): string | undefined {
+    if (!value) return undefined;
+    const cleaned = normalise_caption_heading(value).replace(/[.;,\s]+$/, "").trim();
+    if (!cleaned || cleaned.length > 64 || cleaned.split(/\s+/).length > 7) return undefined;
+    if (/[.!?;|]/.test(cleaned)) return undefined;
+    if (/\b(?:not[\s-]*found|not[\s-]*available|unknown|unidentified|n\s*\/\s*a|none|placeholder)\b/i.test(cleaned)) return undefined;
+    if (/^(?:model|reference|ref|unknown)\b/i.test(cleaned)) return undefined;
+    return cleaned;
+}
+
+/** Keep only reference-like identifiers. Free-form text is not a reference number. */
+function safe_reference(value: string | undefined): string | undefined {
+    if (!value) return undefined;
+    const cleaned = value.trim().toUpperCase();
+    if (cleaned.length < 4 || cleaned.length > 32 || !/\d/.test(cleaned)) return undefined;
+    if (!/^[A-Z0-9][A-Z0-9./-]*$/.test(cleaned)) return undefined;
+    if (/NOT[\s-]*FOUND|NOT[\s-]*AVAILABLE|UNKNOWN|UNAVAILABLE|MODEL[\s-]*NOT/.test(cleaned)) return undefined;
+    return cleaned;
+}
+
+function slug_part(value: string): string {
+    return value
+        .normalize("NFKD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+}
+
+function detect_brand_in_heading(heading: string): string | undefined {
+    const normalized = normalise_caption_heading(heading);
+    const matches = BRAND_PATTERNS.flatMap(({ brand, pattern }) => {
+        const match = pattern.exec(normalized);
+        return match ? [{ brand, index: match.index, length: match[0].length }] : [];
+    }).sort((a, b) => a.index - b.index || b.length - a.length);
+    return matches[0]?.brand;
+}
+
+function brand_label(brand: string): string {
+    if (brand === "unbranded") return "Unbranded";
+    try {
+        return brand_name(brand) || brand.replace(/[-_]+/g, " ").replace(/\b\p{L}/gu, (c) => c.toUpperCase());
+    } catch {
+        return brand.replace(/[-_]+/g, " ").replace(/\b\p{L}/gu, (c) => c.toUpperCase());
+    }
+}
+
+/** Prefer model/family wording from the product heading over matches elsewhere in the caption. */
+function family_from_heading(heading: string): string | undefined {
+    const normalized = normalise_caption_heading(heading);
+    const families: [RegExp, string][] = [
+        [/\bland[\s-]*dweller\b/i, "Land-Dweller"],
+        [/\bgondolo\b/i, "Gondolo"],
+        [/\bworld[\s-]*time\b/i, "World Time"],
+        [/\btwenty[~\s-]*4\b/i, "Twenty~4"],
+        [/\btonda(?:\s+pf)?\b/i, "Tonda PF"],
+        [/\bskeleton\b/i, "Skeleton Automatic"],
+        [/\bsamurai\b/i, "Diver Samurai"],
+        [/\bdiver\b[^\n]*(?:skx007|skxa53)|\bskx007\b|\bskxa53\b/i, "Diver SKX"],
+        [/\bbullet\b/i, "Diver Bullet"],
+        [/\bpogue\b/i, "Chronograph Pogue"],
+        [/\bspork\b/i, "Spork"],
+        [/\bbari\b/i, "Bari Chronograph"],
+        [/\bbrv123\b/i, "BRV123"],
+        [/\baquaracer\b/i, "Aquaracer Chronograph"],
+        [/\bgmt[- ]?master\b/i, "GMT-Master II"],
+        [/\bday[- ]?tona\b/i, "Daytona"],
+        [/\bday[- ]?date\b/i, "Day-Date"],
+        [/\bdatejust\b/i, "Datejust"],
+        [/\bsubmariner\b/i, "Submariner"],
+        [/\byacht[- ]?master\b/i, "Yacht-Master"],
+        [/\bsky[- ]?dweller\b/i, "Sky-Dweller"],
+        [/\bspeedmaster\b/i, "Speedmaster"],
+        [/\bseamaster\b/i, "Seamaster"],
+        [/\bconstellation\b/i, "Constellation"],
+        [/\btank\b/i, "Tank"],
+        [/\bsantos\b/i, "Santos"],
+        [/\bnavitimer\b/i, "Navitimer"],
+    ];
+    for (const [pattern, family] of families) if (pattern.test(normalized)) return family;
+    return undefined;
+}
 
 const previous: DemoStoreSource | null = existsSync(`demos/${slug}.json`) ? JSON.parse(readFileSync(`demos/${slug}.json`, "utf8")) : null;
 
@@ -112,7 +226,47 @@ const dirs = readdirSync(folder, { withFileTypes: true })
     .map((d) => d.name)
     .sort((a, b) => Number(a) - Number(b) || a.localeCompare(b));
 
-const captions = dirs.map((d) => (existsSync(path.join(folder, d, "caption.txt")) ? parse_caption(readFileSync(path.join(folder, d, "caption.txt"), "utf8")) : null));
+// A product folder without photos cannot be represented faithfully. Fail loudly before building
+// anything rather than silently dropping it from the generated demo.
+const photos_by_dir = new Map<string, string[]>();
+const folders_without_photos: string[] = [];
+for (const dir of dirs) {
+    const photos = readdirSync(path.join(folder, dir))
+        .filter((f) => /\.(jpe?g|png|webp)$/i.test(f))
+        .sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
+    photos_by_dir.set(dir, photos);
+    if (!photos.length) folders_without_photos.push(dir);
+}
+if (folders_without_photos.length) {
+    console.error(`Cannot build every product: these folders contain no .jpg/.jpeg/.png/.webp photos: ${folders_without_photos.join(", ")}`);
+    console.error("Add at least one product photo to each folder and run the command again. No folders were silently skipped.");
+    process.exit(1);
+}
+
+const raw_captions = dirs.map((d) => (existsSync(path.join(folder, d, "caption.txt")) ? readFileSync(path.join(folder, d, "caption.txt"), "utf8") : ""));
+const captions = dirs.map((_, i) => {
+    const raw = raw_captions[i];
+    const parsed = raw.trim() ? parse_caption(raw) : ({} as ParsedCaption);
+    const first_paragraph = raw.split(/\r?\n\s*\r?\n/, 1)[0] ?? "";
+    const heading = normalise_caption_heading(first_paragraph || raw.split(/\r?\n/).slice(0, 5).join("\n"));
+    // Heading detection takes priority over broad caption parsing, which may otherwise match a
+    // brand mentioned only as an accessory or comparison.
+    const brand = detect_brand_in_heading(heading) ?? (parsed.brand || "unbranded");
+    const family = family_from_heading(heading) ?? safe_model_name(parsed.family) ?? "Watch";
+    const collection = /\b(diver|submariner|seamaster|aquaracer)\b/i.test(`${heading} ${family}`)
+        ? "diver"
+        : /\b(chronograph|chrono|pogue|bari)\b/i.test(`${heading} ${family}`)
+          ? "chronograph"
+          : parsed.collection ?? "classic";
+    return {
+        ...parsed,
+        brand,
+        family,
+        collection,
+        sentences: Array.isArray(parsed.sentences) ? parsed.sentences : [],
+        extras: Array.isArray(parsed.extras) ? parsed.extras : [],
+    } as ParsedCaption;
+});
 const most_common = (values: (string | undefined)[]) => Object.entries(values.filter(Boolean).reduce<Record<string, number>>((n, v) => ({ ...n, [v!]: (n[v!] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1])[0]?.[0];
 const city = most_common(captions.map((c) => c?.city));
 const whatsapp = most_common(captions.map((c) => c?.whatsapp));
@@ -122,58 +276,46 @@ const built: Built[] = [];
 
 for (const [i, dir] of dirs.entries()) {
     const caption = captions[i];
-    const photos = readdirSync(path.join(folder, dir))
-        .filter((f) => /\.(jpe?g|png|webp)$/i.test(f))
-        .sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
-    if (!caption || !caption.brand || !photos.length) {
-        note(`✗ ${dir}: skipped (${!photos.length ? "no photos" : !caption ? "no caption.txt" : "no known brand in the caption"})`);
-        continue;
-    }
+    const photos = photos_by_dir.get(dir)!;
+    if (!raw_captions[i].trim()) note(`• ${dir}: no caption.txt; generated a safe fallback product entry`);
+    else if (caption.brand === "unbranded") note(`• ${dir}: no recognizable brand in the product heading; generated as Unbranded`);
 
-    const brand = caption.brand;
+    const brand = caption.brand ?? "unbranded";
     const family = caption.family ?? "Watch";
     const model = [family, SIZED.test(family) && caption.size_mm ? caption.size_mm : "", caption.nickname ? `“${caption.nickname}”` : ""].filter(Boolean).join(" ");
     const collection = caption.collection ?? "classic";
 
-    let piece_slug = [brand, family, caption.reference ?? dir]
-        .join(" ")
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "");
-    while (used_slugs.has(piece_slug)) piece_slug += `-${dir}`;
+    // Slugs are built only from validated identifiers. Never let a placeholder such as
+    // "Model not found" or a free-form sentence leak into the URL.
+    const slug_family = safe_model_name(family) ?? "Watch";
+    const slug_reference = safe_reference(caption.reference) ?? `item-${dir}`;
+    let piece_slug = [brand, slug_family, slug_reference].map(slug_part).filter(Boolean).join("-");
+    while (used_slugs.has(piece_slug)) piece_slug += `-${slug_part(dir)}`;
     used_slugs.add(piece_slug);
 
     // A watch corrected by hand in the config ("locked": true) is kept as it is.
     const locked = previous?.pieces.find((p) => p.slug == piece_slug && p.locked);
     if (locked) {
         built.push({ dir, caption, first_photo: path.join(folder, dir, photos[0]), piece: locked as DemoStorePiece<string> });
-        note(`✓ ${dir.padStart(2)} ${brand_name(brand)} ${locked.model}: locked, kept from the config`);
+        note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${locked.model}: locked, kept from the config`);
         continue;
     }
 
-    // Realistic defaults for what the caption does not say.
-    const guessed: string[] = [];
-    const guess = <T>(value: T | undefined, fallback: T, label: string): T => {
-        if (value !== undefined) return value;
-        guessed.push(label);
-        return fallback;
-    };
-    const diver = collection == "diver";
-    const strap = /^(panerai|cartier|iwc)$/.test(brand) || /Calatrava|Tank|Luminor|Radiomir|Portugieser/.test(family);
+    // Only publish technical details that the caption actually provides. Do not invent a
+    // movement, material, bracelet, water-resistance rating, or gender just to fill the schema.
     const details: Record<string, string | number | boolean> = {
         ...(caption.reference ? { reference: caption.reference } : {}),
         ...(caption.year ? { year: caption.year } : {}),
-        movement: guess(caption.movement, "Automatic", "movement"),
-        caseMaterial: guess(caption.material, brand == "rolex" ? "Oystersteel" : "Stainless Steel", "case material"),
+        ...(caption.movement ? { movement: caption.movement } : {}),
+        ...(caption.material ? { caseMaterial: caption.material } : {}),
         ...(caption.size_mm ? { caseDiameterMm: caption.size_mm } : {}),
-        braceletMaterial: guess(caption.bracelet, brand == "rolex" ? "Oyster bracelet" : strap ? "Leather strap" : "Steel bracelet", "bracelet"),
-        waterResistanceM: diver ? 300 : brand == "cartier" ? 30 : brand == "rolex" ? 100 : 50,
-        condition: caption.is_new ? "New" : "Pre-Owned",
-        gender: caption.size_mm && caption.size_mm <= 34 ? "Women" : "Men",
-        box: caption.box,
-        papers: caption.papers,
+        ...(caption.dial ? { dial: caption.dial } : {}),
+        ...(caption.bezel ? { bezel: caption.bezel } : {}),
+        ...(caption.bracelet ? { braceletMaterial: caption.bracelet } : {}),
+        ...(caption.is_new !== undefined ? { condition: caption.is_new ? "New" : "Pre-Owned" } : {}),
+        ...(caption.box !== undefined ? { box: caption.box } : {}),
+        ...(caption.papers !== undefined ? { papers: caption.papers } : {}),
     };
-    guessed.push("water resistance");
 
     // Price in EUR: the caption's price, else a little under its retail price, else the config's.
     const kept = previous?.pieces.find((p) => p.slug == piece_slug)?.price;
@@ -194,14 +336,31 @@ for (const [i, dir] of dirs.entries()) {
     }
 
     // Description: the caption's own sentences, then condition, scope of delivery and extras.
-    const proper = [brand_name(brand), ...PROPER, ...(caption.nickname ? [caption.nickname] : [])];
+    const proper = [brand_label(brand), ...PROPER, ...(caption.nickname ? [caption.nickname] : [])];
     const lead =
         caption.sentences.map((s) => sentence_case(s, proper).replace(/[.!]*$/, ".")).join(" ") ||
-        `${brand_name(brand)} ${family}${caption.size_mm ? ` ${caption.size_mm} mm` : ""}${caption.material ? ` in ${caption.material.toLowerCase().replace(/(\d+k)/, "$1")}` : ""}${caption.dial ? ` with a ${caption.dial.toLowerCase()} dial` : ""}${caption.year ? `, ${caption.year}` : ""}.`;
-    const scope = caption.box && caption.papers ? "Full set with box and warranty card." : caption.box ? "Comes with the box." : "Watch only.";
+        `${brand_label(brand)} ${family}.`;
+    const technical = [
+        caption.reference ? `Reference ${caption.reference}` : "",
+        caption.year ? `Year ${caption.year}` : "",
+        caption.movement ? `${caption.movement} movement` : "",
+        caption.material ? `${caption.material} case` : "",
+        caption.size_mm ? `${caption.size_mm} mm case` : "",
+        caption.dial ? `${caption.dial} dial` : "",
+        caption.bezel ? `${caption.bezel} bezel` : "",
+        caption.bracelet ? caption.bracelet : "",
+    ].filter(Boolean);
+    const specification_line = technical.length ? `${technical.join(" · ")}.` : "";
+    const scope = caption.box && caption.papers
+        ? "Includes the box and papers."
+        : caption.box
+          ? "Includes the box."
+          : caption.papers
+            ? "Includes the papers."
+            : "";
     const condition = caption.condition_score ? `Condition ${caption.condition_score}/10${caption.condition_note ? ` (${caption.condition_note})` : ""}.` : caption.is_new ? "Unworn." : "";
     const extras = caption.extras.length ? `With ${caption.extras.join(", ")}.` : "";
-    const description = [lead, scope, condition, extras].filter(Boolean).join(" ").replace(/\s+/g, " ");
+    const description = [lead, specification_line, scope, condition, extras].filter(Boolean).join(" ").replace(/\s+/g, " ");
 
     // Photos: the first one is the site's (cards, brand and collection tiles); the others are the import's.
     const square = (src: string, out: string) =>
@@ -232,12 +391,15 @@ for (const [i, dir] of dirs.entries()) {
             details,
         },
     });
-    note(`✓ ${dir.padStart(2)} ${brand_name(brand)} ${model}${caption.reference ? ` (${caption.reference})` : ""}: ${price_note}${guessed.length ? `; guessed ${guessed.join(", ")}` : ""}`);
+    note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${model}${caption.reference ? ` (${caption.reference})` : ""}: ${price_note}`);
 }
 
+if (built.length !== dirs.length) {
+    console.error(`Build integrity check failed: found ${dirs.length} product folders but generated ${built.length} products. Refusing to continue with an incomplete demo.`);
+    process.exit(1);
+}
 if (!built.length) {
-    console.log(built);
-    console.error("No watches found (each needs a folder with photos and a caption naming a known brand).");
+    console.error("No watch folders with product photos were found.");
     process.exit(1);
 }
 
@@ -304,7 +466,6 @@ if (existsSync(path.join(folder, "favicon.ico"))) {
 
 /** The logo's main bright colour (its gold, its blue…), used instead of the store's gold. */
 async function accent_of(file: string): Promise<string | undefined> {
-    return "#bf953f";
     const { data } = await sharp(file).resize(120, 120, { fit: "inside" }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
     const buckets = new Map<number, { n: number; r: number; g: number; b: number }>();
     for (let i = 0; i < data.length; i += 4) {
@@ -366,7 +527,7 @@ const counts = built.reduce<Record<string, Built[]>>((n, b) => ({ ...n, [b.piece
 const collections = Object.entries(counts)
     .sort((a, b) => b[1].length - a[1].length)
     .map(([key, list]) => ({ key, name: COLLECTION_NAMES[key as Collection], image: list[0].piece.images[0] }));
-const brands = [...new Set(built.map((b) => brand_name(b.piece.brand)))];
+const brands = [...new Set(built.map((b) => brand_label(b.piece.brand)))];
 const brand_list = brands.length > 1 ? `${brands.slice(0, -1).join(", ")} and ${brands.at(-1)}` : brands[0];
 const COUNTRIES: Record<string, string> = {
     mumbai: "India",
@@ -430,5 +591,5 @@ console.log(`City: ${city ?? "none found"} · WhatsApp: ${whatsapp ?? "none foun
 console.log(`Collections: ${collections.map((c) => `${c.name} (${counts[c.key].length})`).join(", ")}\n`);
 for (const line of report) console.log(line);
 console.log(
-    `\nCheck the watches above (titles, prices, guessed details), then import:\n  npx tsx --conditions=react-server scripts/create-demo.ts demos/${slug}.json   (local database; add --production for the live one)\nPreview: /${locale}/${slug}`,
+    `\nCheck the watches above (titles and prices), then import:\n  npx tsx --conditions=react-server scripts/create-demo.ts demos/${slug}.json   (local database; add --production for the live one)\nPreview: /${locale}/${slug}`,
 );

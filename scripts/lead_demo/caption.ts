@@ -18,6 +18,7 @@ export interface ParsedCaption {
     year?: number;
     material?: string;
     dial?: string;
+    bezel?: string;
     bracelet?: string;
     movement?: "Automatic" | "Manual" | "Quartz";
     box: boolean;
@@ -40,7 +41,7 @@ const BRANDS: [RegExp, string][] = [
     [/\bvan\s*cleef\s*(?:&|and)\s*arpels\b/i, "van cleef & arpels"],
     [/\bvacheron\s*constantin\b/i, "vacheron constantin"],
     [/\bjaeger[\s-]*le\s*coultre\b/i, "jaeger-lecoultre"],
-    [/\bpatek\s*philippe\b/i, "patek philippe"],
+    [/\bpatek(?:\s*philippe)?\b/i, "patek philippe"],
     [/\brichard\s*mille\b/i, "richard mille"],
     [/\ba\.?\s*lange\b/i, "a. lange & söhne"],
     [/\btag\s*heuer\b/i, "tag heuer"],
@@ -70,6 +71,7 @@ const BRANDS: [RegExp, string][] = [
     [/\bchopard\b/i, "chopard"],
     [/\bbvlgari\b|\bbulgari\b/i, "bvlgari"],
     [/\bblancpain\b/i, "blancpain"],
+    [/\bparmigiani(?:\s+fleurier)?\b/i, "parmigiani fleurier"],
 ];
 
 /** Prefer the explicit Brand field so a strap/accessory mention cannot mislabel the watch. */
@@ -78,12 +80,53 @@ function canonical_brand(value: string): string {
     return BRANDS.find(([rx]) => rx.test(cleaned))?.[1] ?? cleaned.toLowerCase().replace(/\s+/g, " ");
 }
 
-/** Reads the explicit Model field written into prepared seller captions. */
+/** Pick the brand mentioned first, not the first entry in the brand dictionary. */
+function brand_in_text(value: string): string | undefined {
+    const matches = BRANDS.flatMap(([pattern, brand]) => {
+        const match = pattern.exec(value);
+        return match ? [{ brand, index: match.index, length: match[0].length }] : [];
+    }).sort((a, b) => a.index - b.index || b.length - a.length);
+    return matches[0]?.brand;
+}
+
+/** Remove decorative symbols before a field label without stripping currency signs. */
+function plain_line(value: string): string {
+    return value.replace(/^[^\p{L}\p{N}₹€£$₺฿]+/u, "").trim();
+}
+
+/** A reference-like Model field is a reference number, not the watch's display model. */
+function model_reference(lines: string[]): string | undefined {
+    for (const source of lines) {
+        const line = plain_line(source);
+        const field = line.match(/^model\s*[-:]\s*(.+)$/i);
+        if (!field) continue;
+        const value = field[1].trim();
+        const code = value.match(/^([A-Z]{0,5}\d[A-Z0-9./-]{2,})(?=\s|$|[“”"'])/i);
+        if (code) return code[1].replace(/[.-]+$/, "").toUpperCase();
+    }
+    return undefined;
+}
+
+/** Read a human-readable Model field, but reject placeholders and reference codes. */
 function explicit_model(lines: string[]): string | undefined {
-    const line = lines.find((value) => /^model\s*:/i.test(value));
-    if (!line) return undefined;
-    const value = line.replace(/^model\s*:\s*/i, "").trim();
-    return value.replace(/[.;,\s]+$/, "").trim() || undefined;
+    for (const source of lines) {
+        const line = plain_line(source);
+        const field = line.match(/^model\s*[-:]\s*(.+)$/i);
+        if (!field) continue;
+        const value = field[1].replace(/[.;,\s]+$/, "").trim();
+        if (!value || value.length > 72 || /[.!?;]/.test(value)) return undefined;
+        if (/\b(?:not[\s-]*found|not[\s-]*available|unknown|unidentified|n\s*\/\s*a|none)\b/i.test(value)) return undefined;
+        if (/^[A-Z]{0,5}\d[A-Z0-9./-]{2,}(?:\s|$)/i.test(value)) return undefined;
+        return value;
+    }
+    return undefined;
+}
+
+/** Parse a clearly labelled amount only; never mistake a reference or case size for a price. */
+function amount_after_label(tail: string): number | undefined {
+    const value = tail.replace(/^\s*(?::\s*)?-?\s*/, "");
+    const match = value.match(/^(?:(?:₹|€|£|\$|₺|฿|RM|MYR|INR|EUR|USD|GBP|TRY|AED|RS\.?)\s*)?(\d[\d,.]*)(?=\s*(?:\/-|\.|-|$|\||,))/i);
+    return match ? amount(match[1]) : undefined;
 }
 
 /** Model families, longest first so "GMT-Master II" wins over "GMT". [regex, name, collection]. */
@@ -95,6 +138,7 @@ const FAMILIES: [RegExp, string, Collection][] = [
     [/gmt[\s-]*master\s*(ii|2)/i, "GMT-Master II", "gmt"],
     [/gmt[\s-]*master/i, "GMT-Master", "gmt"],
     [/sky[\s-]*dweller/i, "Sky-Dweller", "gmt"],
+    [/land[\s-]*dweller/i, "Land-Dweller", "sport"],
     [/explorer\s*(ii|2)/i, "Explorer II", "gmt"],
     [/explorer/i, "Explorer", "sport"],
     [/daytona/i, "Cosmograph Daytona", "chronograph"],
@@ -123,7 +167,12 @@ const FAMILIES: [RegExp, string, Collection][] = [
     [/royal\s*oak\s*offshore/i, "Royal Oak Offshore", "chronograph"],
     [/royal\s*oak/i, "Royal Oak", "sport"],
     [/nautilus/i, "Nautilus", "sport"],
+    [/aquanaut[\s-]*luce/i, "Aquanaut Luce", "sport"],
     [/aquanaut/i, "Aquanaut", "sport"],
+    [/gondolo/i, "Gondolo", "classic"],
+    [/world[\s-]*time/i, "World Time", "gmt"],
+    [/twenty[~\s-]*4/i, "Twenty~4", "classic"],
+    [/tonda(?:\s+pf)?/i, "Tonda PF", "classic"],
     [/calatrava/i, "Calatrava", "classic"],
     [/black\s*bay\s*chrono/i, "Black Bay Chrono", "chronograph"],
     [/black\s*bay/i, "Black Bay", "diver"],
@@ -135,13 +184,14 @@ const FAMILIES: [RegExp, string, Collection][] = [
 ];
 
 /** Known nicknames (Rolex mostly), kept in quotes after the model. */
-const NICKNAMES = ["starbucks", "kermit", "hulk", "batman", "batgirl", "pepsi", "sprite", "root beer", "bluesy", "zombie", "panda", "wimbledon", "smurf", "polar", "coke", "bruce wayne", "rootbeer", "chocolate", "sundust", "bluesea", "ice blue"];
+const NICKNAMES = ["starbucks", "kermit", "hulk", "batman", "batgirl", "pepsi", "sprite", "root beer", "bluesy", "zombie", "panda", "wimbledon", "smurf", "polar", "coke", "bruce wayne", "rootbeer"];
 
-const DIAL_COLOURS = ["mother of pearl", "champagne", "chocolate", "sundust", "slate grey", "slate", "black", "blue", "white", "green", "silver", "grey", "gray", "brown", "pink", "red", "yellow", "gold", "salmon", "ice blue", "meteorite"];
+const DIAL_COLOURS = ["mother of pearl", "mint green", "blue-grey", "mop", "slate grey", "ice blue", "champagne", "chocolate", "sundust", "pistachio", "opaline", "olive", "salmon", "meteorite", "slate", "black", "blue", "white", "green", "silver", "grey", "gray", "brown", "pink", "red", "yellow", "gold"];
 
 /** Emojis, markdown stars and the "‼️" kind of punctuation. */
 function clean(text: string): string {
     return text
+        .normalize("NFKC")
         .replace(/\p{Extended_Pictographic}|\u{FE0F}|\u{200D}|[\u{1F1E6}-\u{1F1FF}]/gu, "")
         .replace(/[*_]+/g, "")
         .replace(/[–—]/g, "-")
@@ -185,104 +235,165 @@ const CALL_TO_ACTION = /\b(dm|whatsapp|wa\.me|feel free|shipping|deal|steal|quer
 
 export function parse_caption(raw: string, default_currency: Currency = "INR"): ParsedCaption {
     const text = clean(raw);
-    const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    const lines = text.split(/\r?\n/).map((line) => plain_line(line)).filter(Boolean);
     const upper = text.toUpperCase();
     const out: ParsedCaption = { box: false, papers: false, is_new: false, extras: [], sentences: [] };
 
+    // Product details normally appear near the top. Searching the first several lines avoids
+    // picking up a different brand/model from the seller's footer, hashtags, or catalogue list.
+    const heading = lines.slice(0, 8).join(" ");
     const brand_line = lines.find((line) => /^brand\s*:/i.test(line));
     const explicit_brand = brand_line?.replace(/^brand\s*:\s*/i, "").trim();
+    const hashtag_line = lines.filter((line) => line.includes("#")).join(" ");
     out.brand = explicit_brand
         ? canonical_brand(explicit_brand)
-        : BRANDS.find(([rx]) => rx.test(text))?.[1];
+        : brand_in_text(heading) ?? brand_in_text(hashtag_line);
 
-    const family = FAMILIES.find(([rx]) => rx.test(text));
+    const family = FAMILIES.find(([pattern]) => pattern.test(heading || text));
     out.model = explicit_model(lines);
-    // The builder uses `family` as its display model. Use the explicit Model field
-    // whenever present, falling back to the legacy family recognizer for old captions.
-    out.family = out.model ?? family?.[1];
+    // Prefer a recognised family name. Only use a human-readable Model field when no family matched.
+    out.family = family?.[1] ?? out.model;
     out.collection = family?.[2];
 
-    // Size: "41MM", "41 mm", "41MM X 31MM" (the first number is the case size).
-    const size = text.match(/\b(\d{2}(?:\.\d)?)\s*mm\b/i);
+    // Size: the first millimetre value is the case diameter/size (e.g. 43.5 × 31.4 mm).
+    const size = heading.match(/\b(\d{2}(?:\.\d)?)\s*mm\b/i) ?? text.match(/\b(\d{2}(?:\.\d)?)\s*mm\b/i);
     if (size) out.size_mm = Number(size[1]);
 
-    // Reference: "REF. NO.:- 126610LV", "REF:-126713GRNR", "REF. NO. :- 123.10.35.20.02.001"; else a Rolex-style number in the title.
-    const ref = text.match(/\bref(?:erence)?\.?\s*(?:no\.?)?\s*[:\-.\s]*\s*([A-Z0-9][A-Z0-9./-]{2,})/i);
-    if (ref) out.reference = ref[1].replace(/[.-]+$/, "").toUpperCase();
-    else {
-        const bare = lines.slice(0, 4).join(" ").match(/\b(1[0-9]{4,5}[A-Z]{0,6}|2[0-9]{5}[A-Z]{0,6}|3[0-9]{5}[A-Z]{0,6}|PAM\d{3,5})\b/);
-        if (bare) out.reference = bare[1];
+    // References must follow an explicit Ref/Reference label, or a reference-like Model field.
+    // The word boundary prevents false matches inside words such as "refined" and "refreshing".
+    const ref = text.match(/\b(?:ref|reference)\b\.?\s*(?:no\.?)?\s*(?::\s*-?|[-#]\s*)?([A-Z0-9][A-Z0-9./-]{2,})/i);
+    const labelled_reference = ref?.[1]?.replace(/[.-]+$/, "").toUpperCase();
+    const model_ref = model_reference(lines);
+    const valid_reference = (value: string | undefined) =>
+        value && /\d/.test(value) && !/NOT[\s-]*FOUND|NOT[\s-]*AVAILABLE|UNKNOWN|UNAVAILABLE|MODEL[\s-]*NOT/i.test(value)
+            ? value
+            : undefined;
+    out.reference = valid_reference(labelled_reference) ?? valid_reference(model_ref);
+    if (!out.reference) {
+        const searchable_heading = lines.slice(0, 5).filter((line) => !/\b(?:year|size|price|condition)\b/i.test(line)).join(" ");
+        const bare = searchable_heading.match(/\b([A-Z]{0,4}\d{5,}[A-Z0-9./-]*|\d{4}\/[A-Z0-9.-]+)\b/i);
+        if (bare && !/^20\d{2}$/.test(bare[1])) out.reference = bare[1].toUpperCase();
     }
 
-    // Year: "FULL SET – 2023", "DATED 2024", "(2023)", "DECEMBER 2020" — never inside a price.
-    for (const line of lines) {
-        if (/price|mrp|retail|₹|\/-/i.test(line)) continue;
-        const y = line.match(/\b(19[5-9]\d|20[0-3]\d)\b/);
-        if (y) {
-            out.year = Number(y[1]);
-            break;
+    // Prefer labelled years. A 1950 in a model name (e.g. Luminor 1950) is not a production year.
+    const labelled_year = lines
+        .map((line) => line.match(/\b(?:year|dated)\s*[:\-]?\s*(19[5-9]\d|20[0-3]\d)\b/i))
+        .find(Boolean);
+    if (labelled_year) out.year = Number(labelled_year[1]);
+    else {
+        const new_or_preowned_year = lines
+            .slice(0, 8)
+            .filter((line) => /\b(?:brand[\s-]+new|unworn|preowned|pre-owned|new old stock)\b/i.test(line))
+            .map((line) => line.match(/\b(20[0-3]\d)\b/))
+            .find(Boolean);
+        if (new_or_preowned_year) out.year = Number(new_or_preowned_year[1]);
+        else {
+            const product_year = lines.slice(0, 8)
+                .filter((line) => /\b(?:rolex|patek|cartier|omega|tudor|audemars|watch|timepiece)\b/i.test(line))
+                .map((line) => line.match(/\b(20[0-3]\d)\b/))
+                .find(Boolean);
+            if (product_year) out.year = Number(product_year[1]);
         }
     }
 
-    const nickname = text.match(/"([^"]{3,20})"/)?.[1] ?? NICKNAMES.find((n) => new RegExp(`\\b${n}\\b`, "i").test(text));
+    const nickname = heading.match(/[“"]([^”"]{3,24})[”"]/)?.[1]
+        ?? NICKNAMES.find((name) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}\\b`, "i").test(heading));
     if (nickname) out.nickname = title_case(nickname);
 
-    // Material.
+    // Case material, including common precious-metal wording used in the supplied captions.
+    const carat_gold = upper.match(/\b(14|18|22)\s*[- ]?CARAT\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/);
     const two_tone = upper.match(/STEEL\s*(?:&|AND)?\s*(YELLOW|ROSE|WHITE|EVEROSE)?\s*GOLD/);
-    if (two_tone) out.material = `Steel & ${two_tone[1] ? title_case(two_tone[1]) + " " : ""}Gold`;
-    else if (/(\d{2})\s*K[T]?\s*(ROSE|YELLOW|WHITE|RED)\s*GOLD/.test(upper)) {
-        const m = upper.match(/(\d{2})\s*K[T]?\s*(ROSE|YELLOW|WHITE|RED)\s*GOLD/)!;
-        out.material = `${m[1]}k ${title_case(m[2])} Gold`;
-    } else if (/(ROSE|YELLOW|WHITE|RED) GOLD/.test(upper)) out.material = `18k ${title_case(upper.match(/(ROSE|YELLOW|WHITE|RED) GOLD/)![1])} Gold`;
-    else if (/TITANIUM/.test(upper)) out.material = "Titanium";
-    else if (/CERAMIC CASE/.test(upper)) out.material = "Ceramic";
+    if (carat_gold) out.material = `${carat_gold[1]}k ${title_case(carat_gold[2])} Gold`;
+    else if (two_tone) out.material = `Steel & ${two_tone[1] ? title_case(two_tone[1]) + " " : ""}Gold`;
+    else if (/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/.test(upper)) {
+        const match = upper.match(/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/)!;
+        out.material = `${match[1]}k ${title_case(match[2])} Gold`;
+    } else if (/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/.test(upper)) {
+        out.material = `${title_case(upper.match(/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/)![1])} Gold`;
+    } else if (/\bTITANIUM\b/.test(upper)) out.material = "Titanium";
+    else if (/\bCERAMIC CASE\b/.test(upper)) out.material = "Ceramic";
+    else if (/\bOYSTERSTEEL\b/.test(upper)) out.material = "Oystersteel";
     else if (/\bSTEEL\b/.test(upper)) out.material = "Stainless Steel";
 
-    // Dial: "BLUE INDEX DIAL", "BLACK DIAMOND DIAL", "SLATE GREY DIAL", or a dial nickname line ("CHOCOLATE DIAMOND").
-    const dial_text = upper.match(/([A-Z][A-Z ]{2,30}?)\s+DIAL/)?.[1].toLowerCase() ?? "";
-    // Without "… DIAL", a colour word in the first lines (not one of a material: "ROSE GOLD", "STEEL & GOLD").
-    const title_lines = lines.slice(0, 4).filter((l) => !/GOLD|STEEL|SILVER/i.test(l)).join(" ");
-    const colour = DIAL_COLOURS.find((c) => dial_text.includes(c)) ?? DIAL_COLOURS.filter((c) => !/gold|silver|yellow|white/.test(c)).find((c) => new RegExp(`\\b${c}\\b`, "i").test(title_lines));
-    if (colour) out.dial = title_case(colour.replace("gray", "grey")) + (/DIAMOND/.test(upper) && !/BEZEL/.test(upper.match(/DIAMOND[^\n]{0,15}/)?.[0] ?? "") ? " Diamond" : "");
+    // Preserve the dial's actual name/finish while avoiding the preceding brand or case material.
+    for (const line of lines) {
+        const dial_index = line.search(/\bDIAL\b/i);
+        if (dial_index < 0) continue;
+        const before_dial = line.slice(0, dial_index).split(/\s[-–—]\s|\s\|\s|\s\/\s/).at(-1)?.trim() ?? "";
+        const words = before_dial.split(/\s+/).filter(Boolean);
+        const dial_prefix = words.slice(-5).join(" ");
+        const colour = [...DIAL_COLOURS].sort((a, b) => b.length - a.length)
+            .find((candidate) => new RegExp(`\\b${candidate.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}\\b`, "i").test(dial_prefix));
+        let dial = dial_prefix;
+        if (colour) {
+            const colour_index = dial_prefix.toLowerCase().lastIndexOf(colour.toLowerCase());
+            const after_colour = dial_prefix.slice(colour_index + colour.length).trim().split(/\s+/).filter(Boolean);
+            const qualifiers = new Set([
+                "diamond", "diamonds", "diamond-set", "index", "indices", "sunburst", "jubilee",
+                "grande", "tapisserie", "satin", "brushed", "guilloche", "guilloché", "meteorite",
+                "roman", "arabic", "numerals", "markers", "mother", "of", "pearl", "mop",
+            ]);
+            const accepted = after_colour.filter((word) => qualifiers.has(word.toLowerCase().replace(/[^\p{L}-]/gu, "")));
+            // Keep recognised dial descriptors only; don't attach unrelated marketing or Thai text.
+            dial = [colour, ...accepted].join(" ");
+            if (/^mop$/i.test(colour)) dial = "Mother Of Pearl";
+        } else if (/\b(?:refined|refreshing|design|elegant|timeless|stunning|beautiful|iconic)\b/i.test(dial)) {
+            dial = "";
+        }
+        dial = dial.replace(/^(?:the\s+)?(?:stunning|striking|beautiful|elegant|iconic|classic)\s+/i, "").trim();
+        if (dial) out.dial = title_case(dial);
+        break;
+    }
 
-    if (/JUBILEE/.test(upper)) out.bracelet = "Jubilee bracelet";
-    else if (/OYSTERFLEX/.test(upper)) out.bracelet = "Oysterflex bracelet";
-    else if (/PRESIDENT/.test(upper)) out.bracelet = "President bracelet";
-    else if (/OYSTER BRACELET/.test(upper)) out.bracelet = "Oyster bracelet";
-    else if (/RUBBER/.test(upper)) out.bracelet = "Rubber strap";
-    else if (/LEATHER|ALLIGATOR|STRAP/.test(upper)) out.bracelet = "Leather strap";
+    // Bezel description, e.g. Fluted, Blue Cerachrom, Diamond-Set, or Ring Command.
+    const bezel_match = upper.match(/([A-Z][A-Z0-9'’-]*(?:\s+[A-Z][A-Z0-9'’-]*){0,5})\s+BEZEL\b/);
+    if (bezel_match) out.bezel = title_case(bezel_match[1].trim());
 
-    if (/QUARTZ/.test(upper)) out.movement = "Quartz";
-    else if (/MANUAL|HAND[\s-]*WOUND/.test(upper)) out.movement = "Manual";
-    else if (/AUTOMATIC|CO-AXIAL|CALIBRE|CALIBER/.test(upper)) out.movement = "Automatic";
+    if (/\bOYSTERFLEX\b/.test(upper)) out.bracelet = "Oysterflex bracelet";
+    else if (/\bJUBILEE\b/.test(upper)) out.bracelet = "Jubilee bracelet";
+    else if (/\bPRESIDENT(?:IAL)?\b/.test(upper)) out.bracelet = "President bracelet";
+    else if (/\bOYSTER BRACELET\b/.test(upper)) out.bracelet = "Oyster bracelet";
+    else if (/\bINTEGRATED (?:METAL )?BRACELET\b/.test(upper)) out.bracelet = "Integrated bracelet";
+    else if (/\bCOMPOSITE STRAP\b/.test(upper)) out.bracelet = "Composite strap";
+    else if (/\bALLIGATOR\b/.test(upper)) out.bracelet = "Alligator leather strap";
+    else if (/\bRUBBER\b/.test(upper)) out.bracelet = "Rubber strap";
+    else if (/\bLEATHER|STRAP\b/.test(upper)) out.bracelet = "Leather strap";
 
-    // Box and papers.
-    const full = /FULL SET/.test(upper);
-    out.box = full || /\bBOX\b/.test(upper);
-    out.papers = !/NO CARD|NO PAPERS|WITHOUT (CARD|PAPERS)/.test(upper) && (full || /\bCARD\b|PAPERS|WARRANTY/.test(upper));
-    if (/ONLY WATCH\b(?!\s*&|\s*AND)|WATCH ONLY/.test(upper)) out.box = out.papers = false;
+    if (/\bQUARTZ\b/.test(upper)) out.movement = "Quartz";
+    else if (/\bMANUAL\b|HAND[\s-]*WOUND/.test(upper)) out.movement = "Manual";
+    else if (/\bAUTOMATIC\b|CO-AXIAL|\bCALIBRE\b|\bCALIBER\b/.test(upper)) out.movement = "Automatic";
 
-    const cond = text.match(/condition\s*[:\-\s]*\s*(\d+(?:\.\d)?)\s*\/\s*10\s*(?:\(\s*([^)]+?)\s*\))?/i);
+    // Box and papers, including singular "paper" and explicit negatives.
+    const full = /\bFULL\s+SET\b/.test(upper);
+    const watch_only = /\bONLY WATCH\b|\bWATCH ONLY\b/.test(upper);
+    const no_box = /\bNO BOX\b|\bWITHOUT BOX\b/.test(upper);
+    const no_papers = /\bNO (?:CARD|PAPERS?)\b|\bWITHOUT (?:CARD|PAPERS?)\b/.test(upper);
+    out.box = !watch_only && !no_box && (full || /\bBOX\b/.test(upper));
+    out.papers = !watch_only && !no_papers && (full || /\bCARD\b|\bPAPERS?\b|\bWARRANTY\b/.test(upper));
+
+    const cond = text.match(/\bcondition\s*[:\-\s]*\s*(\d+(?:\.\d+)?)\s*\/\s*10\s*(?:\(\s*([^)]+?)\s*\))?/i);
     if (cond) {
         out.condition_score = Number(cond[1]);
         if (cond[2]) out.condition_note = cond[2].toLowerCase().replace(/supermint/, "super mint");
     }
     out.is_new = /\b(UNWORN|BRAND NEW|NEW WATCH)\b/.test(upper);
 
-    // Prices: "PRICE:- 1,75,000/-" (the asking price), "MRP"/"RETAIL" (the list price).
+    // Only take a number that immediately follows a price label. This prevents Ref.126610LN
+    // from becoming a selling price merely because "Price" appears later on the same line.
     for (const line of lines) {
-        const n = line.match(/(?:₹|€|\$|£|\bINR\b|\bRS\.?)?\s*(\d{1,3}(?:[.,]\d{2,3})+(?:\.\d+)?|\d{4,})\s*(?:\/-)?/);
-        if (!n) continue;
-        const value = amount(n[1]);
-        if (!value || value < 500) continue;
-        const cur = currency_of(line, default_currency);
-        if (/\b(MRP|RETAIL)\b/i.test(line)) out.retail ??= { amount: value, currency: cur };
-        else if (/\bPRICE\b|₹|€|\$|£/i.test(line)) out.price ??= { amount: value, currency: cur };
+        const labels = [...line.matchAll(/\b(our\s+price|retail(?:\s+price)?|list\s+price|mrp|price)\b/gi)];
+        for (const label of labels) {
+            const value = amount_after_label(line.slice((label.index ?? 0) + label[0].length));
+            if (!value || value < 500) continue;
+            const currency = currency_of(line, default_currency);
+            if (/\b(?:mrp|retail|list\s+price)\b/i.test(label[0])) out.retail ??= { amount: value, currency };
+            else out.price ??= { amount: value, currency };
+        }
     }
 
-    if (/FULL LINKS/.test(upper)) out.extras.push("full links");
+    if (/\bFULL LINKS\b/.test(upper)) out.extras.push("full links");
     if (/LINK SHORT/.test(upper)) out.extras.push(title_case(upper.match(/\d+\s*LINK SHORT/)?.[0] ?? "a link short").toLowerCase());
-    if (/BOTH (ORIGINAL )?TAGS/.test(upper)) out.extras.push("both original tags");
+    if (/BOTH (?:ORIGINAL )?TAGS/.test(upper)) out.extras.push("both original tags");
     if (/EXTRA STRAP/.test(upper)) out.extras.push("an extra strap");
     if (/ONLINE REGISTERED/.test(upper)) out.extras.push("online registered");
     if (/SEE[\s-]*THROUGH|EXHIBITION CASEBACK/.test(upper)) out.extras.push("see-through caseback");
@@ -293,7 +404,7 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
     const wa = raw.match(/wa\.me\/\+?(\d{8,15})/i) ?? raw.match(/whats\s*app[^\n\d+]*(\+?\d[\d\s]{8,16}\d)/i);
     if (wa) out.whatsapp = wa[1].replace(/\D/g, "");
 
-    // Descriptive sentences: long lines that are neither fields nor calls to action.
+    // Descriptive sentences: keep the seller's prose but exclude metadata and calls to action.
     for (const line of lines) {
         if (line.split(/\s+/).length < 9 || !NARRATIVE.test(line) || FIELD_LINE.test(line) || CALL_TO_ACTION.test(line)) continue;
         out.sentences.push(line);
