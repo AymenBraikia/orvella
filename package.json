@@ -12,6 +12,8 @@
         "add-watches": "node scripts/add-watches.ts",
         "ensure-indexes": "node scripts/ensure-indexes.ts",
         "check-links": "node scripts/check-links.ts",
+        "add-leads": "npx tsx scripts/build-create-demo.ts",
+        "help": "echo \"available commands are add-leads | dev | build | start | lint | create-admin | add-watches | ensure-indexes | check-links | test\"",
         "test": "vitest run"
     },
     "dependencies": {

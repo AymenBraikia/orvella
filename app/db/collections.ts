@@ -10,7 +10,7 @@ import { Item } from "@/types/item";
 import type { StoreSettings } from "@/types/settings";
 import type { Enquiry } from "@/types/enquiry";
 import type { PitchLead } from "@/types/pitch_lead";
-import type { PrivateDemo, PrivateDemoData, PrivateDemoPhoto } from "@/types/private_demo";
+import type { PrivateDemo, PrivateDemoData, PrivateDemoPhoto, Visitor } from "@/types/private_demo";
 
 let client: MongoClient | null = null;
 
