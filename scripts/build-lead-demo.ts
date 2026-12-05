@@ -16,14 +16,16 @@
  *                                        with photos to be skipped; it gets safe fallback metadata.
  *
  * Options: --name "Store Name" (default: the folder name), --slug, --locale en, --instagram handle,
- * --rate INR=98 (units of a currency per euro; prices are stored in EUR), --photos 6 (per watch),
+ * --rate INR=98 (units of a currency per euro; prices are stored in EUR),
+ * --photos N (optional cap on photos per watch; by default EVERY photo in the watch's folder is used),
  * --hero <watch folder> (its first photo for the hero; default: the darkest first photo).
  *
- * Captions are read by scripts/lead_demo/caption.ts. Anything a caption does not give is filled with
- * a realistic default (movement, bracelet, water resistance…), and a watch without a price keeps the
- * one already in the config (edit it there): the report at the end lists what to check. The
- * originals are never changed; photos other than each watch's first go to <folder>/.web/ (used by
- * the import only, so the site and the repository stay small).
+ * Captions are read by scripts/lead_demo/caption.ts. Anything a caption does not give is left out
+ * rather than invented, and a watch without a price keeps the one already in the config (edit it
+ * there): the report at the end lists what to check. The originals are never changed. Every photo of
+ * each watch is resized to 1200x1200 and written to public/demos/<slug>/ as watch-<n>.jpg (the first
+ * photo) and watch-<n>-2.jpg, watch-<n>-3.jpg... (the rest), and all of them are listed in the
+ * piece's "images".
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, copyFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -41,7 +43,7 @@ const flag = (name: string) => {
 };
 const folder = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 if (!folder || !existsSync(folder)) {
-    console.error('Usage: npx tsx scripts/build-lead-demo.ts "<folder>" [--name "Store Name"] [--slug slug] [--locale en] [--instagram handle] [--rate INR=98] [--photos 6]');
+    console.error('Usage: npx tsx scripts/build-lead-demo.ts "<folder>" [--name "Store Name"] [--slug slug] [--locale en] [--instagram handle] [--rate INR=98] [--photos N]');
     process.exit(1);
 }
 const name = (flag("name") ?? path.basename(folder).replace(/[-_]+/g, " ")).trim().replace(/\b\p{L}/gu, (c) => c.toUpperCase());
@@ -50,11 +52,22 @@ const slug =
     name
         .toLowerCase()
         .normalize("NFD")
-        .replace(/[̀-ͯ]/g, "")
+        .replace(/[\u0300-\u036f]/g, "")
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/^-|-$/g, "");
 const locale = (flag("locale") ?? "en") as DemoStoreSource["locale"];
-const photos_per_watch = Math.min(8, Number(flag("photos") ?? 6));
+
+/** Every photo in a watch's folder is used unless --photos N asks for a cap. */
+let max_photos = Infinity;
+if (flag("photos") !== undefined) {
+    const n = Number(flag("photos"));
+    if (!Number.isInteger(n) || n < 1) {
+        console.error(`--photos must be a whole number of at least 1 (got "${flag("photos")}"). Leave it out to use every photo.`);
+        process.exit(1);
+    }
+    max_photos = n;
+}
+
 /** Units of each currency per euro (store prices are EUR). Override with --rate INR=97. */
 const RATES: Record<Currency, number> = { EUR: 1, INR: 98, USD: 1.08, GBP: 0.85, TRY: 38, AED: 3.97 };
 for (const r of args.filter((_, i) => args[i - 1] == "--rate")) {
@@ -63,10 +76,8 @@ for (const r of args.filter((_, i) => args[i - 1] == "--rate")) {
 }
 
 const OUT = path.join("public", "demos", slug);
-const WEB = path.join(folder, ".web");
 const site = (file: string) => `/demos/${slug}/${file}`;
 mkdirSync(OUT, { recursive: true });
-mkdirSync(WEB, { recursive: true });
 
 const report: string[] = [];
 const note = (line: string) => report.push(line);
@@ -77,12 +88,55 @@ const COLLECTION_NAMES: Record<Collection, string> = { diver: "Diver", gmt: "GMT
 /** Families named with their case size, like the catalogue ("Datejust 41"). */
 const SIZED = /^(Datejust|Day-Date|Yacht-Master|Oyster Perpetual|Constellation)$/;
 const PROPER = [
-    "Rolex", "Omega", "Panerai", "Cartier", "Tudor", "IWC", "Hublot", "Breitling",
-    "Patek Philippe", "Audemars Piguet", "Seiko", "Fossil", "Aigner", "Bell & Ross", "TAG Heuer",
-    "Longines", "Tissot", "Citizen", "Casio", "Oris", "Rado", "Zenith", "Hamilton", "Grand Seiko",
-    "Jaeger-LeCoultre", "Vacheron Constantin", "Richard Mille", "Blancpain", "Breguet", "Nomos", "Mido", "Orient",
-    "Cerachrom", "Rolesor", "Everose", "Oyster", "Jubilee", "Oysterflex", "Luminor", "Marina",
-    "Submariner", "Daytona", "Datejust", "GMT-Master II", "Sky-Dweller", "Yacht-Master", "Constellation", "Co-Axial", "Tank",
+    "Rolex",
+    "Omega",
+    "Panerai",
+    "Cartier",
+    "Tudor",
+    "IWC",
+    "Hublot",
+    "Breitling",
+    "Patek Philippe",
+    "Audemars Piguet",
+    "Seiko",
+    "Fossil",
+    "Aigner",
+    "Bell & Ross",
+    "TAG Heuer",
+    "Longines",
+    "Tissot",
+    "Citizen",
+    "Casio",
+    "Oris",
+    "Rado",
+    "Zenith",
+    "Hamilton",
+    "Grand Seiko",
+    "Jaeger-LeCoultre",
+    "Vacheron Constantin",
+    "Richard Mille",
+    "Blancpain",
+    "Breguet",
+    "Nomos",
+    "Mido",
+    "Orient",
+    "Cerachrom",
+    "Rolesor",
+    "Everose",
+    "Oyster",
+    "Jubilee",
+    "Oysterflex",
+    "Luminor",
+    "Marina",
+    "Submariner",
+    "Daytona",
+    "Datejust",
+    "GMT-Master II",
+    "Sky-Dweller",
+    "Yacht-Master",
+    "Constellation",
+    "Co-Axial",
+    "Tank",
 ];
 
 /** Brand names are detected in the first caption paragraph only. This avoids mistaking an accessory
@@ -137,7 +191,9 @@ function normalise_caption_heading(value: string): string {
 /** A placeholder or a sentence must never be used as a model name or a URL slug. */
 function safe_model_name(value: string | undefined): string | undefined {
     if (!value) return undefined;
-    const cleaned = normalise_caption_heading(value).replace(/[.;,\s]+$/, "").trim();
+    const cleaned = normalise_caption_heading(value)
+        .replace(/[.;,\s]+$/, "")
+        .trim();
     if (!cleaned || cleaned.length > 64 || cleaned.split(/\s+/).length > 7) return undefined;
     if (/[.!?;|]/.test(cleaned)) return undefined;
     if (/\b(?:not[\s-]*found|not[\s-]*available|unknown|unidentified|n\s*\/\s*a|none|placeholder)\b/i.test(cleaned)) return undefined;
@@ -253,11 +309,7 @@ const captions = dirs.map((_, i) => {
     // brand mentioned only as an accessory or comparison.
     const brand = detect_brand_in_heading(heading) ?? (parsed.brand || "unbranded");
     const family = family_from_heading(heading) ?? safe_model_name(parsed.family) ?? "Watch";
-    const collection = /\b(diver|submariner|seamaster|aquaracer)\b/i.test(`${heading} ${family}`)
-        ? "diver"
-        : /\b(chronograph|chrono|pogue|bari)\b/i.test(`${heading} ${family}`)
-          ? "chronograph"
-          : parsed.collection ?? "classic";
+    const collection = /\b(diver|submariner|seamaster|aquaracer)\b/i.test(`${heading} ${family}`) ? "diver" : /\b(chronograph|chrono|pogue|bari)\b/i.test(`${heading} ${family}`) ? "chronograph" : (parsed.collection ?? "classic");
     return {
         ...parsed,
         brand,
@@ -293,11 +345,12 @@ for (const [i, dir] of dirs.entries()) {
     while (used_slugs.has(piece_slug)) piece_slug += `-${slug_part(dir)}`;
     used_slugs.add(piece_slug);
 
-    // A watch corrected by hand in the config ("locked": true) is kept as it is.
+    // A watch corrected by hand in the config ("locked": true) is kept as it is
+    // (including its images: remove "locked" from it to rebuild it with all its photos).
     const locked = previous?.pieces.find((p) => p.slug == piece_slug && p.locked);
     if (locked) {
         built.push({ dir, caption, first_photo: path.join(folder, dir, photos[0]), piece: locked as DemoStorePiece<string> });
-        note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${locked.model}: locked, kept from the config`);
+        note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${locked.model}: locked, kept from the config (its images were NOT rebuilt)`);
         continue;
     }
 
@@ -337,9 +390,7 @@ for (const [i, dir] of dirs.entries()) {
 
     // Description: the caption's own sentences, then condition, scope of delivery and extras.
     const proper = [brand_label(brand), ...PROPER, ...(caption.nickname ? [caption.nickname] : [])];
-    const lead =
-        caption.sentences.map((s) => sentence_case(s, proper).replace(/[.!]*$/, ".")).join(" ") ||
-        `${brand_label(brand)} ${family}.`;
+    const lead = caption.sentences.map((s) => sentence_case(s, proper).replace(/[.!]*$/, ".")).join(" ") || `${brand_label(brand)} ${family}.`;
     const technical = [
         caption.reference ? `Reference ${caption.reference}` : "",
         caption.year ? `Year ${caption.year}` : "",
@@ -351,28 +402,24 @@ for (const [i, dir] of dirs.entries()) {
         caption.bracelet ? caption.bracelet : "",
     ].filter(Boolean);
     const specification_line = technical.length ? `${technical.join(" · ")}.` : "";
-    const scope = caption.box && caption.papers
-        ? "Includes the box and papers."
-        : caption.box
-          ? "Includes the box."
-          : caption.papers
-            ? "Includes the papers."
-            : "";
+    const scope = caption.box && caption.papers ? "Includes the box and papers." : caption.box ? "Includes the box." : caption.papers ? "Includes the papers." : "";
     const condition = caption.condition_score ? `Condition ${caption.condition_score}/10${caption.condition_note ? ` (${caption.condition_note})` : ""}.` : caption.is_new ? "Unworn." : "";
     const extras = caption.extras.length ? `With ${caption.extras.join(", ")}.` : "";
     const description = [lead, specification_line, scope, condition, extras].filter(Boolean).join(" ").replace(/\s+/g, " ");
 
-    // Photos: the first one is the site's (cards, brand and collection tiles); the others are the import's.
+    // Photos: every photo in the watch's folder (or the first --photos N) is resized and published
+    // with the site. The first keeps the name watch-<dir>.jpg (cards, brand and collection tiles use
+    // it); the rest are watch-<dir>-2.jpg, watch-<dir>-3.jpg...
     const square = (src: string, out: string) =>
         sharp(src).rotate().resize(1200, 1200, { fit: "cover", position: "centre", withoutEnlargement: true }).withIccProfile("srgb").jpeg({ quality: 82, mozjpeg: true, progressive: true }).toFile(out);
-    const first = `watch-${dir}.jpg`;
-    await square(path.join(folder, dir, photos[0]), path.join(OUT, first));
-    const import_photos: string[] = [];
-    for (const [j, photo] of photos.slice(1, photos_per_watch).entries()) {
-        const out = path.join(WEB, `${dir}-${j + 2}.jpg`);
-        await square(path.join(folder, dir, photo), out);
-        import_photos.push(out.replace(/\\/g, "/"));
+    const selected = photos.slice(0, max_photos);
+    const photo_urls: string[] = [];
+    for (const [j, photo] of selected.entries()) {
+        const file = j === 0 ? `watch-${dir}.jpg` : `watch-${dir}-${j + 1}.jpg`;
+        await square(path.join(folder, dir, photo), path.join(OUT, file));
+        photo_urls.push(site(file));
     }
+    if (selected.length < photos.length) note(`• ${dir}: used ${selected.length} of ${photos.length} photos (--photos ${max_photos})`);
 
     built.push({
         dir,
@@ -384,14 +431,13 @@ for (const [i, dir] of dirs.entries()) {
             model,
             ...(price ? { price } : { price: 99999 }),
             description,
-            images: [site(first)],
-            ...(import_photos.length ? { import_photos } : {}),
+            images: photo_urls,
             collection,
             ...(caption.dial ? { dial: caption.dial } : {}),
             details,
         },
     });
-    note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${model}${caption.reference ? ` (${caption.reference})` : ""}: ${price_note}`);
+    note(`✓ ${dir.padStart(2)} ${brand_label(brand)} ${model}${caption.reference ? ` (${caption.reference})` : ""}: ${photo_urls.length} photo${photo_urls.length == 1 ? "" : "s"}, ${price_note}`);
 }
 
 if (built.length !== dirs.length) {
@@ -591,5 +637,5 @@ console.log(`City: ${city ?? "none found"} · WhatsApp: ${whatsapp ?? "none foun
 console.log(`Collections: ${collections.map((c) => `${c.name} (${counts[c.key].length})`).join(", ")}\n`);
 for (const line of report) console.log(line);
 console.log(
-    `\nCheck the watches above (titles and prices), then import:\n  npx tsx --conditions=react-server scripts/create-demo.ts demos/${slug}.json   (local database; add --production for the live one)\nPreview: /${locale}/${slug}`,
+    `\nCheck the watches above (titles, photo counts and prices), then import:\n  npx tsx --conditions=react-server scripts/create-demo.ts demos/${slug}.json   (local database; add --production for the live one)\nPreview: /${locale}/${slug}`,
 );
