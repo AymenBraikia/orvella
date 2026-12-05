@@ -67,19 +67,21 @@ export default function proxy(request: NextRequest) {
 
     console.clear();
     // Pitch links exist on the demo only: a dealer's shop ignores ?ref= and stores no visitor data.
-    if (DISABLE_DZ && (request.headers.get("cf-ipcountry") || request.headers.get("x-vercel-ip-country") || "").toUpperCase() == "DZ") {
-        console.log("skipped algerian ip");
-        return response;
-    } else if (!request.cookies.get("ip")?.value) {
-        const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
+    if (process.env.NODE_ENV == "production") {
+        if (DISABLE_DZ && (request.headers.get("cf-ipcountry") || request.headers.get("x-vercel-ip-country") || "").toUpperCase() == "DZ") {
+            console.log("skipped algerian ip");
+            return response;
+        } else if (!request.cookies.get("ip")?.value) {
+            const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
 
-        if (ip)
-            response.cookies.set("ip", ip, {
-                httpOnly: true,
-                secure: process.env.NODE_ENV === "production",
-                sameSite: "lax",
-                path: "/",
-            });
+            if (ip)
+                response.cookies.set("ip", ip, {
+                    httpOnly: true,
+                    secure: process.env.NODE_ENV === "production",
+                    sameSite: "lax",
+                    path: "/",
+                });
+        }
     }
 
     return response;

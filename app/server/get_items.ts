@@ -32,7 +32,7 @@ const CARD_PROJECTION = {
     featured: 1,
     date_added: 1,
     relevance_score: 1,
-    images: { $slice: 1 },
+    images: 1,
     video: 1,
 
     length: 1,
