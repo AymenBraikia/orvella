@@ -8,16 +8,16 @@
     "footer_note": "This page is a private demo prepared for Schon Watch. Payments are in test mode; no real payment is taken.",
     "description": "Schon Watch: pre-owned luxury watches. Rolex, Patek Philippe, Audemars Piguet and Tudor.",
     "logo": {
-        "src": "/logo.svg",
+        "src": "/demos/schon-watch/logo.png",
         "width": 440,
-        "height": 440
+        "height": 384
     },
     "logo_icon": {
-        "src": "/logo_simple.svg",
+        "src": "/demos/schon-watch/logo-icon.png",
         "width": 192,
-        "height": 192
+        "height": 167
     },
-    "favicon": "/favicon.png",
+    "favicon": "/demos/schon-watch/favicon.png",
     "hero": {
         "title": "SCHON WATCH",
         "subtitle": "Pre-owned luxury watches",
@@ -90,7 +90,12 @@
             "model": "Land-Dweller",
             "price": 99999,
             "description": "Rolex Land-Dweller. Reference 127385TBR · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-1.jpg", "/demos/schon-watch/watch-1-2.jpg", "/demos/schon-watch/watch-1-3.jpg", "/demos/schon-watch/watch-1-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-1.jpg",
+                "/demos/schon-watch/watch-1-2.jpg",
+                "/demos/schon-watch/watch-1-3.jpg",
+                "/demos/schon-watch/watch-1-4.jpg"
+            ],
             "collection": "sport",
             "details": {
                 "reference": "127385TBR",
@@ -107,7 +112,12 @@
             "model": "Gondolo",
             "price": 99999,
             "description": "Patek Philippe Gondolo. Reference 7043G · Year 2026 · White Gold case · 31 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-2.jpg", "/demos/schon-watch/watch-2-2.jpg", "/demos/schon-watch/watch-2-3.jpg", "/demos/schon-watch/watch-2-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-2.jpg",
+                "/demos/schon-watch/watch-2-2.jpg",
+                "/demos/schon-watch/watch-2-3.jpg",
+                "/demos/schon-watch/watch-2-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "7043G",
@@ -125,7 +135,12 @@
             "model": "Oyster Perpetual 31",
             "price": 99999,
             "description": "Rolex Oyster Perpetual. Reference 277200 · Year 2026 · 31 mm case · Black dial. Unworn.",
-            "images": ["/demos/schon-watch/watch-3.jpg", "/demos/schon-watch/watch-3-2.jpg", "/demos/schon-watch/watch-3-3.jpg", "/demos/schon-watch/watch-3-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-3.jpg",
+                "/demos/schon-watch/watch-3-2.jpg",
+                "/demos/schon-watch/watch-3-3.jpg",
+                "/demos/schon-watch/watch-3-4.jpg"
+            ],
             "collection": "classic",
             "dial": "Black",
             "details": {
@@ -144,7 +159,12 @@
             "model": "Aquanaut Luce",
             "price": 99999,
             "description": "Patek Philippe Aquanaut Luce. Reference 5267/200A · Year 2026 · 38.8 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-4.jpg", "/demos/schon-watch/watch-4-2.jpg", "/demos/schon-watch/watch-4-3.jpg", "/demos/schon-watch/watch-4-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-4.jpg",
+                "/demos/schon-watch/watch-4-2.jpg",
+                "/demos/schon-watch/watch-4-3.jpg",
+                "/demos/schon-watch/watch-4-4.jpg"
+            ],
             "collection": "sport",
             "details": {
                 "reference": "5267/200A",
@@ -161,7 +181,12 @@
             "model": "Cosmograph Daytona “Pikachu / Yml”",
             "price": 99999,
             "description": "Rolex Cosmograph Daytona. Reference 126508 · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-5.jpg", "/demos/schon-watch/watch-5-2.jpg", "/demos/schon-watch/watch-5-3.jpg", "/demos/schon-watch/watch-5-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-5.jpg",
+                "/demos/schon-watch/watch-5-2.jpg",
+                "/demos/schon-watch/watch-5-3.jpg",
+                "/demos/schon-watch/watch-5-4.jpg"
+            ],
             "collection": "chronograph",
             "details": {
                 "reference": "126508",
@@ -178,7 +203,13 @@
             "model": "Royal Oak",
             "price": 99999,
             "description": "Audemars Piguet Royal Oak. Reference 77450OR · Year 2025 · 34 mm case. Includes the box and papers.",
-            "images": ["/demos/schon-watch/watch-6.jpg", "/demos/schon-watch/watch-6-2.jpg", "/demos/schon-watch/watch-6-3.jpg", "/demos/schon-watch/watch-6-4.jpg", "/demos/schon-watch/watch-6-5.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-6.jpg",
+                "/demos/schon-watch/watch-6-2.jpg",
+                "/demos/schon-watch/watch-6-3.jpg",
+                "/demos/schon-watch/watch-6-4.jpg",
+                "/demos/schon-watch/watch-6-5.jpg"
+            ],
             "collection": "sport",
             "details": {
                 "reference": "77450OR",
@@ -195,7 +226,12 @@
             "model": "Cosmograph Daytona “Panda”",
             "price": 99999,
             "description": "Rolex Cosmograph Daytona. Reference 126500LN · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-7.jpg", "/demos/schon-watch/watch-7-2.jpg", "/demos/schon-watch/watch-7-3.jpg", "/demos/schon-watch/watch-7-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-7.jpg",
+                "/demos/schon-watch/watch-7-2.jpg",
+                "/demos/schon-watch/watch-7-3.jpg",
+                "/demos/schon-watch/watch-7-4.jpg"
+            ],
             "collection": "chronograph",
             "details": {
                 "reference": "126500LN",
@@ -212,7 +248,12 @@
             "model": "Black Bay “Coke”",
             "price": 200,
             "description": "Tudor Black Bay. Reference M7939G1A0NRU · Year 2026 · 39 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-8.jpg", "/demos/schon-watch/watch-8-2.jpg", "/demos/schon-watch/watch-8-3.jpg", "/demos/schon-watch/watch-8-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-8.jpg",
+                "/demos/schon-watch/watch-8-2.jpg",
+                "/demos/schon-watch/watch-8-3.jpg",
+                "/demos/schon-watch/watch-8-4.jpg"
+            ],
             "collection": "diver",
             "details": {
                 "reference": "M7939G1A0NRU",
@@ -229,7 +270,12 @@
             "model": "Aquanaut",
             "price": 3000,
             "description": "Patek Philippe Aquanaut. Reference 5167/1A · Year 2018 · 40 mm case. Includes the box and papers.",
-            "images": ["/demos/schon-watch/watch-9.jpg", "/demos/schon-watch/watch-9-2.jpg", "/demos/schon-watch/watch-9-3.jpg", "/demos/schon-watch/watch-9-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-9.jpg",
+                "/demos/schon-watch/watch-9-2.jpg",
+                "/demos/schon-watch/watch-9-3.jpg",
+                "/demos/schon-watch/watch-9-4.jpg"
+            ],
             "collection": "sport",
             "details": {
                 "reference": "5167/1A",
@@ -246,7 +292,12 @@
             "model": "Datejust 28",
             "price": 550,
             "description": "Rolex Datejust. Reference 279173 · Year 2026 · 28 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-10.jpg", "/demos/schon-watch/watch-10-2.jpg", "/demos/schon-watch/watch-10-3.jpg", "/demos/schon-watch/watch-10-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-10.jpg",
+                "/demos/schon-watch/watch-10-2.jpg",
+                "/demos/schon-watch/watch-10-3.jpg",
+                "/demos/schon-watch/watch-10-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "279173",
@@ -263,7 +314,12 @@
             "model": "GMT-Master II “Pepsi”",
             "price": 1100,
             "description": "Rolex GMT-Master II. Reference 126710BLRO · Year 2024 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-11.jpg", "/demos/schon-watch/watch-11-2.jpg", "/demos/schon-watch/watch-11-3.jpg", "/demos/schon-watch/watch-11-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-11.jpg",
+                "/demos/schon-watch/watch-11-2.jpg",
+                "/demos/schon-watch/watch-11-3.jpg",
+                "/demos/schon-watch/watch-11-4.jpg"
+            ],
             "collection": "gmt",
             "details": {
                 "reference": "126710BLRO",
@@ -280,7 +336,12 @@
             "model": "GMT-Master II “Bruce Wayne”",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 126710GRNR · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-12.jpg", "/demos/schon-watch/watch-12-2.jpg", "/demos/schon-watch/watch-12-3.jpg", "/demos/schon-watch/watch-12-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-12.jpg",
+                "/demos/schon-watch/watch-12-2.jpg",
+                "/demos/schon-watch/watch-12-3.jpg",
+                "/demos/schon-watch/watch-12-4.jpg"
+            ],
             "collection": "gmt",
             "details": {
                 "reference": "126710GRNR",
@@ -297,7 +358,12 @@
             "model": "Cosmograph Daytona “Yml”",
             "price": 1800,
             "description": "Rolex Cosmograph Daytona. Reference 116518LN · Year 2018 · 40 mm case. Includes the box and papers.",
-            "images": ["/demos/schon-watch/watch-13.jpg", "/demos/schon-watch/watch-13-2.jpg", "/demos/schon-watch/watch-13-3.jpg", "/demos/schon-watch/watch-13-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-13.jpg",
+                "/demos/schon-watch/watch-13-2.jpg",
+                "/demos/schon-watch/watch-13-3.jpg",
+                "/demos/schon-watch/watch-13-4.jpg"
+            ],
             "collection": "chronograph",
             "details": {
                 "reference": "116518LN",
@@ -314,7 +380,12 @@
             "model": "Datejust 36",
             "price": 800,
             "description": "Rolex Datejust. Reference 126231 · Year 2026 · 36 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-14.jpg", "/demos/schon-watch/watch-14-2.jpg", "/demos/schon-watch/watch-14-3.jpg", "/demos/schon-watch/watch-14-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-14.jpg",
+                "/demos/schon-watch/watch-14-2.jpg",
+                "/demos/schon-watch/watch-14-3.jpg",
+                "/demos/schon-watch/watch-14-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "126231",
@@ -331,7 +402,12 @@
             "model": "GMT-Master II “Sprite”",
             "price": 700,
             "description": "Rolex GMT-Master II. Reference 126720VTNR · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-15.jpg", "/demos/schon-watch/watch-15-2.jpg", "/demos/schon-watch/watch-15-3.jpg", "/demos/schon-watch/watch-15-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-15.jpg",
+                "/demos/schon-watch/watch-15-2.jpg",
+                "/demos/schon-watch/watch-15-3.jpg",
+                "/demos/schon-watch/watch-15-4.jpg"
+            ],
             "collection": "gmt",
             "details": {
                 "reference": "126720VTNR",
@@ -348,7 +424,12 @@
             "model": "Submariner",
             "price": 99999,
             "description": "Rolex Submariner. Reference 126613LB · Year 2026 · 41 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-16.jpg", "/demos/schon-watch/watch-16-2.jpg", "/demos/schon-watch/watch-16-3.jpg", "/demos/schon-watch/watch-16-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-16.jpg",
+                "/demos/schon-watch/watch-16-2.jpg",
+                "/demos/schon-watch/watch-16-3.jpg",
+                "/demos/schon-watch/watch-16-4.jpg"
+            ],
             "collection": "diver",
             "details": {
                 "reference": "126613LB",
@@ -365,7 +446,12 @@
             "model": "Explorer II",
             "price": 450,
             "description": "Rolex Explorer II. Reference 226570 · Year 2024 · 42 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-17.jpg", "/demos/schon-watch/watch-17-2.jpg", "/demos/schon-watch/watch-17-3.jpg", "/demos/schon-watch/watch-17-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-17.jpg",
+                "/demos/schon-watch/watch-17-2.jpg",
+                "/demos/schon-watch/watch-17-3.jpg",
+                "/demos/schon-watch/watch-17-4.jpg"
+            ],
             "collection": "gmt",
             "details": {
                 "reference": "226570",
@@ -382,7 +468,12 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126331 · Year 2026 · 41 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-18.jpg", "/demos/schon-watch/watch-18-2.jpg", "/demos/schon-watch/watch-18-3.jpg", "/demos/schon-watch/watch-18-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-18.jpg",
+                "/demos/schon-watch/watch-18-2.jpg",
+                "/demos/schon-watch/watch-18-3.jpg",
+                "/demos/schon-watch/watch-18-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "126331",
@@ -399,7 +490,12 @@
             "model": "Air-King",
             "price": 99999,
             "description": "Rolex Air-King. Reference 126900 · Year 2026 · 40 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-19.jpg", "/demos/schon-watch/watch-19-2.jpg", "/demos/schon-watch/watch-19-3.jpg", "/demos/schon-watch/watch-19-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-19.jpg",
+                "/demos/schon-watch/watch-19-2.jpg",
+                "/demos/schon-watch/watch-19-3.jpg",
+                "/demos/schon-watch/watch-19-4.jpg"
+            ],
             "collection": "sport",
             "details": {
                 "reference": "126900",
@@ -416,7 +512,12 @@
             "model": "Cosmograph Daytona “Ghost”",
             "price": 2250,
             "description": "Rolex Cosmograph Daytona. Reference 126519LN · Year 2024 · 40 mm case. Includes the box and papers.",
-            "images": ["/demos/schon-watch/watch-20.jpg", "/demos/schon-watch/watch-20-2.jpg", "/demos/schon-watch/watch-20-3.jpg", "/demos/schon-watch/watch-20-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-20.jpg",
+                "/demos/schon-watch/watch-20-2.jpg",
+                "/demos/schon-watch/watch-20-3.jpg",
+                "/demos/schon-watch/watch-20-4.jpg"
+            ],
             "collection": "chronograph",
             "details": {
                 "reference": "126519LN",
@@ -433,7 +534,12 @@
             "model": "Day-Date 36",
             "price": 99999,
             "description": "Rolex Day-Date. Reference 128238 · Year 2026 · 36 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-21.jpg", "/demos/schon-watch/watch-21-2.jpg", "/demos/schon-watch/watch-21-3.jpg", "/demos/schon-watch/watch-21-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-21.jpg",
+                "/demos/schon-watch/watch-21-2.jpg",
+                "/demos/schon-watch/watch-21-3.jpg",
+                "/demos/schon-watch/watch-21-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "128238",
@@ -450,7 +556,12 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126331 · Year 2026 · 41 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-22.jpg", "/demos/schon-watch/watch-22-2.jpg", "/demos/schon-watch/watch-22-3.jpg", "/demos/schon-watch/watch-22-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-22.jpg",
+                "/demos/schon-watch/watch-22-2.jpg",
+                "/demos/schon-watch/watch-22-3.jpg",
+                "/demos/schon-watch/watch-22-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "126331",
@@ -467,7 +578,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126231 · Year 2026 · 36 mm case. Unworn.",
-            "images": ["/demos/schon-watch/watch-23.jpg", "/demos/schon-watch/watch-23-2.jpg", "/demos/schon-watch/watch-23-3.jpg", "/demos/schon-watch/watch-23-4.jpg"],
+            "images": [
+                "/demos/schon-watch/watch-23.jpg",
+                "/demos/schon-watch/watch-23-2.jpg",
+                "/demos/schon-watch/watch-23-3.jpg",
+                "/demos/schon-watch/watch-23-4.jpg"
+            ],
             "collection": "classic",
             "details": {
                 "reference": "126231",
