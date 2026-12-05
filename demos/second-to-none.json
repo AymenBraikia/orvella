@@ -6,16 +6,16 @@
     "footer_note": "This page is a private demo prepared for Second To None. Payments are in test mode; no real payment is taken.",
     "description": "Second To None: pre-owned luxury watches. Rolex and Unbranded.",
     "logo": {
-        "src": "/demos/second-to-none/logo.png",
+        "src": "/logo.svg",
         "width": 367,
         "height": 312
     },
     "logo_icon": {
-        "src": "/demos/second-to-none/logo-icon.png",
+        "src": "/logo_simple.svg",
         "width": 192,
         "height": 163
     },
-    "favicon": "/demos/second-to-none/favicon.png",
+    "favicon": "/favicon.png",
     "hero": {
         "title": "SECOND TO NONE",
         "subtitle": "Pre-owned luxury watches",
