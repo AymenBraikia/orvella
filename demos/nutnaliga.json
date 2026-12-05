@@ -6,16 +6,16 @@
     "footer_note": "This page is a private demo prepared for Nutnaliga. Payments are in test mode; no real payment is taken.",
     "description": "Nutnaliga: pre-owned luxury watches. Rolex, Omega, Tudor, Vacheron-Constantin, Ulysse Nardin, Audemars-Piguet, Grand-Seiko, Parmigiani Fleurier, Patek-Philippe, Panerai and Bell-Ross.",
     "logo": {
-        "src": "/demos/nutnaliga/logo.png",
+        "src": "/logo.svg",
         "width": 440,
-        "height": 295
+        "height": 440
     },
     "logo_icon": {
-        "src": "/demos/nutnaliga/logo-icon.png",
+        "src": "/logo.svg",
         "width": 192,
-        "height": 129
+        "height": 192
     },
-    "favicon": "/demos/nutnaliga/favicon.png",
+    "favicon": "/favicon.png",
     "hero": {
         "title": "NUTNALIGA",
         "subtitle": "Pre-owned luxury watches",
@@ -461,14 +461,7 @@
             "model": "Submariner “Hulk”",
             "price": 99999,
             "description": "Rolex Submariner. Reference 116610LV · Automatic movement · 40 mm case. Includes the box and papers.",
-            "images": [
-                "/demos/nutnaliga/watch-15.jpg",
-                "/demos/nutnaliga/watch-15-2.jpg",
-                "/demos/nutnaliga/watch-15-3.jpg",
-                "/demos/nutnaliga/watch-15-4.jpg",
-                "/demos/nutnaliga/watch-15-5.jpg",
-                "/demos/nutnaliga/watch-15-6.jpg"
-            ],
+            "images": ["/demos/nutnaliga/watch-15.jpg", "/demos/nutnaliga/watch-15-2.jpg", "/demos/nutnaliga/watch-15-3.jpg", "/demos/nutnaliga/watch-15-4.jpg", "/demos/nutnaliga/watch-15-5.jpg", "/demos/nutnaliga/watch-15-6.jpg"],
             "collection": "diver",
             "details": {
                 "reference": "116610LV",
@@ -514,12 +507,7 @@
             "model": "Datejust 28",
             "price": 99999,
             "description": "Rolex Datejust. Reference 279173 · Automatic movement · Steel & Yellow Gold case · 28 mm case · Purple Diamonds dial. Includes the box and papers.",
-            "images": [
-                "/demos/nutnaliga/watch-17.jpg",
-                "/demos/nutnaliga/watch-17-2.jpg",
-                "/demos/nutnaliga/watch-17-3.jpg",
-                "/demos/nutnaliga/watch-17-4.jpg"
-            ],
+            "images": ["/demos/nutnaliga/watch-17.jpg", "/demos/nutnaliga/watch-17-2.jpg", "/demos/nutnaliga/watch-17-3.jpg", "/demos/nutnaliga/watch-17-4.jpg"],
             "collection": "classic",
             "dial": "Purple Diamonds",
             "details": {
@@ -539,14 +527,7 @@
             "model": "Luminor",
             "price": 1300,
             "description": "Panerai Luminor. Automatic movement · 44 mm case. Includes the box and papers.",
-            "images": [
-                "/demos/nutnaliga/watch-18.jpg",
-                "/demos/nutnaliga/watch-18-2.jpg",
-                "/demos/nutnaliga/watch-18-3.jpg",
-                "/demos/nutnaliga/watch-18-4.jpg",
-                "/demos/nutnaliga/watch-18-5.jpg",
-                "/demos/nutnaliga/watch-18-6.jpg"
-            ],
+            "images": ["/demos/nutnaliga/watch-18.jpg", "/demos/nutnaliga/watch-18-2.jpg", "/demos/nutnaliga/watch-18-3.jpg", "/demos/nutnaliga/watch-18-4.jpg", "/demos/nutnaliga/watch-18-5.jpg", "/demos/nutnaliga/watch-18-6.jpg"],
             "collection": "diver",
             "details": {
                 "movement": "Automatic",
@@ -619,14 +600,7 @@
             "model": "GMT-Master II “Rootbeer”",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 126711CHNR · Automatic movement · Steel & Rose Gold case · 40 mm case. Includes the box and papers.",
-            "images": [
-                "/demos/nutnaliga/watch-21.jpg",
-                "/demos/nutnaliga/watch-21-2.jpg",
-                "/demos/nutnaliga/watch-21-3.jpg",
-                "/demos/nutnaliga/watch-21-4.jpg",
-                "/demos/nutnaliga/watch-21-5.jpg",
-                "/demos/nutnaliga/watch-21-6.jpg"
-            ],
+            "images": ["/demos/nutnaliga/watch-21.jpg", "/demos/nutnaliga/watch-21-2.jpg", "/demos/nutnaliga/watch-21-3.jpg", "/demos/nutnaliga/watch-21-4.jpg", "/demos/nutnaliga/watch-21-5.jpg", "/demos/nutnaliga/watch-21-6.jpg"],
             "collection": "gmt",
             "details": {
                 "reference": "126711CHNR",

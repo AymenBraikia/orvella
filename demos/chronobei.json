@@ -8,16 +8,16 @@
     "footer_note": "This page is a private demo prepared for Chronobei. Payments are in test mode; no real payment is taken.",
     "description": "Chronobei: pre-owned luxury watches. Rolex, Audemars-Piguet, Cartier and Patek-Philippe.",
     "logo": {
-        "src": "/demos/chronobei/logo.png",
+        "src": "/logo.svg",
         "width": 440,
         "height": 440
     },
     "logo_icon": {
-        "src": "/demos/chronobei/logo-icon.png",
+        "src": "/logo.svg",
         "width": 192,
         "height": 192
     },
-    "favicon": "/demos/chronobei/favicon.png",
+    "favicon": "/favicon.png",
     "hero": {
         "title": "CHRONOBEI",
         "subtitle": "Pre-owned luxury watches",
