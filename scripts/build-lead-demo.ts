@@ -498,17 +498,17 @@ const horizontal_file = find("logo_horizontal");
 const logo_horizontal = horizontal_file ? await save_logo(horizontal_file, "logo-horizontal.png", 480) : undefined;
 if (!find("logo_no_text")) note("• No logo_no_text: the full logo is used as the icon too (phones' header).");
 
-let favicon: string;
-if (existsSync(path.join(folder, "favicon.ico"))) {
-    copyFileSync(path.join(folder, "favicon.ico"), path.join(OUT, "favicon.ico"));
-    favicon = site("favicon.ico");
-} else {
-    await sharp(path.join(OUT, "logo-icon.png"))
-        .resize(64, 64, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
-        .png()
-        .toFile(path.join(OUT, "favicon.png"));
-    favicon = site("favicon.png");
-}
+// let favicon: string;
+// if (existsSync(path.join(folder, "favicon.ico"))) {
+//     copyFileSync(path.join(folder, "favicon.ico"), path.join(OUT, "favicon.ico"));
+//     favicon = site("favicon.ico");
+// } else {
+//     await sharp(path.join(OUT, "logo-icon.png"))
+//         .resize(64, 64, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
+//         .png()
+//         .toFile(path.join(OUT, "favicon.png"));
+//     favicon = site("favicon.png");
+// }
 
 /** The logo's main bright colour (its gold, its blue…), used instead of the store's gold. */
 async function accent_of(file: string): Promise<string | undefined> {
@@ -612,10 +612,18 @@ const config: DemoStoreSource = {
     label: `Private demo · Prepared for ${name} · Payments in test mode`,
     footer_note: `This page is a private demo prepared for ${name}. Payments are in test mode; no real payment is taken.`,
     description: `${name}: pre-owned luxury watches${where}. ${brand_list}.`,
-    logo,
-    logo_icon,
-    ...(logo_horizontal ? { logo_horizontal } : {}),
-    favicon,
+    logo: {
+        src: "/logo.svg",
+        width: 367,
+        height: 312,
+    },
+    logo_icon: {
+        src: "/logo_simple.svg",
+        width: 192,
+        height: 163,
+    },
+    // ...(logo_horizontal ? { logo_horizontal } : {}),
+    favicon: "/favicon.ico",
     hero: { title: name.toUpperCase(), subtitle: `Pre-owned luxury watches${where}`, poster: site("hero-poster.jpg"), desktop_image: site("hero-desktop.jpg"), ...(video ? { video } : {}) },
     new_arrivals: { heading: "New Arrivals", subtext: "The latest watches to join our collection." },
     brands_subtext: "Our selection from the world's leading watchmakers.",
