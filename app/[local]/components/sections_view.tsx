@@ -21,13 +21,13 @@ export default function SectionsView({ heading, subtext, cards }: { heading: str
 
             <div className={`w-full sm-w-fit flex-center gap-4 font-primary flex-wrap`}>
                 {cards.map((card, i) => (
-                    <div key={card.href} className="w-full sm:aspect-2/3 aspect-4/5 sm:w-[calc(25%-16px)] bg-primary">
+                    <div key={card.href} className="w-full lg:aspect-2/3 sm:aspect-square aspect-4/5 sm:w-[calc(50%-8px)] lg:w-[calc(25%-16px)] bg-primary">
                         <FadeInObserver delay={200 + i * 100}>
                             <Link href={card.href} className="relative w-full h-full flex justify-end items-start flex-col gap-0 p-2 group overflow-hidden">
-                                <h3 className="text-gold font-semibold">{card.label}</h3>
-                                <h5 className="underline text-foreground capitalize">{card.explore}</h5>
+                                <h3 className="text-gold font-semibold title5! xl:title3!">{card.label}</h3>
+                                <h5 className="underline text-foreground capitalize title6! xl:title5!">{card.explore}</h5>
                                 {/* shadow */}
-                                <div className="w-full h-1/20 absolute bottom-0 left-1/2 bg-background -translate-x-1/2 blur-[25px] -z-5"></div>
+                                <div className="w-full h-1/20 min-h-10 absolute bottom-0 left-1/2 bg-background -translate-x-1/2 blur-[25px] -z-5"></div>
                                 <Image alt={card.label} src={card.image} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw" className="-z-10 transition-default group-hover:scale-110"></Image>
                             </Link>
                         </FadeInObserver>

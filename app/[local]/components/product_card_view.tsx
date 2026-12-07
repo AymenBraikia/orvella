@@ -22,7 +22,7 @@ export default function ProductCardView({
 }) {
     return (
         <div aria-label={`${name}`} className="h-fit sm:h-140 w-full flex flex-col justify-start items-start gap-4 transition-long group" onClick={onClick}>
-            <div className="relative w-full h-full flex-center overflow-hidden bg-primary">
+            <div className="relative w-full h-full min-h-100 flex-center overflow-hidden bg-primary">
                 {badge}
                 <Image
                     src={image}

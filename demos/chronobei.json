@@ -2,6 +2,7 @@
     "slug": "chronobei",
     "locale": "en",
     "name": "Chronobei",
+    "instagram": "chronobei",
     "whatsapp": "96103092970",
     "accent": "#d1ac6b",
     "label": "Private demo · Prepared for Chronobei · Payments in test mode",
@@ -9,13 +10,13 @@
     "description": "Chronobei: pre-owned luxury watches. Rolex, Audemars-Piguet, Richard-Mille and Patek-Philippe.",
     "logo": {
         "src": "/logo.svg",
-        "width": 367,
-        "height": 312
+        "width": 300,
+        "height": 80
     },
     "logo_icon": {
         "src": "/logo_simple.svg",
-        "width": 192,
-        "height": 163
+        "width": 160,
+        "height": 170
     },
     "favicon": "/favicon.ico",
     "hero": {

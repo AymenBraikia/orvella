@@ -1022,14 +1022,14 @@ const config: DemoStoreSource = {
 
     logo: {
         src: "/logo.svg",
-        width: 367,
-        height: 312,
+        width: 300,
+        height: 80,
     },
 
     logo_icon: {
         src: "/logo_simple.svg",
-        width: 192,
-        height: 163,
+        width: 160,
+        height: 170,
     },
 
     // ...(logo_horizontal ? { logo_horizontal } : {}),

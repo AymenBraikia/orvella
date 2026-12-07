@@ -46,8 +46,8 @@ export default function HeaderBar({
                 <div className="w-1/3 min-w-0 flex-center">
                     {logo ? (
                         <Link aria-label={"home"} href={home_href} title={name} className="flex-center">
-                            <Image src={logo.icon.src} width={logo.icon.width} height={logo.icon.height} alt={name} unoptimized preload className="md:hidden h-9 w-auto" />
-                            <Image src={logo.full.src} width={logo.full.width} height={logo.full.height} alt={name} unoptimized className="hidden md:block h-14 w-auto" />
+                            <Image src={logo.icon.src} width={logo.icon.width} height={logo.icon.height} alt={name} quality={100} preload className="md:hidden h-9 w-auto" />
+                            <Image src={logo.full.src} width={logo.full.width} height={logo.full.height} alt={name} quality={100} className="hidden md:block h-14 w-auto" />
                         </Link>
                     ) : (
                         <Link aria-label={"home"} href={home_href} title={name} className={`block max-w-full truncate font-primary uppercase ${store_name_size(name)}`}>
