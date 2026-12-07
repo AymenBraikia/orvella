@@ -12,7 +12,7 @@ export function esc(value: unknown): string {
 
 export type Block = { kind: "p"; text: string } | { kind: "rows"; title?: string; rows: [string, string][] } | { kind: "button"; label: string; href: string } | { kind: "images"; urls: string[] };
 
-const GOLD = "#bf953f";
+const GOLD = "#d1ac6b";
 
 /** Plain, table-based layout that renders in every mail client; black header with the gold store name. */
 export function render_email({ store, heading, blocks, footer, dir = "ltr" }: { store: string; heading: string; blocks: Block[]; footer: string; dir?: "ltr" | "rtl" }): { html: string; text: string } {
@@ -25,7 +25,10 @@ export function render_email({ store, heading, blocks, footer, dir = "ltr" }: { 
                     return `<p style="margin:0 0 16px;line-height:1.6;white-space:pre-line">${esc(b.text)}</p>`;
                 case "rows":
                     return `${b.title ? `<p style="margin:24px 0 8px;font-weight:bold;color:${GOLD}">${esc(b.title)}</p>` : ""}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:0 0 16px">${b.rows
-                        .map(([k, v]) => `<tr><td style="padding:6px 0;border-bottom:1px solid #eee;color:#555">${esc(k)}</td><td style="padding:6px 0;border-bottom:1px solid #eee;text-align:${dir == "rtl" ? "left" : "right"}">${esc(v)}</td></tr>`)
+                        .map(
+                            ([k, v]) =>
+                                `<tr><td style="padding:6px 0;border-bottom:1px solid #eee;color:#555">${esc(k)}</td><td style="padding:6px 0;border-bottom:1px solid #eee;text-align:${dir == "rtl" ? "left" : "right"}">${esc(v)}</td></tr>`,
+                        )
                         .join("")}</table>`;
                 case "button":
                     return `<p style="margin:24px 0"><a href="${esc(b.href)}" style="display:inline-block;background:${GOLD};color:#000;text-decoration:none;padding:12px 20px;font-weight:bold">${esc(b.label)}</a></p>`;

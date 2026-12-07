@@ -28,7 +28,7 @@ export default async function SellPage() {
             </div>
 
             <div className="w-full">
-                <h2>{t("formCtaHeading")}</h2>
+                <h2 className="text-gold font-secondary">{t("formCtaHeading")}</h2>
                 <br />
                 <p className="tracking-widest text-shine">{t("formCtaText")}</p>
                 <br />
@@ -38,9 +38,11 @@ export default async function SellPage() {
             </div>
 
             <div className="w-full py-4 flex flex-col gap-8">
-                <h3 id="how-it-works" className="font-medium scroll-mt-28">{t("howItWorksHeading")}</h3>
+                <h3 id="how-it-works" className="font-medium scroll-mt-28 text-gold">
+                    {t("howItWorksHeading")}
+                </h3>
                 <div className="flex justify-start items-start flex-col gap-4">
-                    <h4 className="underline">{t("consign.heading")}</h4>
+                    <h4 className="text-gold">{t("consign.heading")}</h4>
                     <p className="text-sm tracking-widest text-shine">{t("consign.intro")}</p>
                     <div className="w-full">
                         <ul className="list-decimal ms-4">
@@ -55,7 +57,7 @@ export default async function SellPage() {
                 </div>
 
                 <div className="flex justify-start items-start flex-col gap-4">
-                    <h4 className="underline">{t("sellDirect.heading")}</h4>
+                    <h4 className="text-gold">{t("sellDirect.heading")}</h4>
                     <p className="text-sm tracking-widest text-shine">{t("sellDirect.intro")}</p>
                     <div className="w-full">
                         <ul className="list-decimal ms-4">

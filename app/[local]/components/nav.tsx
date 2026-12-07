@@ -120,12 +120,11 @@ export default function Nav({ savedCurrency, dispatch, ui, ref }: { savedCurrenc
         {
             heading: footer("serviceHeading"),
             links: [
-                { href: "/store", label: nav("store"), aria: "Store" },
+                // { href: "/store", label: nav("store"), aria: "Store" },
                 { href: "/sell", label: nav("sellConsign"), aria: "Sell / Consign" },
                 { href: "/polish", label: nav("polishingServices"), aria: "Polishing and Service" },
                 { href: "/info/payments", label: nav("shippingPayments"), aria: "Shipping & Payments" },
                 { href: "/info/faq", label: nav("faq"), aria: "Frequently Asked Questions" },
-                { href: "/info/vacancies", label: nav("vacancies"), aria: "Vacancies" },
             ],
         },
     ]

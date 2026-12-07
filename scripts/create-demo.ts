@@ -93,8 +93,8 @@ const pieces = [];
 for (const piece of spec.pieces) {
     const photos: string[] = [];
     for (const file of piece.photos) {
-        const bytes = await sharp(path.join(folder, file)).rotate().resize(1600, 1600, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 88 }).toBuffer();
-        const saved = await save_demo_photo(id, "image/jpeg", new Uint8Array(bytes));
+        const bytes = await sharp(path.join(folder, file)).rotate().resize(1600, 1600, { fit: "inside", withoutEnlargement: true }).webp({ quality: 100 }).toBuffer();
+        const saved = await save_demo_photo(id, "image/webp", new Uint8Array(bytes));
         if (!saved.ok) throw new Error(`${file}: ${saved.error}`);
         photos.push(saved.id);
     }

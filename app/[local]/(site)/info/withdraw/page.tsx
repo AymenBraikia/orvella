@@ -8,26 +8,22 @@ export default async function WithdrawalPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-10 py-20">
-            <h1>{t("heading")}</h1>
-
             <div className="flex justify-center items-start flex-col gap-6 text-[14px] w-full max-w-3xl">
-                <p>{t("intro")}</p>
-
-                <h4 className="font-semibold">{t("rightHeading")}</h4>
+                <h4 className="font-semibold text-gold font-secondary">{t("rightHeading")}</h4>
                 <ol className="list-decimal list-inside ms-4">
                     {rightItems.map((item) => (
                         <li key={item}>{item}</li>
                     ))}
                 </ol>
 
-                <h4 className="font-semibold">{t("consequencesHeading")}</h4>
+                <h4 className="font-semibold text-gold font-secondary">{t("consequencesHeading")}</h4>
                 <ol className="list-decimal list-inside ms-4">
                     {consequencesItems.map((item) => (
                         <li key={item}>{item}</li>
                     ))}
                 </ol>
 
-                <h4 className="font-semibold">{t("formHeading")}</h4>
+                <h4 className="font-semibold text-gold font-secondary">{t("formHeading")}</h4>
                 <p className="ms-4">{t("formNote")}</p>
 
                 <form className="w-full mt-4 flex flex-col gap-3">

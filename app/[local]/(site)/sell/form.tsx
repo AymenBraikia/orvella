@@ -105,7 +105,7 @@ export default function Form() {
 
     return (
         <div className="flex-center flex-col gap-4" id="form">
-            <h3 className="font-medium font-secondary">{t("heading")}</h3>
+            <h3 className="font-medium font-secondary text-gold">{t("heading")}</h3>
             <p className="text-shine">{t("intro")}</p>
 
             <div className="flex justify-between items-center w-full mt-10 gap-2 max-w-150">
@@ -117,7 +117,7 @@ export default function Form() {
             </div>
 
             <form onSubmit={handleSubmit(onValid)} className="w-full h-fit p-4 flex-center flex-col gap-6">
-            <Honeypot />
+                <Honeypot />
                 <div className={`sm:w-full w-dvw h-fit ${step == 2 ? "min-h-210" : step == 1 ? "sm:min-h-50 min-h-30" : "sm:min-h-50 min-h-100"} relative flex-center overflow-hidden`}>
                     <div className="w-full px-4 sm:px-0 sm:max-w-200 absolute inset-s-1/2 top-1/2 -translate-1/2 gap-4 sm:grid-cols-2 grid-cols-1 grid transition-default" style={{ transform: `translateX(${step * -100}dvw)` }}>
                         <div className="flex-center flex-col w-full">

@@ -55,7 +55,7 @@ export default async function CookiesPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-4 py-20">
-            <h1>{t("heading")}</h1>
+            <h1 className="text-gold font-secondary">{t("heading")}</h1>
 
             <p>
                 {t("lastUpdatedNote", {
@@ -64,83 +64,83 @@ export default async function CookiesPage() {
             </p>
 
             <ul className="list-decimal list gap-6">
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("introduction.heading")}
-                    <p className="text-[14px] mt-2">{t("introduction.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("introduction.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("whatAreCookies.heading")}
-                    <p className="text-[14px] mt-2">{t("whatAreCookies.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("whatAreCookies.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("whatAreScripts.heading")}
-                    <p className="text-[14px] mt-2">{t("whatAreScripts.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("whatAreScripts.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("whatIsAWebBeacon.heading")}
-                    <p className="text-[14px] mt-2">{t("whatIsAWebBeacon.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("whatIsAWebBeacon.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("cookieTypes.heading")}
 
                     <ul className="list-decimal list gap-4">
                         {cookieTypes.map((cookie) => (
                             <li className="text-[18px]" key={cookie.heading}>
                                 {cookie.heading}
-                                <p className="text-[14px] mt-2">{cookie.text}</p>
+                                <p className="text-[14px] mt-2 text-foreground">{cookie.text}</p>
                             </li>
                         ))}
                     </ul>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("placedCookies.heading")}
-                    <p className="text-[14px] mt-2">{t("placedCookies.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("placedCookies.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("consent.heading")}
-                    <p className="text-[14px] mt-2">{t("consent.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("consent.text")}</p>
 
                     <div className="mt-2">
-                        <h6>{t("consentSettings.heading")}</h6>
+                        <h6 className="text-foreground">{t("consentSettings.heading")}</h6>
 
                         <ul className="list-decimal list gap-4">
                             {consentSettings.map((setting) => (
                                 <li className="text-[16px] mt-2" key={setting.heading}>
                                     {setting.heading}
 
-                                    <p className="text-[14px] mt-2">{setting.text}</p>
+                                    <p className="text-[14px] mt-2 text-foreground">{setting.text}</p>
                                 </li>
                             ))}
                         </ul>
                     </div>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("managingCookies.heading")}
-                    <p className="text-[14px] mt-2">{t("managingCookies.text")}</p>
+                    <p className="text-[14px] mt-2 text-foreground">{t("managingCookies.text")}</p>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("yourRights.heading")}
-                    <p className="text-[14px] mt-4">{t("yourRights.intro")}</p>
+                    <p className="text-[14px] mt-4 text-foreground">{t("yourRights.intro")}</p>
 
-                    <ul className="list-disc list gap-4 text-[14px] mt-4">
+                    <ul className="list-disc list gap-4 text-[14px] mt-4 text-secondary">
                         {rights.map((right) => (
                             <li key={right}>{right}</li>
                         ))}
                     </ul>
                 </li>
 
-                <li className="text-2xl">
+                <li className="text-2xl text-gold">
                     {t("contact.heading")}
 
-                    <div className="text-[14px] mt-2 flex flex-col justify-start items-start gap-2">
+                    <div className="text-[14px] mt-2 flex flex-col justify-start items-start gap-2 text-foreground">
                         <p>{t("contact.intro")}</p>
 
                         <p>{store.legal_name}</p>

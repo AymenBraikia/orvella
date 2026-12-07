@@ -58,7 +58,7 @@ export default function QuickViewModal({ view, onClose }: QuickViewProps) {
                     <div className="w-full md:h-full md:max-w-1/2 max-w-100 sm:max-w-full md:px-0 lg:px-30 sm:px-15 flex-center">
                         <List display={{ base: 1, sm: 1, md: 1, lg: 1 }}>
                             {view.images.map((url, index) => (
-                                <div key={`${url}-${index}`} className="relative w-full h-full aspect-square sm:aspect-video md:aspect-square">
+                                <div key={`${url}-${index}`} className="relative w-full h-full aspect-square sm:aspect-video md:aspect-square bg-primary">
                                     <ZoomableImage src={url} alt={`${item_name(view)} — ${index + 1}`} sizes="(max-width: 768px) 100vw, 50vw" />
                                 </div>
                             ))}

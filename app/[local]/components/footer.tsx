@@ -42,12 +42,11 @@ export default function Footer({ store }: { store: PublicStoreDetails }) {
         { href: "/info/about", label: t_nav("aboutUs"), aria: "about us" },
     ]);
     const service = only_ours([
-        { href: "/store", label: t_nav("store"), aria: "store" },
+        // { href: "/store", label: t_nav("store"), aria: "store" },
         { href: "/sell", label: t_nav("sellConsign"), aria: "sell or consign" },
         { href: "/polish", label: t_nav("polishingServices"), aria: "polishing and services" },
         { href: "/info/payments", label: t_nav("shippingPayments"), aria: "shipping and payments" },
         { href: "/info/faq", label: t_nav("faq"), aria: "Frequently Asked Questions" },
-        { href: "/info/vacancies", label: t_nav("vacancies"), aria: "Vacancies" },
     ]);
     // The legal column's privacy link has always had this aria-label.
     const legal_column = legal.map((l) => (l.aria == "privacy policy" ? { ...l, aria: "privacy policiy" } : l));

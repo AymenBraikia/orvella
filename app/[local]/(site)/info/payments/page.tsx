@@ -37,10 +37,10 @@ export default async function ShippingAndPaymentsPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-10 py-20">
-            <h1>{t("heading")}</h1>
+            <h1 className="text-gold font-secondary">{t("heading")}</h1>
 
             <div className="flex justify-center items-start flex-col gap-6 text-[14px] w-full">
-                <h3>{t("paymentsHeading")}</h3>
+                <h3 className="text-gold">{t("paymentsHeading")}</h3>
                 <p>{t("paymentsSubtext")}</p>
 
                 <table className="w-full bg-background">
@@ -63,14 +63,14 @@ export default async function ShippingAndPaymentsPage() {
                     </tbody>
                 </table>
 
-                <h3>{t("shippingHeading")}</h3>
+                <h3 className="text-gold">{t("shippingHeading")}</h3>
 
                 {regions.map(({ key, data }) => (
                     <section key={key} className="w-full">
-                        <h5>{data.heading}</h5>
+                        <h5 className="text-gold">{data.heading}</h5>
                         <p>{data.text}</p>
 
-                        <table className="w-full bg-background">
+                        <table className="w-full bg-background mt-2">
                             <thead>
                                 <tr>
                                     <th>{data.heading}</th>

@@ -14,40 +14,40 @@ export default async function FaqPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-10 py-20">
-            <h1>{t("heading")}</h1>
+            <h1 className="font-secondary text-gold">{t("heading")}</h1>
 
             <div className="flex justify-center items-start flex-col gap-6 w-full">
-                <h2 className="font-medium">{t("categories.payments.heading")}</h2>
+                <h3 className="font-medium text-gold font-secondary">{t("categories.payments.heading")}</h3>
 
                 <Dropdown titles={paymentItems.map((item) => item.q)}>
-                    <p>{paymentItems[0].a}</p>
-                    <p>{paymentItems[1].a}</p>
-                    <p>{paymentItems[2].a}</p>
-                    <p>{paymentItems[3].a}</p>
+                    <p className="text-gold">{paymentItems[0].a}</p>
+                    <p className="text-gold">{paymentItems[1].a}</p>
+                    <p className="text-gold">{paymentItems[2].a}</p>
+                    <p className="text-gold">{paymentItems[3].a}</p>
                 </Dropdown>
 
-                <h2 className="font-medium">{t("categories.watches.heading")}</h2>
+                <h3 className="font-medium text-gold font-secondary">{t("categories.watches.heading")}</h3>
 
                 <Dropdown titles={watchItems.map((item) => item.q)}>
-                    <p>{watchItems[0].a}</p>
-                    <p>{watchItems[1].a}</p>
-                    <p>{watchItems[2].a}</p>
-                    <p>{watchItems[3].a}</p>
-                    <p>{watchItems[4].a}</p>
-                    <p>{watchItems[5].a}</p>
-                    <p>{watchItems[6].a}</p>
-                    <p>{watchItems[7].a}</p>
-                    <p>{watchItems[8].a}</p>
-                    <p>{watchItems[9].a}</p>
-                    <p>{watchItems[10].a}</p>
-                    <p>{watchItems[11].a}</p>
+                    <p className="text-gold">{watchItems[0].a}</p>
+                    <p className="text-gold">{watchItems[1].a}</p>
+                    <p className="text-gold">{watchItems[2].a}</p>
+                    <p className="text-gold">{watchItems[3].a}</p>
+                    <p className="text-gold">{watchItems[4].a}</p>
+                    <p className="text-gold">{watchItems[5].a}</p>
+                    <p className="text-gold">{watchItems[6].a}</p>
+                    <p className="text-gold">{watchItems[7].a}</p>
+                    <p className="text-gold">{watchItems[8].a}</p>
+                    <p className="text-gold">{watchItems[9].a}</p>
+                    <p className="text-gold">{watchItems[10].a}</p>
+                    <p className="text-gold">{watchItems[11].a}</p>
                 </Dropdown>
 
-                <h2 className="font-medium">{t("categories.withdrawalWarranty.heading")}</h2>
+                <h3 className="font-medium text-gold font-secondary">{t("categories.withdrawalWarranty.heading")}</h3>
 
                 <Dropdown titles={withdrawalItems.map((item) => item.q)}>
-                    <p>{withdrawalItems[0].a}</p>
-                    <p>{withdrawalItems[1].a}</p>
+                    <p className="text-gold">{withdrawalItems[0].a}</p>
+                    <p className="text-gold">{withdrawalItems[1].a}</p>
                 </Dropdown>
             </div>
         </div>

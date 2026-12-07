@@ -24,12 +24,12 @@ export default async function TermsPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-10 py-20">
-            <h1>{t("heading")}</h1>
+            <h1 className="text-gold font-secondary">{t("heading")}</h1>
 
             <div className="flex justify-center items-start flex-col gap-6 text-[14px]">
-                <h3>{t("indexHeading")}</h3>
+                <h3 className="font-secondary">{t("indexHeading")}</h3>
 
-                <ul className="list-disc list-inside text-[16px]">
+                <ul className="list-disc list-inside text-[16px] text-secondary">
                     {index.map((item) => (
                         <li key={item}>{item}</li>
                     ))}
@@ -39,7 +39,7 @@ export default async function TermsPage() {
 
                 {sections.map((section) => (
                     <section key={section.number}>
-                        <h4 className="font-semibold">
+                        <h4 className="font-medium text-gold font-secondary">
                             {section.number}. {section.heading}
                         </h4>
 

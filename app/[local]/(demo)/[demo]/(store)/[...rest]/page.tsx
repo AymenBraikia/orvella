@@ -31,7 +31,6 @@ const PAGES: Record<string, () => Promise<PageModule>> = {
     "info/payments": () => import("@/app/(site)/info/payments/page"),
     "info/policy": () => import("@/app/(site)/info/policy/page"),
     "info/terms": () => import("@/app/(site)/info/terms/page"),
-    "info/vacancies": () => import("@/app/(site)/info/vacancies/page"),
     "info/withdraw": () => import("@/app/(site)/info/withdraw/page"),
 };
 

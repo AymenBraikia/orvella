@@ -16,7 +16,7 @@ const routes = [
     "/spare",
     "/sell",
     "/polish",
-    "/store",
+    // "/store",
     "/booking",
     "/consultation",
 
@@ -28,7 +28,6 @@ const routes = [
     "/info/payments",
     "/info/policy",
     "/info/terms",
-    "/info/vacancies",
     "/info/withdraw",
 ] as const;
 

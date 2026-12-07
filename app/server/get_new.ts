@@ -46,7 +46,7 @@ const get_cached_new = unstable_cache(
 
 async function get_new(): Promise<Item[]> {
     // A lead demo (/<locale>/<demo>): all its own products, newest first.
-    if (current_demo()) return (await get_items()).sort((a, b) => new Date(b.date_added).getTime() - new Date(a.date_added).getTime());
+    if (current_demo()) return (await get_items()).sort((a, b) => new Date(b.date_added).getTime() - new Date(a.date_added).getTime()).filter((e, i) => i < limit);
 
     const ref = await active_ref();
 
@@ -54,9 +54,7 @@ async function get_new(): Promise<Item[]> {
     const data = (await get_cached_new(ref)).map((item) => to_public_item(item, now));
 
     // No ref -> normal new arrivals
-    if (!ref) {
-        return JSON.parse(JSON.stringify(data));
-    }
+    if (!ref) return JSON.parse(JSON.stringify(data));
 
     // Ref -> show matching preview watches
     const previewed = data.filter((watch) => watch.preview === ref);

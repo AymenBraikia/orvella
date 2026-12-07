@@ -58,7 +58,14 @@ export async function get_demo(id: string): Promise<Plain<PrivateDemo> | null> {
 }
 
 export async function list_demos(): Promise<Plain<PrivateDemo>[]> {
-    return plain(await (await private_demos_collection()).find({}, { projection: { _id: 0 } }).sort({ created_at: -1 }).toArray());
+    return plain(
+        await (
+            await private_demos_collection()
+        )
+            .find({}, { projection: { _id: 0 } })
+            .sort({ created_at: -1 })
+            .toArray(),
+    );
 }
 
 /** The storefront product slug of a piece. */
@@ -123,11 +130,7 @@ async function sync_items(demo: Parameters<typeof demo_item>[0], pieces: DemoPie
     // Newest first in "New Arrivals": insert the last piece first, so the first piece is the newest.
     for (const piece of [...pieces].reverse()) {
         const item = demo_item(demo, piece);
-        await items.updateOne(
-            { slug: item.slug },
-            { $set: item, $setOnInsert: { date_added: new Date(), relevance_score: 0, quantity: 1, status: "available", inStock: true, reservations: [] } },
-            { upsert: true },
-        );
+        await items.updateOne({ slug: item.slug }, { $set: item, $setOnInsert: { date_added: new Date(), relevance_score: 0, quantity: 1, status: "available", inStock: true, reservations: [] } }, { upsert: true });
     }
     // Also catches products left behind when the demo's address (and so the slugs) changed.
     await items.deleteMany({ private_demo: demo.id, slug: { $nin: slugs } });
@@ -223,7 +226,7 @@ export async function delete_demo(id: string): Promise<{ deleted: boolean; slugs
     await (await enquiries_collection()).deleteMany({ "demo.id": id });
     return { deleted: result.deletedCount == 1, slugs };
 }
-
+// aymen here
 export async function save_demo_photo(demo_id: string, type: string, bytes: Uint8Array): Promise<{ ok: true; id: string } | { ok: false; error: string }> {
     if (!/^[0-9a-f-]{36}$/.test(demo_id)) return { ok: false, error: "Invalid demo." };
     if (!PHOTO_TYPES.includes(type)) return { ok: false, error: "Use a JPG, PNG or WebP photo." };
@@ -247,7 +250,8 @@ export async function read_demo_photo(id: string): Promise<{ photo: PrivateDemoP
 }
 
 /** Link previews, crawlers and scripts. Instagram's in-app browser ("Instagram 3xx…") is a person and is counted. */
-const NOT_A_PERSON = /bot|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|WhatsApp|Twitterbot|Slackbot|Discordbot|TelegramBot|LinkedInBot|SkypeUriPreview|Iframely|embedly|preview|HeadlessChrome|Lighthouse|curl\/|Wget|python|node-fetch|undici|axios|Go-http-client|okhttp|Java\//i;
+const NOT_A_PERSON =
+    /bot|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-external|WhatsApp|Twitterbot|Slackbot|Discordbot|TelegramBot|LinkedInBot|SkypeUriPreview|Iframely|embedly|preview|HeadlessChrome|Lighthouse|curl\/|Wget|python|node-fetch|undici|axios|Go-http-client|okhttp|Java\//i;
 
 /** Whether a request is a person: not a link preview, crawler or script. */
 export function is_person(headers: { get(name: string): string | null }): boolean {

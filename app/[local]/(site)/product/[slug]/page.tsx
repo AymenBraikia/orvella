@@ -62,7 +62,7 @@ export default async function DynamicPage({ params }: PageProps) {
     const status = data.stock_status ?? "available";
     const t_common = await getTranslations("common");
     const store_links = [
-        { href: "/store", label: t("findInStore") },
+        // { href: "/store", label: t("findInStore") },
         { href: "/booking", label: t("bookAppointment") },
     ].filter((link) => server_has(link.href));
 
@@ -80,10 +80,12 @@ export default async function DynamicPage({ params }: PageProps) {
             <h3 className={status == "sold" ? "line-through opacity-60" : ""}>{item_price(data.price, country, t_common("priceOnRequest"))}</h3>
             <h4>{t("stock") + ": " + t_stock(status)}</h4>
             <div className="flex-center gap-2 w-full flex-wrap sm:flex-nowrap lg:flex-wrap xl:flex-nowrap text-sm sm:text-base">
-                <div className="2xl:w-2/5 font-sans xl:w-1/3 lg:w-full sm:w-1/3 w-full">
+                {/* <div className="2xl:w-2/5 font-sans xl:w-1/3 lg:w-full sm:w-1/3 w-full"> */}
+                <div className="font-sans w-full">
                     <AtcBtn slug={data.slug} status={status} />
                 </div>
-                <div className="flex-center gap-2 font-sans 2xl:w-3/5 xl:w-2/3 lg:w-full sm:w-2/3 w-full flex-wrap sm:flex-nowrap">
+                {/* <div className="flex-center gap-2 font-sans 2xl:w-3/5 xl:w-2/3 lg:w-full sm:w-2/3 w-full flex-wrap sm:flex-nowrap"> */}
+                <div className="flex-center gap-2 font-sans w-full flex-wrap sm:flex-nowrap">
                     {store_links.map((link) => (
                         <Link key={link.href} href={server_href(link.href)} className="flex-center button w-full">
                             {link.label}

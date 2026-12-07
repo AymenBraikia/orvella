@@ -21,15 +21,15 @@ export default function ProductCardView({
     onClick?: () => void;
 }) {
     return (
-        <div aria-label={`${name}`} className="h-fit sm:h-110 w-full flex flex-col justify-start items-start gap-4 transition-long group" onClick={onClick}>
-            <div className="relative w-full sm:h-fit flex-center overflow-hidden aspect-square">
+        <div aria-label={`${name}`} className="h-fit sm:h-140 w-full flex flex-col justify-start items-start gap-4 transition-long group" onClick={onClick}>
+            <div className="relative w-full h-full flex-center overflow-hidden bg-primary">
                 {badge}
                 <Image
                     src={image}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
                     fill
                     alt={name}
-                    className="object-contain select-none scale-100 brightness-100 transition-long group-hover:scale-105 group-hover:brightness-50"
+                    className="select-none scale-100 brightness-100 transition-long group-hover:scale-105 group-hover:brightness-80"
                 />
                 {actions}
             </div>

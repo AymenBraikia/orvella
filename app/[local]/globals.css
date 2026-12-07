@@ -15,7 +15,7 @@
     --bg-primary: #f5f5f5;
     --bg-secondary: #ebebeb;
 
-    --clr-gold: #bf953f;
+    --clr-gold: #d1ac6b;
 
     --transition: 0.3s ease;
     --transition-long: 0.8s ease-in-out;
@@ -35,7 +35,7 @@ html.dark {
     --clr-shine-primary: #969696;
     --clr-shine-secondary: #fff;
 
-    --clr-gold: #bf953f;
+    --clr-gold: #d1ac6b;
 
     * {
         scrollbar-width: thin;

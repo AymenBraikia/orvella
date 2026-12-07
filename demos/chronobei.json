@@ -3,10 +3,10 @@
     "locale": "en",
     "name": "Chronobei",
     "whatsapp": "96103092970",
-    "accent": "#D0AD6B",
+    "accent": "#d1ac6b",
     "label": "Private demo · Prepared for Chronobei · Payments in test mode",
     "footer_note": "This page is a private demo prepared for Chronobei. Payments are in test mode; no real payment is taken.",
-    "description": "Chronobei: pre-owned luxury watches. Rolex, Audemars-Piguet, Unbranded, Richard-Mille and Patek-Philippe.",
+    "description": "Chronobei: pre-owned luxury watches. Rolex, Audemars-Piguet, Richard-Mille and Patek-Philippe.",
     "logo": {
         "src": "/logo.svg",
         "width": 367,
@@ -21,8 +21,8 @@
     "hero": {
         "title": "CHRONOBEI",
         "subtitle": "Pre-owned luxury watches",
-        "poster": "/demos/chronobei/hero-poster.jpg",
-        "desktop_image": "/demos/chronobei/hero-desktop.jpg"
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
     },
     "new_arrivals": {
         "heading": "New Arrivals",
@@ -36,31 +36,31 @@
             {
                 "key": "classic",
                 "name": "Classic",
-                "image": "/demos/chronobei/watch-2.jpg"
+                "image": "/demos/chronobei/watch-2.webp"
             },
             {
                 "key": "gmt",
                 "name": "GMT",
-                "image": "/demos/chronobei/watch-1.jpg"
+                "image": "/demos/chronobei/watch-1.webp"
             },
             {
                 "key": "sport",
                 "name": "Sport",
-                "image": "/demos/chronobei/watch-11.jpg"
+                "image": "/demos/chronobei/watch-11.webp"
             },
             {
                 "key": "chronograph",
                 "name": "Chronograph",
-                "image": "/demos/chronobei/watch-9.jpg"
+                "image": "/demos/chronobei/watch-9.webp"
             },
             {
                 "key": "diver",
                 "name": "Diver",
-                "image": "/demos/chronobei/watch-13.jpg"
+                "image": "/demos/chronobei/watch-13.webp"
             }
         ]
     },
-    "trade_image": "/demos/chronobei/trade.jpg",
+    "trade_image": "/custom_banner2.webp",
     "banner": {
         "light": "/demos/chronobei/banner-light.jpg",
         "dark": "/demos/chronobei/banner-dark.jpg"
@@ -81,7 +81,7 @@
             "saturday": "11:00 – 20:00",
             "sunday": ""
         },
-        "about": "Chronobei is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Audemars-Piguet, Unbranded, Richard-Mille and Patek-Philippe, and we can help you find a specific model."
+        "about": "Chronobei is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Audemars-Piguet, Richard-Mille and Patek-Philippe, and we can help you find a specific model."
     },
     "pieces": [
         {
@@ -90,7 +90,12 @@
             "model": "Sky-Dweller",
             "price": 99999,
             "description": "Rolex Sky-Dweller. Reference 326935-0007 · Year 2019 · 18k Everose Gold case · 42 mm case · Chocolate dial · Fluted Ring Command bezel · Oyster bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-1.jpg", "/demos/chronobei/watch-1-2.jpg", "/demos/chronobei/watch-1-3.jpg", "/demos/chronobei/watch-1-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-1.webp",
+                "/demos/chronobei/watch-1-2.webp",
+                "/demos/chronobei/watch-1-3.webp",
+                "/demos/chronobei/watch-1-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Chocolate",
             "details": {
@@ -112,7 +117,12 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126333-0006 · Year 2016 · Steel & Yellow Gold case · 41 mm case · Black Diamond dial · Fluted bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-2.jpg", "/demos/chronobei/watch-2-2.jpg", "/demos/chronobei/watch-2-3.jpg", "/demos/chronobei/watch-2-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-2.webp",
+                "/demos/chronobei/watch-2-2.webp",
+                "/demos/chronobei/watch-2-3.webp",
+                "/demos/chronobei/watch-2-4.webp"
+            ],
             "collection": "classic",
             "dial": "Black Diamond",
             "details": {
@@ -134,7 +144,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 116233 · Year 2020 · Steel & Yellow Gold case · 36 mm case · White Jubilee Diamond dial · Fluted bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-3.jpg", "/demos/chronobei/watch-3-2.jpg", "/demos/chronobei/watch-3-3.jpg", "/demos/chronobei/watch-3-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-3.webp",
+                "/demos/chronobei/watch-3-2.webp",
+                "/demos/chronobei/watch-3-3.webp",
+                "/demos/chronobei/watch-3-4.webp"
+            ],
             "collection": "classic",
             "dial": "White Jubilee Diamond",
             "details": {
@@ -156,7 +171,12 @@
             "model": "Sky-Dweller",
             "price": 99999,
             "description": "Rolex Sky-Dweller. Reference 326933 · Year 2020 · Steel & Yellow Gold case · 42 mm case · White dial · Fluted Ring Command bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-4.jpg", "/demos/chronobei/watch-4-2.jpg", "/demos/chronobei/watch-4-3.jpg", "/demos/chronobei/watch-4-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-4.webp",
+                "/demos/chronobei/watch-4-2.webp",
+                "/demos/chronobei/watch-4-3.webp",
+                "/demos/chronobei/watch-4-4.webp"
+            ],
             "collection": "gmt",
             "dial": "White",
             "details": {
@@ -178,7 +198,12 @@
             "model": "GMT-Master II",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 116713LN · Year 2015 · Steel & Yellow Gold case · 40 mm case · Black dial · Black Cerachrom bezel · Oyster bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-5.jpg", "/demos/chronobei/watch-5-2.jpg", "/demos/chronobei/watch-5-3.jpg", "/demos/chronobei/watch-5-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-5.webp",
+                "/demos/chronobei/watch-5-2.webp",
+                "/demos/chronobei/watch-5-3.webp",
+                "/demos/chronobei/watch-5-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Black",
             "details": {
@@ -200,7 +225,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 116243 · Year 2014 · Steel & Yellow Gold case · 36 mm case · Champagne Diamond-Set dial · Diamond-Set bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-6.jpg", "/demos/chronobei/watch-6-2.jpg", "/demos/chronobei/watch-6-3.jpg", "/demos/chronobei/watch-6-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-6.webp",
+                "/demos/chronobei/watch-6-2.webp",
+                "/demos/chronobei/watch-6-3.webp",
+                "/demos/chronobei/watch-6-4.webp"
+            ],
             "collection": "classic",
             "dial": "Champagne Diamond-Set",
             "details": {
@@ -222,7 +252,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 116231 · Year 2018 · Steel & Everose Gold case · 36 mm case · Pink Diamond-Set dial · Fluted bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-7.jpg", "/demos/chronobei/watch-7-2.jpg", "/demos/chronobei/watch-7-3.jpg", "/demos/chronobei/watch-7-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-7.webp",
+                "/demos/chronobei/watch-7-2.webp",
+                "/demos/chronobei/watch-7-3.webp",
+                "/demos/chronobei/watch-7-4.webp"
+            ],
             "collection": "classic",
             "dial": "Pink Diamond-Set",
             "details": {
@@ -244,7 +279,12 @@
             "model": "Oyster Perpetual 41",
             "price": 99999,
             "description": "Rolex Oyster Perpetual. Reference 124300 · Year 2023 · Oystersteel case · 41 mm case · Blue dial · Domed bezel · Oyster bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-8.jpg", "/demos/chronobei/watch-8-2.jpg", "/demos/chronobei/watch-8-3.jpg", "/demos/chronobei/watch-8-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-8.webp",
+                "/demos/chronobei/watch-8-2.webp",
+                "/demos/chronobei/watch-8-3.webp",
+                "/demos/chronobei/watch-8-4.webp"
+            ],
             "collection": "classic",
             "dial": "Blue",
             "details": {
@@ -266,7 +306,12 @@
             "model": "Royal Oak Offshore “Méga Tapisserie”",
             "price": 99999,
             "description": "Audemars-Piguet Royal Oak Offshore. Reference 26420RO.00.A002CA.01 · 43 mm case · Black Tapisserie\" dial · Black Ceramic bezel · Rubber strap. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-9.jpg", "/demos/chronobei/watch-9-2.jpg", "/demos/chronobei/watch-9-3.jpg", "/demos/chronobei/watch-9-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-9.webp",
+                "/demos/chronobei/watch-9-2.webp",
+                "/demos/chronobei/watch-9-3.webp",
+                "/demos/chronobei/watch-9-4.webp"
+            ],
             "collection": "chronograph",
             "dial": "Black Tapisserie\"",
             "details": {
@@ -281,14 +326,31 @@
             }
         },
         {
-            "slug": "unbranded-watch-item-10",
-            "brand": "unbranded",
-            "model": "Watch",
+            "slug": "rolex-day-date-228235-0003",
+            "brand": "rolex",
+            "model": "Day-Date 40",
             "price": 99999,
-            "description": "Unbranded Watch.",
-            "images": ["/demos/chronobei/watch-10.jpg", "/demos/chronobei/watch-10-2.jpg", "/demos/chronobei/watch-10-3.jpg", "/demos/chronobei/watch-10-4.jpg"],
+            "description": "Rolex Day-Date. Reference 228235-0003 · Year 2022 · 18k Everose Gold case · 40 mm case · Chocolate dial · Fluted bezel · President bracelet. Includes the box and papers.",
+            "images": [
+                "/demos/chronobei/watch-10.webp",
+                "/demos/chronobei/watch-10-2.webp",
+                "/demos/chronobei/watch-10-3.webp",
+                "/demos/chronobei/watch-10-4.webp"
+            ],
             "collection": "classic",
-            "details": {}
+            "dial": "Chocolate",
+            "details": {
+                "reference": "228235-0003",
+                "year": 2022,
+                "caseMaterial": "18k Everose Gold",
+                "caseDiameterMm": 40,
+                "dial": "Chocolate",
+                "bezel": "Fluted",
+                "braceletMaterial": "President bracelet",
+                "condition": "Pre-Owned",
+                "box": true,
+                "papers": true
+            }
         },
         {
             "slug": "rolex-yacht-master-116680",
@@ -296,7 +358,12 @@
             "model": "Yacht-Master 44",
             "price": 99999,
             "description": "Rolex Yacht-Master. Reference 116680 · Year 2016 · Oystersteel case · 44 mm case · White dial · Blue Cerachrom Ring Command bezel · Oyster bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-11.jpg", "/demos/chronobei/watch-11-2.jpg", "/demos/chronobei/watch-11-3.jpg", "/demos/chronobei/watch-11-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-11.webp",
+                "/demos/chronobei/watch-11-2.webp",
+                "/demos/chronobei/watch-11-3.webp",
+                "/demos/chronobei/watch-11-4.webp"
+            ],
             "collection": "sport",
             "dial": "White",
             "details": {
@@ -318,7 +385,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 116233 · Year 2009 · Steel & Yellow Gold case · 36 mm case · Black Diamond dial · Fluted bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-12.jpg", "/demos/chronobei/watch-12-2.jpg", "/demos/chronobei/watch-12-3.jpg", "/demos/chronobei/watch-12-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-12.webp",
+                "/demos/chronobei/watch-12-2.webp",
+                "/demos/chronobei/watch-12-3.webp",
+                "/demos/chronobei/watch-12-4.webp"
+            ],
             "collection": "classic",
             "dial": "Black Diamond",
             "details": {
@@ -340,7 +412,12 @@
             "model": "Submariner “Bluesy”",
             "price": 99999,
             "description": "Rolex Submariner. Reference 126613LB · Year 2025 · Steel & Yellow Gold case · 41 mm case · Blue Sunburst dial · Blue Cerachrom bezel · Oyster bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-13.jpg", "/demos/chronobei/watch-13-2.jpg", "/demos/chronobei/watch-13-3.jpg", "/demos/chronobei/watch-13-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-13.webp",
+                "/demos/chronobei/watch-13-2.webp",
+                "/demos/chronobei/watch-13-3.webp",
+                "/demos/chronobei/watch-13-4.webp"
+            ],
             "collection": "diver",
             "dial": "Blue Sunburst",
             "details": {
@@ -362,7 +439,12 @@
             "model": "Royal Oak “Grande Tapisserie”",
             "price": 99999,
             "description": "Audemars-Piguet Royal Oak. Reference 15510ST.00.1320ST.10 · Year 2022 · Stainless Steel case · 41 mm case · Grey \"grande Tapisserie\" dial. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-14.jpg", "/demos/chronobei/watch-14-2.jpg", "/demos/chronobei/watch-14-3.jpg", "/demos/chronobei/watch-14-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-14.webp",
+                "/demos/chronobei/watch-14-2.webp",
+                "/demos/chronobei/watch-14-3.webp",
+                "/demos/chronobei/watch-14-4.webp"
+            ],
             "collection": "sport",
             "dial": "Grey \"grande Tapisserie\"",
             "details": {
@@ -382,7 +464,12 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126334-0028 · Year 2023 · Steel & White Gold case · 41 mm case · Mint Green dial · Fluted bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-15.jpg", "/demos/chronobei/watch-15-2.jpg", "/demos/chronobei/watch-15-3.jpg", "/demos/chronobei/watch-15-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-15.webp",
+                "/demos/chronobei/watch-15-2.webp",
+                "/demos/chronobei/watch-15-3.webp",
+                "/demos/chronobei/watch-15-4.webp"
+            ],
             "collection": "classic",
             "dial": "Mint Green",
             "details": {
@@ -404,7 +491,12 @@
             "model": "Sky-Dweller",
             "price": 99999,
             "description": "Rolex Sky-Dweller. Reference 326934 · Year 2023 · Steel & White Gold case · 42 mm case · Blue dial · Fluted Ring Command bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-16.jpg", "/demos/chronobei/watch-16-2.jpg", "/demos/chronobei/watch-16-3.jpg", "/demos/chronobei/watch-16-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-16.webp",
+                "/demos/chronobei/watch-16-2.webp",
+                "/demos/chronobei/watch-16-3.webp",
+                "/demos/chronobei/watch-16-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Blue",
             "details": {
@@ -426,7 +518,12 @@
             "model": "GMT-Master II “Bruce Wayne”",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 126710GRNR · Year 2026 · Stainless Steel case · 40 mm case · Black dial · Grey Cerachrom bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-17.jpg", "/demos/chronobei/watch-17-2.jpg", "/demos/chronobei/watch-17-3.jpg", "/demos/chronobei/watch-17-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-17.webp",
+                "/demos/chronobei/watch-17-2.webp",
+                "/demos/chronobei/watch-17-3.webp",
+                "/demos/chronobei/watch-17-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Black",
             "details": {
@@ -448,7 +545,12 @@
             "model": "Royal Oak Offshore “Méga Tapisserie”",
             "price": 99999,
             "description": "Audemars-Piguet Royal Oak Offshore. Reference 26420T1.00.A027CA.01 · Year 2022 · Titanium case · 43 mm case · Blue Tapisserie\" dial · Rubber strap. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-18.jpg", "/demos/chronobei/watch-18-2.jpg", "/demos/chronobei/watch-18-3.jpg", "/demos/chronobei/watch-18-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-18.webp",
+                "/demos/chronobei/watch-18-2.webp",
+                "/demos/chronobei/watch-18-3.webp",
+                "/demos/chronobei/watch-18-4.webp"
+            ],
             "collection": "chronograph",
             "dial": "Blue Tapisserie\"",
             "details": {
@@ -469,7 +571,12 @@
             "model": "GMT-Master II “Batgirl”",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 126710BLNR · Year 2024 · Oystersteel case · 40 mm case · Black dial · Black Cerachrom bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-19.jpg", "/demos/chronobei/watch-19-2.jpg", "/demos/chronobei/watch-19-3.jpg", "/demos/chronobei/watch-19-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-19.webp",
+                "/demos/chronobei/watch-19-2.webp",
+                "/demos/chronobei/watch-19-3.webp",
+                "/demos/chronobei/watch-19-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Black",
             "details": {
@@ -491,7 +598,12 @@
             "model": "Datejust 36",
             "price": 99999,
             "description": "Rolex Datejust. Reference 116233 · Year 2008 · Steel & Yellow Gold case · 36 mm case · Black Diamond dial · Fluted bezel · Jubilee bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-20.jpg", "/demos/chronobei/watch-20-2.jpg", "/demos/chronobei/watch-20-3.jpg", "/demos/chronobei/watch-20-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-20.webp",
+                "/demos/chronobei/watch-20-2.webp",
+                "/demos/chronobei/watch-20-3.webp",
+                "/demos/chronobei/watch-20-4.webp"
+            ],
             "collection": "classic",
             "dial": "Black Diamond",
             "details": {
@@ -513,7 +625,12 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126334-0016 · Year 2025 · Steel & White Gold case · 41 mm case · Blue Diamond-Set dial · Fluted bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-21.jpg", "/demos/chronobei/watch-21-2.jpg", "/demos/chronobei/watch-21-3.jpg", "/demos/chronobei/watch-21-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-21.webp",
+                "/demos/chronobei/watch-21-2.webp",
+                "/demos/chronobei/watch-21-3.webp",
+                "/demos/chronobei/watch-21-4.webp"
+            ],
             "collection": "classic",
             "dial": "Blue Diamond-Set",
             "details": {
@@ -535,7 +652,12 @@
             "model": "Royal Oak “Bleu Nuit, Nuage 50”",
             "price": 99999,
             "description": "Audemars-Piguet Royal Oak. Reference 155510R.ZZ.13560R.05 · Year 2023 · 37 mm case · Nuit, Nuage 50\" Grande Tapisserie dial · Diamond-Set bezel. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-22.jpg", "/demos/chronobei/watch-22-2.jpg", "/demos/chronobei/watch-22-3.jpg", "/demos/chronobei/watch-22-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-22.webp",
+                "/demos/chronobei/watch-22-2.webp",
+                "/demos/chronobei/watch-22-3.webp",
+                "/demos/chronobei/watch-22-4.webp"
+            ],
             "collection": "sport",
             "dial": "Nuit, Nuage 50\" Grande Tapisserie",
             "details": {
@@ -555,7 +677,11 @@
             "model": "Watch",
             "price": 99999,
             "description": "Richard-Mille Watch. Year 2018 · Automatic movement · Titanium case · 48 mm case · Skeletonised dial · Rubber strap. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-23.jpg", "/demos/chronobei/watch-23-2.jpg", "/demos/chronobei/watch-23-3.jpg"],
+            "images": [
+                "/demos/chronobei/watch-23.webp",
+                "/demos/chronobei/watch-23-2.webp",
+                "/demos/chronobei/watch-23-3.webp"
+            ],
             "collection": "classic",
             "dial": "Skeletonised",
             "details": {
@@ -576,7 +702,12 @@
             "model": "Royal Oak",
             "price": 99999,
             "description": "Audemars-Piguet Royal Oak. Reference 67651ST.ZZ.1261ST.01-A · Year 2020 · Quartz movement · Stainless Steel case · 33 mm case · White dial · Diamond-Set bezel. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-24.jpg", "/demos/chronobei/watch-24-2.jpg", "/demos/chronobei/watch-24-3.jpg", "/demos/chronobei/watch-24-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-24.webp",
+                "/demos/chronobei/watch-24-2.webp",
+                "/demos/chronobei/watch-24-3.webp",
+                "/demos/chronobei/watch-24-4.webp"
+            ],
             "collection": "sport",
             "dial": "White",
             "details": {
@@ -598,7 +729,12 @@
             "model": "GMT-Master II “Sprite”",
             "price": 99999,
             "description": "Rolex GMT-Master II. Reference 126720VTNR · Year 2023 · Oystersteel case · 40 mm case · Black dial · Black Cerachrom bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-25.jpg", "/demos/chronobei/watch-25-2.jpg", "/demos/chronobei/watch-25-3.jpg", "/demos/chronobei/watch-25-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-25.webp",
+                "/demos/chronobei/watch-25-2.webp",
+                "/demos/chronobei/watch-25-3.webp",
+                "/demos/chronobei/watch-25-4.webp"
+            ],
             "collection": "gmt",
             "dial": "Black",
             "details": {
@@ -620,7 +756,12 @@
             "model": "Nautilus",
             "price": 99999,
             "description": "Patek-Philippe Nautilus. Reference 5726/1A-001 · Year 2012 · Stainless Steel case · 40.5 mm case · Grey dial. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-26.jpg", "/demos/chronobei/watch-26-2.jpg", "/demos/chronobei/watch-26-3.jpg", "/demos/chronobei/watch-26-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-26.webp",
+                "/demos/chronobei/watch-26-2.webp",
+                "/demos/chronobei/watch-26-3.webp",
+                "/demos/chronobei/watch-26-4.webp"
+            ],
             "collection": "sport",
             "dial": "Grey",
             "details": {
@@ -640,7 +781,12 @@
             "model": "Submariner “Hulk”",
             "price": 99999,
             "description": "Rolex Submariner. Reference 116610LV · Year 2017 · Oystersteel case · 40 mm case · Green Sunburst dial · Green Cerachrom bezel · Oyster bracelet. Includes the box and papers.",
-            "images": ["/demos/chronobei/watch-27.jpg", "/demos/chronobei/watch-27-2.jpg", "/demos/chronobei/watch-27-3.jpg", "/demos/chronobei/watch-27-4.jpg"],
+            "images": [
+                "/demos/chronobei/watch-27.webp",
+                "/demos/chronobei/watch-27-2.webp",
+                "/demos/chronobei/watch-27-3.webp",
+                "/demos/chronobei/watch-27-4.webp"
+            ],
             "collection": "diver",
             "dial": "Green Sunburst",
             "details": {
@@ -662,7 +808,10 @@
             "model": "Datejust 41",
             "price": 99999,
             "description": "Rolex Datejust. Reference 126334-0034 · Year 2026 · Steel & White Gold case · 41 mm case · Green dial · Fluted bezel · Jubilee bracelet. Includes the box and papers. Unworn.",
-            "images": ["/demos/chronobei/watch-28.jpg", "/demos/chronobei/watch-28-2.jpg"],
+            "images": [
+                "/demos/chronobei/watch-28.webp",
+                "/demos/chronobei/watch-28-2.webp"
+            ],
             "collection": "classic",
             "dial": "Green",
             "details": {

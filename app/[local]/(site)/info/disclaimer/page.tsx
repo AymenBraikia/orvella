@@ -7,9 +7,9 @@ export default async function DisclaimerPage() {
 
     return (
         <div className="flex justify-center items-start flex-col w-full gap-10 py-20">
-            <h1>{t("heading")}</h1>
+            <h1 className="text-gold font-secondary">{t("heading")}</h1>
 
-            <div className="flex justify-center items-start flex-col gap-6 text-[14px]">
+            <div className="flex justify-center items-start flex-col gap-6 text-[16px] tracking-wide">
                 {paragraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                 ))}
