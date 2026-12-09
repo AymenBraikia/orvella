@@ -8,13 +8,13 @@
     "description": "The Watchery: pre-owned luxury watches. Rolex, Tudor, IWC, Panerai, Omega, Vacheron-Constantin, Richard-Mille and Patek-Philippe.",
     "logo": {
         "src": "/demos/the-watchery/logo.webp",
-        "width": 360,
-        "height": 360
+        "width": 1080,
+        "height": 540
     },
     "logo_icon": {
         "src": "/demos/the-watchery/logo.webp",
-        "width": 360,
-        "height": 360
+        "width": 1080,
+        "height": 540
     },
     "favicon": "/demos/the-watchery/favicon.ico",
     "hero": {
