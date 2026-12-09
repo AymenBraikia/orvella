@@ -7,16 +7,16 @@
     "footer_note": "This page is a private demo prepared for The Watchery. Payments are in test mode; no real payment is taken.",
     "description": "The Watchery: pre-owned luxury watches. Rolex, Tudor, IWC, Panerai, Omega, Vacheron-Constantin, Richard-Mille and Patek-Philippe.",
     "logo": {
-        "src": "/the-watchery/logo.webp",
+        "src": "/demos/the-watchery/logo.webp",
         "width": 360,
         "height": 360
     },
     "logo_icon": {
-        "src": "/the-watchery/logo.webp",
+        "src": "/demos/the-watchery/logo.webp",
         "width": 360,
         "height": 360
     },
-    "favicon": "/the-watchery/favicon.ico",
+    "favicon": "/demos/the-watchery/favicon.ico",
     "hero": {
         "title": "THE WATCHERY",
         "subtitle": "Pre-owned luxury watches",

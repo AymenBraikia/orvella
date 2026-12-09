@@ -7,16 +7,16 @@
     "footer_note": "This page is a private demo prepared for Temps Mieux. Payments are in test mode; no real payment is taken.",
     "description": "Temps Mieux: pre-owned luxury watches. Rolex, Patek-Philippe, Cartier and Unbranded.",
     "logo": {
-        "src": "/temps-mieux/logo.webp",
+        "src": "/demos/temps-mieux/logo.webp",
         "width": 360,
         "height": 360
     },
     "logo_icon": {
-        "src": "/temps-mieux/logo.webp",
+        "src": "/demos/temps-mieux/logo.webp",
         "width": 360,
         "height": 360
     },
-    "favicon": "/temps-mieux/favicon.ico",
+    "favicon": "/demos/temps-mieux/favicon.ico",
     "hero": {
         "title": "TEMPS MIEUX",
         "subtitle": "Pre-owned luxury watches",

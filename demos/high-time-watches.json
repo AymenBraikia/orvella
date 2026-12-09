@@ -7,16 +7,16 @@
     "footer_note": "This page is a private demo prepared for High Time Watches. Payments are in test mode; no real payment is taken.",
     "description": "High Time Watches: pre-owned luxury watches. Parmigiani Fleurier, Tudor, Rolex, Breitling, Omega and Tag-Heuer.",
     "logo": {
-        "src": "/high-time-watches/logo.webp",
+        "src": "/demos/high-time-watches/logo.webp",
         "width": 360,
         "height": 360
     },
     "logo_icon": {
-        "src": "/high-time-watches/logo.webp",
+        "src": "/demos/high-time-watches/logo.webp",
         "width": 360,
         "height": 360
     },
-    "favicon": "/high-time-watches/favicon.ico",
+    "favicon": "/demos/high-time-watches/favicon.ico",
     "hero": {
         "title": "HIGH TIME WATCHES",
         "subtitle": "Pre-owned luxury watches",
