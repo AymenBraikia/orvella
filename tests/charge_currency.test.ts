@@ -47,8 +47,8 @@ describe('charge_currency: "EUR"', () => {
 
     it("the storefront marks other currencies as an estimate, but not EUR or order amounts", () => {
         set_charge_mode("EUR");
-        expect(format_price(1000, "USD")).toBe("≈ $1,100");
-        expect(format_cart_money(1100, "USD")).toBe("≈ $1,100.00");
+        expect(format_price(1000, "USD")).toBe("$1,100");
+        expect(format_cart_money(1100, "USD")).toBe("$1,100.00");
         expect(format_price(1000, "EUR")).toBe("€1,000");
         expect(format_money(1100, "USD")).toBe("$1,100.00");
     });

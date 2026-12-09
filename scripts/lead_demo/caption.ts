@@ -21,11 +21,11 @@ export interface ParsedCaption {
     bezel?: string;
     bracelet?: string;
     movement?: "Automatic" | "Manual" | "Quartz";
-    box: boolean;
-    papers: boolean;
+    box?: boolean;
+    papers?: boolean;
     condition_score?: number;
     condition_note?: string;
-    is_new: boolean;
+    is_new?: boolean;
     price?: { amount: number; currency: Currency };
     retail?: { amount: number; currency: Currency };
     extras: string[];
@@ -237,11 +237,12 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
     const text = clean(raw);
     const lines = text.split(/\r?\n/).map((line) => plain_line(line)).filter(Boolean);
     const upper = text.toUpperCase();
-    const out: ParsedCaption = { box: false, papers: false, is_new: false, extras: [], sentences: [] };
+    const out: ParsedCaption = { extras: [], sentences: [] };
 
     // Product details normally appear near the top. Searching the first several lines avoids
     // picking up a different brand/model from the seller's footer, hashtags, or catalogue list.
     const heading = lines.slice(0, 8).join(" ");
+    const is_multi_item = /\bTWO[-\s]+WATCH(?:ES)?\b/i.test(heading);
     const brand_line = lines.find((line) => /^brand\s*:/i.test(line));
     const explicit_brand = brand_line?.replace(/^brand\s*:\s*/i, "").trim();
     const hashtag_line = lines.filter((line) => line.includes("#")).join(" ");
@@ -300,20 +301,25 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
         ?? NICKNAMES.find((name) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}\\b`, "i").test(heading));
     if (nickname) out.nickname = title_case(nickname);
 
-    // Case material, including common precious-metal wording used in the supplied captions.
-    const carat_gold = upper.match(/\b(14|18|22)\s*[- ]?CARAT\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/);
-    const two_tone = upper.match(/STEEL\s*(?:&|AND)?\s*(YELLOW|ROSE|WHITE|EVEROSE)?\s*GOLD/);
+    // Infer case material only from a line that labels the case/material.
+    // This avoids treating a two-tone bracelet or a gold-coloured bezel as a gold case.
+    const material_source = lines
+        .filter((line) => /\bCASE\b/i.test(line) || /^material\s*[:\-]/i.test(line))
+        .join(" ")
+        .toUpperCase();
+    const carat_gold = material_source.match(/\b(14|18|22)\s*[- ]?CARAT\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/);
+    const two_tone = material_source.match(/STEEL\s*(?:&|AND)?\s*(YELLOW|ROSE|WHITE|EVEROSE)?\s*GOLD/);
     if (carat_gold) out.material = `${carat_gold[1]}k ${title_case(carat_gold[2])} Gold`;
     else if (two_tone) out.material = `Steel & ${two_tone[1] ? title_case(two_tone[1]) + " " : ""}Gold`;
-    else if (/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/.test(upper)) {
-        const match = upper.match(/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/)!;
+    else if (/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/.test(material_source)) {
+        const match = material_source.match(/\b(\d{2})\s*K[T]?\s*(EVEROSE|ROSE|YELLOW|WHITE|RED)\s*GOLD\b/)!;
         out.material = `${match[1]}k ${title_case(match[2])} Gold`;
-    } else if (/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/.test(upper)) {
-        out.material = `${title_case(upper.match(/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/)![1])} Gold`;
-    } else if (/\bTITANIUM\b/.test(upper)) out.material = "Titanium";
-    else if (/\bCERAMIC CASE\b/.test(upper)) out.material = "Ceramic";
-    else if (/\bOYSTERSTEEL\b/.test(upper)) out.material = "Oystersteel";
-    else if (/\bSTEEL\b/.test(upper)) out.material = "Stainless Steel";
+    } else if (/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/.test(material_source)) {
+        out.material = `${title_case(material_source.match(/\b(EVEROSE|ROSE|YELLOW|WHITE|RED) GOLD\b/)![1])} Gold`;
+    } else if (/\bTITANIUM\b/.test(material_source)) out.material = "Titanium";
+    else if (/\bCERAMIC CASE\b/.test(material_source)) out.material = "Ceramic";
+    else if (/\bOYSTERSTEEL\b/.test(material_source)) out.material = "Oystersteel";
+    else if (/\bSTEEL\b/.test(material_source)) out.material = "Stainless Steel";
 
     // Preserve the dial's actual name/finish while avoiding the preceding brand or case material.
     for (const line of lines) {
@@ -345,38 +351,52 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
         break;
     }
 
-    // Bezel description, e.g. Fluted, Blue Cerachrom, Diamond-Set, or Ring Command.
-    const bezel_match = upper.match(/([A-Z][A-Z0-9'’-]*(?:\s+[A-Z][A-Z0-9'’-]*){0,5})\s+BEZEL\b/);
+    // Read bezel wording from its own specification line, not across the whole caption.
+    const bezel_line = lines.find((line) => /\bBEZEL\b/i.test(line) && line.length <= 64 && !/[.!?]/.test(line));
+    const bezel_match = bezel_line?.match(/^(.{1,52}?)\s+BEZEL\b/i);
     if (bezel_match) out.bezel = title_case(bezel_match[1].trim());
 
     if (/\bOYSTERFLEX\b/.test(upper)) out.bracelet = "Oysterflex bracelet";
     else if (/\bJUBILEE\b/.test(upper)) out.bracelet = "Jubilee bracelet";
     else if (/\bPRESIDENT(?:IAL)?\b/.test(upper)) out.bracelet = "President bracelet";
     else if (/\bOYSTER BRACELET\b/.test(upper)) out.bracelet = "Oyster bracelet";
+    else if (/\bMESH BRACELET\b/.test(upper)) out.bracelet = "Mesh bracelet";
+    else if (/\b(?:STAINLESS )?STEEL BRACELET\b|\bOYSTERSTEEL BRACELET\b/.test(upper)) out.bracelet = "Stainless steel bracelet";
     else if (/\bINTEGRATED (?:METAL )?BRACELET\b/.test(upper)) out.bracelet = "Integrated bracelet";
     else if (/\bCOMPOSITE STRAP\b/.test(upper)) out.bracelet = "Composite strap";
+    else if (/\bFABRIC|TEXTILE\b/.test(upper)) out.bracelet = "Fabric strap";
     else if (/\bALLIGATOR\b/.test(upper)) out.bracelet = "Alligator leather strap";
     else if (/\bRUBBER\b/.test(upper)) out.bracelet = "Rubber strap";
-    else if (/\bLEATHER|STRAP\b/.test(upper)) out.bracelet = "Leather strap";
+    else if (/\bLEATHER\b/.test(upper)) out.bracelet = "Leather strap";
+    else if (/\bSTRAP\b/.test(upper)) out.bracelet = "Strap";
 
     if (/\bQUARTZ\b/.test(upper)) out.movement = "Quartz";
     else if (/\bMANUAL\b|HAND[\s-]*WOUND/.test(upper)) out.movement = "Manual";
     else if (/\bAUTOMATIC\b|CO-AXIAL|\bCALIBRE\b|\bCALIBER\b/.test(upper)) out.movement = "Automatic";
 
-    // Box and papers, including singular "paper" and explicit negatives.
+    // Box and papers are tri-state: leave them undefined unless the caption explicitly says.
     const full = /\bFULL\s+SET\b/.test(upper);
     const watch_only = /\bONLY WATCH\b|\bWATCH ONLY\b/.test(upper);
     const no_box = /\bNO BOX\b|\bWITHOUT BOX\b/.test(upper);
     const no_papers = /\bNO (?:CARD|PAPERS?)\b|\bWITHOUT (?:CARD|PAPERS?)\b/.test(upper);
-    out.box = !watch_only && !no_box && (full || /\bBOX\b/.test(upper));
-    out.papers = !watch_only && !no_papers && (full || /\bCARD\b|\bPAPERS?\b|\bWARRANTY\b/.test(upper));
+    if (full) {
+        out.box = true;
+        out.papers = true;
+    } else {
+        if (watch_only || no_box) out.box = false;
+        else if (/\bBOX\b/.test(upper)) out.box = true;
+
+        if (watch_only || no_papers) out.papers = false;
+        else if (/\bCARD\b|\bPAPERS?\b|\bWARRANTY\b/.test(upper)) out.papers = true;
+    }
 
     const cond = text.match(/\bcondition\s*[:\-\s]*\s*(\d+(?:\.\d+)?)\s*\/\s*10\s*(?:\(\s*([^)]+?)\s*\))?/i);
     if (cond) {
         out.condition_score = Number(cond[1]);
         if (cond[2]) out.condition_note = cond[2].toLowerCase().replace(/supermint/, "super mint");
     }
-    out.is_new = /\b(UNWORN|BRAND NEW|NEW WATCH)\b/.test(upper);
+    if (/\b(UNWORN|BRAND[\s-]*NEW|NEW WATCH)\b/.test(upper)) out.is_new = true;
+    else if (/\b(PRE[\s-]*OWNED|USED|SECOND[\s-]*HAND)\b/.test(upper)) out.is_new = false;
 
     // Only take a number that immediately follows a price label. This prevents Ref.126610LN
     // from becoming a selling price merely because "Price" appears later on the same line.
@@ -409,5 +429,28 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
         if (line.split(/\s+/).length < 9 || !NARRATIVE.test(line) || FIELD_LINE.test(line) || CALL_TO_ACTION.test(line)) continue;
         out.sentences.push(line);
     }
+
+    // A folder containing two different watches must not collapse their specs into one watch.
+    if (is_multi_item) {
+        out.family = out.model ?? "Two-Watch Photo Set";
+        out.collection = undefined;
+        out.nickname = undefined;
+        out.reference = undefined;
+        out.size_mm = undefined;
+        out.year = undefined;
+        out.material = undefined;
+        out.dial = undefined;
+        out.bezel = undefined;
+        out.bracelet = undefined;
+        out.movement = undefined;
+        out.box = undefined;
+        out.papers = undefined;
+        out.condition_score = undefined;
+        out.condition_note = undefined;
+        out.is_new = undefined;
+        out.price = undefined;
+        out.retail = undefined;
+    }
+
     return out;
 }

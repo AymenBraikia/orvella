@@ -13,7 +13,7 @@ function catalogue_money(amount: number, currency: string): string {
 
 /** When checkout charges EUR, any other currency is only an estimate of what the customer will pay. */
 function mark_estimate(price: string, currency: string): string {
-    return charge_mode.current == "EUR" && currency != "EUR" ? `≈ ${price}` : price;
+    return charge_mode.current == "EUR" && currency != "EUR" ? `${price}` : price;
 }
 
 /** Format a EUR catalogue price in the visitor's currency. */

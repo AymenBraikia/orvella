@@ -1,0 +1,544 @@
+{
+    "slug": "temps-mieux",
+    "locale": "en",
+    "name": "Temps Mieux",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for Temps Mieux · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for Temps Mieux. Payments are in test mode; no real payment is taken.",
+    "description": "Temps Mieux: pre-owned luxury watches. Rolex, Patek-Philippe, Cartier and Unbranded.",
+    "logo": {
+        "src": "/temps-mieux/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "logo_icon": {
+        "src": "/temps-mieux/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "favicon": "/temps-mieux/favicon.ico",
+    "hero": {
+        "title": "TEMPS MIEUX",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/temps-mieux/watch-1.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/temps-mieux/watch-2.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/temps-mieux/banner-light.jpg",
+        "dark": "/demos/temps-mieux/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "Temps Mieux is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Patek-Philippe, Cartier and Unbranded, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-datejust-item-1",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Rolex Datejust. Red dial.",
+            "images": [
+                "/demos/temps-mieux/watch-1.webp",
+                "/demos/temps-mieux/watch-1-2.webp",
+                "/demos/temps-mieux/watch-1-3.webp",
+                "/demos/temps-mieux/watch-1-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Red",
+            "details": {
+                "dial": "Red"
+            }
+        },
+        {
+            "slug": "patek-philippe-chronograph-item-2",
+            "brand": "patek-philippe",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Patek-Philippe Chronograph. Blue dial.",
+            "images": [
+                "/demos/temps-mieux/watch-2.webp",
+                "/demos/temps-mieux/watch-2-2.webp",
+                "/demos/temps-mieux/watch-2-3.webp",
+                "/demos/temps-mieux/watch-2-4.webp",
+                "/demos/temps-mieux/watch-2-5.webp",
+                "/demos/temps-mieux/watch-2-6.webp",
+                "/demos/temps-mieux/watch-2-7.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "dial": "Blue"
+            }
+        },
+        {
+            "slug": "cartier-watch-item-3",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Cartier Watch. Silver dial · Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-3.webp",
+                "/demos/temps-mieux/watch-3-2.webp",
+                "/demos/temps-mieux/watch-3-3.webp"
+            ],
+            "collection": "classic",
+            "dial": "Silver",
+            "details": {
+                "dial": "Silver",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-4",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Black dial.",
+            "images": [
+                "/demos/temps-mieux/watch-4.webp",
+                "/demos/temps-mieux/watch-4-2.webp",
+                "/demos/temps-mieux/watch-4-3.webp",
+                "/demos/temps-mieux/watch-4-4.webp",
+                "/demos/temps-mieux/watch-4-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "dial": "Black"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-5",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Stainless Steel case · White dial.",
+            "images": [
+                "/demos/temps-mieux/watch-5.webp",
+                "/demos/temps-mieux/watch-5-2.webp",
+                "/demos/temps-mieux/watch-5-3.webp",
+                "/demos/temps-mieux/watch-5-4.webp",
+                "/demos/temps-mieux/watch-5-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "White",
+            "details": {
+                "caseMaterial": "Stainless Steel",
+                "dial": "White"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-6",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Champagne dial.",
+            "images": [
+                "/demos/temps-mieux/watch-6.webp",
+                "/demos/temps-mieux/watch-6-2.webp",
+                "/demos/temps-mieux/watch-6-3.webp",
+                "/demos/temps-mieux/watch-6-4.webp",
+                "/demos/temps-mieux/watch-6-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Champagne",
+            "details": {
+                "dial": "Champagne"
+            }
+        },
+        {
+            "slug": "unbranded-chronograph-item-7",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Unbranded Chronograph. Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-7.webp",
+                "/demos/temps-mieux/watch-7-2.webp",
+                "/demos/temps-mieux/watch-7-3.webp",
+                "/demos/temps-mieux/watch-7-4.webp",
+                "/demos/temps-mieux/watch-7-5.webp",
+                "/demos/temps-mieux/watch-7-6.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-8",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "F.p. journe wristwatch featuring a remontoire d'égalité display and an exposed regulating mechanism.",
+            "images": [
+                "/demos/temps-mieux/watch-8.webp",
+                "/demos/temps-mieux/watch-8-2.webp",
+                "/demos/temps-mieux/watch-8-3.webp",
+                "/demos/temps-mieux/watch-8-4.webp",
+                "/demos/temps-mieux/watch-8-5.webp",
+                "/demos/temps-mieux/watch-8-6.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "unbranded-watch-item-9",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Unbranded Watch. Journe Wristwatch With An Asymmetric dial.",
+            "images": [
+                "/demos/temps-mieux/watch-9.webp",
+                "/demos/temps-mieux/watch-9-2.webp",
+                "/demos/temps-mieux/watch-9-3.webp",
+                "/demos/temps-mieux/watch-9-4.webp",
+                "/demos/temps-mieux/watch-9-5.webp",
+                "/demos/temps-mieux/watch-9-6.webp"
+            ],
+            "collection": "classic",
+            "dial": "Journe Wristwatch With An Asymmetric",
+            "details": {
+                "dial": "Journe Wristwatch With An Asymmetric"
+            }
+        },
+        {
+            "slug": "patek-philippe-chronograph-item-10",
+            "brand": "patek-philippe",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Patek-Philippe Chronograph. Black dial.",
+            "images": [
+                "/demos/temps-mieux/watch-10.webp",
+                "/demos/temps-mieux/watch-10-2.webp",
+                "/demos/temps-mieux/watch-10-3.webp",
+                "/demos/temps-mieux/watch-10-4.webp",
+                "/demos/temps-mieux/watch-10-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "dial": "Black"
+            }
+        },
+        {
+            "slug": "patek-philippe-chronograph-item-11",
+            "brand": "patek-philippe",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Patek-Philippe Chronograph. Calendar Chronograph With A Light dial.",
+            "images": [
+                "/demos/temps-mieux/watch-11.webp",
+                "/demos/temps-mieux/watch-11-2.webp",
+                "/demos/temps-mieux/watch-11-3.webp",
+                "/demos/temps-mieux/watch-11-4.webp",
+                "/demos/temps-mieux/watch-11-5.webp",
+                "/demos/temps-mieux/watch-11-6.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Calendar Chronograph With A Light",
+            "details": {
+                "dial": "Calendar Chronograph With A Light"
+            }
+        },
+        {
+            "slug": "patek-philippe-chronograph-item-12",
+            "brand": "patek-philippe",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Patek-Philippe Chronograph. Calendar Chronograph With A Light dial.",
+            "images": [
+                "/demos/temps-mieux/watch-12.webp",
+                "/demos/temps-mieux/watch-12-2.webp",
+                "/demos/temps-mieux/watch-12-3.webp",
+                "/demos/temps-mieux/watch-12-4.webp",
+                "/demos/temps-mieux/watch-12-5.webp",
+                "/demos/temps-mieux/watch-12-6.webp",
+                "/demos/temps-mieux/watch-12-7.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Calendar Chronograph With A Light",
+            "details": {
+                "dial": "Calendar Chronograph With A Light"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-13",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Rolex Day-Date With A Diamond-Set dial · President bracelet.",
+            "images": [
+                "/demos/temps-mieux/watch-13.webp",
+                "/demos/temps-mieux/watch-13-2.webp",
+                "/demos/temps-mieux/watch-13-3.webp",
+                "/demos/temps-mieux/watch-13-4.webp",
+                "/demos/temps-mieux/watch-13-5.webp"
+            ],
+            "collection": "classic",
+            "dial": "Rolex Day-Date With A Diamond-Set",
+            "details": {
+                "dial": "Rolex Day-Date With A Diamond-Set",
+                "braceletMaterial": "President bracelet"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-14",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Day-Date With A Purple Stone-Look dial.",
+            "images": [
+                "/demos/temps-mieux/watch-14.webp",
+                "/demos/temps-mieux/watch-14-2.webp",
+                "/demos/temps-mieux/watch-14-3.webp",
+                "/demos/temps-mieux/watch-14-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Day-Date With A Purple Stone-Look",
+            "details": {
+                "dial": "Day-Date With A Purple Stone-Look"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-15",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Day-Date With A Multicolour Gem-Set dial.",
+            "images": [
+                "/demos/temps-mieux/watch-15.webp",
+                "/demos/temps-mieux/watch-15-2.webp",
+                "/demos/temps-mieux/watch-15-3.webp",
+                "/demos/temps-mieux/watch-15-4.webp",
+                "/demos/temps-mieux/watch-15-5.webp"
+            ],
+            "collection": "classic",
+            "dial": "Day-Date With A Multicolour Gem-Set",
+            "details": {
+                "dial": "Day-Date With A Multicolour Gem-Set"
+            }
+        },
+        {
+            "slug": "unbranded-chronograph-item-16",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Unbranded Chronograph.",
+            "images": [
+                "/demos/temps-mieux/watch-16.webp",
+                "/demos/temps-mieux/watch-16-2.webp",
+                "/demos/temps-mieux/watch-16-3.webp",
+                "/demos/temps-mieux/watch-16-4.webp",
+                "/demos/temps-mieux/watch-16-5.webp",
+                "/demos/temps-mieux/watch-16-6.webp"
+            ],
+            "collection": "chronograph",
+            "details": {}
+        },
+        {
+            "slug": "unbranded-chronograph-item-17",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Unbranded Chronograph. Yellow dial.",
+            "images": [
+                "/demos/temps-mieux/watch-17.webp",
+                "/demos/temps-mieux/watch-17-2.webp",
+                "/demos/temps-mieux/watch-17-3.webp",
+                "/demos/temps-mieux/watch-17-4.webp",
+                "/demos/temps-mieux/watch-17-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Yellow",
+            "details": {
+                "dial": "Yellow"
+            }
+        },
+        {
+            "slug": "unbranded-chronograph-item-18",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Unbranded Chronograph.",
+            "images": [
+                "/demos/temps-mieux/watch-18.webp",
+                "/demos/temps-mieux/watch-18-2.webp",
+                "/demos/temps-mieux/watch-18-3.webp",
+                "/demos/temps-mieux/watch-18-4.webp",
+                "/demos/temps-mieux/watch-18-5.webp"
+            ],
+            "collection": "chronograph",
+            "details": {}
+        },
+        {
+            "slug": "cartier-watch-item-19",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Cartier Watch. With An Asymmetric Case, Roman-Numeral dial · Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-19.webp",
+                "/demos/temps-mieux/watch-19-2.webp",
+                "/demos/temps-mieux/watch-19-3.webp",
+                "/demos/temps-mieux/watch-19-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "With An Asymmetric Case, Roman-Numeral",
+            "details": {
+                "dial": "With An Asymmetric Case, Roman-Numeral",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "cartier-watch-item-20",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Cartier Watch. Pink dial · Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-20.webp",
+                "/demos/temps-mieux/watch-20-2.webp",
+                "/demos/temps-mieux/watch-20-3.webp",
+                "/demos/temps-mieux/watch-20-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Pink",
+            "details": {
+                "dial": "Pink",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "cartier-watch-item-21",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Cartier Watch. Dress Watch With A Roman-Numeral dial · Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-21.webp",
+                "/demos/temps-mieux/watch-21-2.webp",
+                "/demos/temps-mieux/watch-21-3.webp",
+                "/demos/temps-mieux/watch-21-4.webp",
+                "/demos/temps-mieux/watch-21-5.webp"
+            ],
+            "collection": "classic",
+            "dial": "Dress Watch With A Roman-Numeral",
+            "details": {
+                "dial": "Dress Watch With A Roman-Numeral",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-22",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Rolex Day-Date With A Light dial.",
+            "images": [
+                "/demos/temps-mieux/watch-22.webp",
+                "/demos/temps-mieux/watch-22-2.webp",
+                "/demos/temps-mieux/watch-22-3.webp",
+                "/demos/temps-mieux/watch-22-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Rolex Day-Date With A Light",
+            "details": {
+                "dial": "Rolex Day-Date With A Light"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-23",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Champagne dial.",
+            "images": [
+                "/demos/temps-mieux/watch-23.webp",
+                "/demos/temps-mieux/watch-23-2.webp",
+                "/demos/temps-mieux/watch-23-3.webp",
+                "/demos/temps-mieux/watch-23-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Champagne",
+            "details": {
+                "dial": "Champagne"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-24",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Rolex Day-Date With A Light dial.",
+            "images": [
+                "/demos/temps-mieux/watch-24.webp",
+                "/demos/temps-mieux/watch-24-2.webp",
+                "/demos/temps-mieux/watch-24-3.webp",
+                "/demos/temps-mieux/watch-24-4.webp"
+            ],
+            "collection": "classic",
+            "dial": "Rolex Day-Date With A Light",
+            "details": {
+                "dial": "Rolex Day-Date With A Light"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-25",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Unbranded Watch. Gold dial · Leather strap.",
+            "images": [
+                "/demos/temps-mieux/watch-25.webp",
+                "/demos/temps-mieux/watch-25-2.webp",
+                "/demos/temps-mieux/watch-25-3.webp",
+                "/demos/temps-mieux/watch-25-4.webp",
+                "/demos/temps-mieux/watch-25-5.webp"
+            ],
+            "collection": "classic",
+            "dial": "Gold",
+            "details": {
+                "dial": "Gold",
+                "braceletMaterial": "Leather strap"
+            }
+        }
+    ]
+}

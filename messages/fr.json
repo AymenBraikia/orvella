@@ -331,7 +331,13 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "Votre destination pour la haute joaillerie et les montres de prestige",
+        "heroSubtitles": [
+            "Le luxe intemporel, réinventé",
+            "Découvrez des montres inoubliables",
+            "Des garde-temps d’exception au charme intemporel",
+            "Là où chaque seconde raconte une histoire",
+            "Des montres iconiques. Des histoires extraordinaires"
+        ],
         "discover": "Découvrir",
         "newArrivalsHeading": "Nouveautés",
         "newArrivalsSubtext": "Notre collection sélectionnée de montres neuves et d'occasion vous attend.",
@@ -1552,7 +1558,12 @@
             "instagram": {
                 "title": "Instagram / DM",
                 "label": "Découverte",
-                "items": ["L'acheteur voit une montre dans une publication ou une story.", "Il demande ce que vous avez d'autre.", "Vous envoyez manuellement photos, prix et détails.", "La demande ou le rendez-vous reste dans la conversation."]
+                "items": [
+                    "L'acheteur voit une montre dans une publication ou une story.",
+                    "Il demande ce que vous avez d'autre.",
+                    "Vous envoyez manuellement photos, prix et détails.",
+                    "La demande ou le rendez-vous reste dans la conversation."
+                ]
             },
             "storefront": {
                 "title": "Vitrine dédiée",

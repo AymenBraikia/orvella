@@ -10,7 +10,6 @@ export default async function New() {
     const t = await getTranslations("home");
     const t_btn = await getTranslations("common.buttons");
     const watches = await get_new();
-    console.log(watches.length);
     // A lead demo can name this section and its text itself (the store's text is about its own stock).
     const own = current_demo()?.new_arrivals;
 

@@ -331,7 +331,7 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "La tua destinazione per l'alta gioielleria e gli orologi di lusso",
+        "heroSubtitles": ["Il lusso senza tempo, reinventato", "Scopri orologi da ricordare", "Segnatempo eccezionali dal fascino intramontabile", "Dove ogni secondo racconta una storia", "Orologi iconici. Storie straordinarie"],
         "discover": "Scopri",
         "newArrivalsHeading": "Nuovi arrivi",
         "newArrivalsSubtext": "La nostra collezione selezionata di orologi nuovi e usati ti aspetta.",

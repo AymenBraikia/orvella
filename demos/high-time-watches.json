@@ -1,0 +1,528 @@
+{
+    "slug": "high-time-watches",
+    "locale": "en",
+    "name": "High Time Watches",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for High Time Watches · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for High Time Watches. Payments are in test mode; no real payment is taken.",
+    "description": "High Time Watches: pre-owned luxury watches. Parmigiani Fleurier, Tudor, Rolex, Breitling, Omega and Tag-Heuer.",
+    "logo": {
+        "src": "/high-time-watches/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "logo_icon": {
+        "src": "/high-time-watches/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "favicon": "/high-time-watches/favicon.ico",
+    "hero": {
+        "title": "HIGH TIME WATCHES",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/high-time-watches/watch-2.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/high-time-watches/watch-4.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/high-time-watches/watch-7.webp"
+            },
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/high-time-watches/watch-1.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/high-time-watches/watch-8.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/high-time-watches/banner-light.jpg",
+        "dark": "/demos/high-time-watches/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "High Time Watches is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Parmigiani Fleurier, Tudor, Rolex, Breitling, Omega and Tag-Heuer, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "parmigiani-fleurier-tonda-pf-pfc904-1020001-100182",
+            "brand": "parmigiani fleurier",
+            "model": "Tonda PF",
+            "price": 99999,
+            "description": "The tonda pf minute rattrapante uses a discreet secondary minute hand for its split-minute function. Reference PFC904-1020001-100182 · Automatic movement · Stainless Steel case · 40 mm case · Grey dial · Platinum 950 Knurled bezel · Stainless steel bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-1.webp",
+                "/demos/high-time-watches/watch-1-2.webp",
+                "/demos/high-time-watches/watch-1-3.webp",
+                "/demos/high-time-watches/watch-1-4.webp",
+                "/demos/high-time-watches/watch-1-5.webp",
+                "/demos/high-time-watches/watch-1-6.webp",
+                "/demos/high-time-watches/watch-1-7.webp",
+                "/demos/high-time-watches/watch-1-8.webp",
+                "/demos/high-time-watches/watch-1-9.webp",
+                "/demos/high-time-watches/watch-1-10.webp"
+            ],
+            "collection": "classic",
+            "dial": "Grey",
+            "details": {
+                "reference": "PFC904-1020001-100182",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 40,
+                "dial": "Grey",
+                "bezel": "Platinum 950 Knurled",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "tudor-black-bay-79030b",
+            "brand": "tudor",
+            "model": "Black Bay",
+            "price": 99999,
+            "description": "This navy blue version pairs a blue domed dial and matching bezel with a stainless-steel bracelet. the manufacture movement has an approximately 70-hour power reserve. Reference 79030B · Automatic movement · Stainless Steel case · 39 mm case · Blue dial · Blue bezel · Stainless steel bracelet.",
+            "images": ["/demos/high-time-watches/watch-2.webp", "/demos/high-time-watches/watch-2-2.webp"],
+            "collection": "diver",
+            "dial": "Blue",
+            "details": {
+                "reference": "79030B",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 39,
+                "dial": "Blue",
+                "bezel": "Blue",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-submariner-item-3",
+            "brand": "rolex",
+            "model": "Submariner",
+            "price": 99999,
+            "description": "Rolex Submariner. Black dial · Green Ceramic bezel · Oyster bracelet.",
+            "images": ["/demos/high-time-watches/watch-3.webp", "/demos/high-time-watches/watch-3-2.webp"],
+            "collection": "diver",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Green Ceramic",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-4",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "This GMT-Master II pairs a black dial and 24-hour bezel with a stainless-steel Oyster bracelet. the exact reference is not established by the supplied photos. Black dial · 24-Hour Rotating bezel · Oyster bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-4.webp",
+                "/demos/high-time-watches/watch-4-2.webp",
+                "/demos/high-time-watches/watch-4-3.webp",
+                "/demos/high-time-watches/watch-4-4.webp",
+                "/demos/high-time-watches/watch-4-5.webp",
+                "/demos/high-time-watches/watch-4-6.webp",
+                "/demos/high-time-watches/watch-4-7.webp",
+                "/demos/high-time-watches/watch-4-8.webp",
+                "/demos/high-time-watches/watch-4-9.webp"
+            ],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "24-Hour Rotating",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-two-watch-photo-set-item-5",
+            "brand": "rolex",
+            "model": "Two-Watch Photo Set",
+            "price": 99999,
+            "description": "The supplied photo set contains two distinct Rolex watches. the first appears to be a sea-dweller and the second a two-tone Datejust. the photos do not establish whether they are offered together or separately.",
+            "images": ["/demos/high-time-watches/watch-5.webp", "/demos/high-time-watches/watch-5-2.webp"],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-gmt-master-ii-126710grnr",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "The grey-and-black 24-hour Cerachrom bezel and green 24-hour hand distinguish this GMT-Master II configuration, commonly nicknamed bruce wayne. Reference 126710GRNR · Automatic movement · Oystersteel case · 40 mm case · Black dial · Grey And Black Cerachrom bezel · Jubilee bracelet.",
+            "images": ["/demos/high-time-watches/watch-6.webp", "/demos/high-time-watches/watch-6-2.webp", "/demos/high-time-watches/watch-6-3.webp"],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "reference": "126710GRNR",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 40,
+                "dial": "Black",
+                "bezel": "Grey And Black Cerachrom",
+                "braceletMaterial": "Jubilee bracelet"
+            }
+        },
+        {
+            "slug": "tudor-black-bay-chrono-79310n",
+            "brand": "tudor",
+            "model": "Black Bay Chrono",
+            "price": 99999,
+            "description": "The black bay chrono 39 bumblebee has a yellow dial with black chronograph counters, a fixed tachymeter bezel and a 39 mm steel case. the mt5813 movement is cosc-certified and has an approximately 70-hour power reserve. Reference 79310N · Automatic movement · Stainless Steel case · 39 mm case · Yellow dial · Black Tachymeter bezel · Stainless steel bracelet.",
+            "images": ["/demos/high-time-watches/watch-7.webp", "/demos/high-time-watches/watch-7-2.webp", "/demos/high-time-watches/watch-7-3.webp", "/demos/high-time-watches/watch-7-4.webp", "/demos/high-time-watches/watch-7-5.webp"],
+            "collection": "chronograph",
+            "dial": "Yellow",
+            "details": {
+                "reference": "79310N",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 39,
+                "dial": "Yellow",
+                "bezel": "Black Tachymeter",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-explorer-124270",
+            "brand": "rolex",
+            "model": "Explorer",
+            "price": 99999,
+            "description": "This explorer has the 36 mm Oyster case, black dial and three-link Oyster bracelet. Reference 124270 · Automatic movement · Oystersteel case · 36 mm case · Black dial · Oyster bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-8.webp",
+                "/demos/high-time-watches/watch-8-2.webp",
+                "/demos/high-time-watches/watch-8-3.webp",
+                "/demos/high-time-watches/watch-8-4.webp",
+                "/demos/high-time-watches/watch-8-5.webp",
+                "/demos/high-time-watches/watch-8-6.webp",
+                "/demos/high-time-watches/watch-8-7.webp",
+                "/demos/high-time-watches/watch-8-8.webp",
+                "/demos/high-time-watches/watch-8-9.webp",
+                "/demos/high-time-watches/watch-8-10.webp"
+            ],
+            "collection": "sport",
+            "dial": "Black",
+            "details": {
+                "reference": "124270",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 36,
+                "dial": "Black",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "breitling-navitimer-ab0117",
+            "brand": "breitling",
+            "model": "Navitimer",
+            "price": 99999,
+            "description": "Breitling Navitimer. Reference AB0117 · Automatic movement · Stainless Steel case · 43 mm case · Blue dial · Leather strap.",
+            "images": ["/demos/high-time-watches/watch-9.webp", "/demos/high-time-watches/watch-9-2.webp", "/demos/high-time-watches/watch-9-3.webp", "/demos/high-time-watches/watch-9-4.webp", "/demos/high-time-watches/watch-9-5.webp"],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "reference": "AB0117",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 43,
+                "dial": "Blue",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-explorer-ii-16570",
+            "brand": "rolex",
+            "model": "Explorer II",
+            "price": 99999,
+            "description": "This explorer ii is the white-dial version, with a fixed 24-hour scale and stainless-steel Oyster bracelet. Reference 16570 · Oystersteel case · 40 mm case · White dial · Oyster bracelet.",
+            "images": ["/demos/high-time-watches/watch-10.webp", "/demos/high-time-watches/watch-10-2.webp"],
+            "collection": "gmt",
+            "dial": "White",
+            "details": {
+                "reference": "16570",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 40,
+                "dial": "White",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-submariner-item-11",
+            "brand": "rolex",
+            "model": "Submariner “Starbucks”",
+            "price": 99999,
+            "description": "This Submariner date has the black dial and green ceramic bezel associated with the Starbucks nickname. the supplied photo does not establish its exact reference or production year. Black dial · Green Ceramic bezel · Oyster bracelet.",
+            "images": ["/demos/high-time-watches/watch-11.webp", "/demos/high-time-watches/watch-11-2.webp"],
+            "collection": "diver",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Green Ceramic",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "omega-seamaster-235-12-38-20-13-001",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "This railmaster has a brown dial, a small-seconds display and a brown leather strap. the reference is specified as a 38 mm steel model with Omega calibre 8804. Reference 235.12.38.20.13.001 · Automatic movement · Stainless Steel case · 38 mm case · Brown dial · Leather strap.",
+            "images": [
+                "/demos/high-time-watches/watch-12.webp",
+                "/demos/high-time-watches/watch-12-2.webp",
+                "/demos/high-time-watches/watch-12-3.webp",
+                "/demos/high-time-watches/watch-12-4.webp",
+                "/demos/high-time-watches/watch-12-5.webp"
+            ],
+            "collection": "diver",
+            "dial": "Brown",
+            "details": {
+                "reference": "235.12.38.20.13.001",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 38,
+                "dial": "Brown",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "omega-seamaster-220-10-41-21-06-001",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "Omega Seamaster. Reference 220.10.41.21.06.001 · Automatic movement · Stainless Steel case · 41 mm case · Grey dial · Stainless steel bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-13.webp",
+                "/demos/high-time-watches/watch-13-2.webp",
+                "/demos/high-time-watches/watch-13-3.webp",
+                "/demos/high-time-watches/watch-13-4.webp",
+                "/demos/high-time-watches/watch-13-5.webp",
+                "/demos/high-time-watches/watch-13-6.webp",
+                "/demos/high-time-watches/watch-13-7.webp"
+            ],
+            "collection": "diver",
+            "dial": "Grey",
+            "details": {
+                "reference": "220.10.41.21.06.001",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 41,
+                "dial": "Grey",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "tag-heuer-chronograph-cbn2011-ba0642",
+            "brand": "tag-heuer",
+            "model": "Chronograph",
+            "price": 2850,
+            "description": "Tag-Heuer Chronograph. Reference CBN2011.BA0642 · Automatic movement · Stainless Steel case · 42 mm case · Blue dial · Stainless steel bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-14.webp",
+                "/demos/high-time-watches/watch-14-2.webp",
+                "/demos/high-time-watches/watch-14-3.webp",
+                "/demos/high-time-watches/watch-14-4.webp",
+                "/demos/high-time-watches/watch-14-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "reference": "CBN2011.BA0642",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 42,
+                "dial": "Blue",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "omega-seamaster-210-32-42-20-04-001",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "This diver 300m has a white wave-pattern dial, black ceramic diving bezel and black rubber strap. the reference is a 42 mm steel model with Omega calibre 8800. Reference 210.32.42.20.04.001 · Automatic movement · Stainless Steel case · 42 mm case · White dial · Black Ceramic bezel · Rubber strap.",
+            "images": [
+                "/demos/high-time-watches/watch-15.webp",
+                "/demos/high-time-watches/watch-15-2.webp",
+                "/demos/high-time-watches/watch-15-3.webp",
+                "/demos/high-time-watches/watch-15-4.webp",
+                "/demos/high-time-watches/watch-15-5.webp",
+                "/demos/high-time-watches/watch-15-6.webp",
+                "/demos/high-time-watches/watch-15-7.webp",
+                "/demos/high-time-watches/watch-15-8.webp",
+                "/demos/high-time-watches/watch-15-9.webp",
+                "/demos/high-time-watches/watch-15-10.webp",
+                "/demos/high-time-watches/watch-15-11.webp"
+            ],
+            "collection": "diver",
+            "dial": "White",
+            "details": {
+                "reference": "210.32.42.20.04.001",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 42,
+                "dial": "White",
+                "bezel": "Black Ceramic",
+                "braceletMaterial": "Rubber strap"
+            }
+        },
+        {
+            "slug": "omega-seamaster-210-30-42-20-10-001",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "The seaweed version pairs a green wave-pattern dial and green ceramic bezel with a stainless-steel bracelet. the 42 mm reference uses Omega calibre 8800. Reference 210.30.42.20.10.001 · Automatic movement · Stainless Steel case · 42 mm case · Green dial · Green Ceramic bezel · Stainless steel bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-16.webp",
+                "/demos/high-time-watches/watch-16-2.webp",
+                "/demos/high-time-watches/watch-16-3.webp",
+                "/demos/high-time-watches/watch-16-4.webp",
+                "/demos/high-time-watches/watch-16-5.webp",
+                "/demos/high-time-watches/watch-16-6.webp",
+                "/demos/high-time-watches/watch-16-7.webp",
+                "/demos/high-time-watches/watch-16-8.webp",
+                "/demos/high-time-watches/watch-16-9.webp"
+            ],
+            "collection": "diver",
+            "dial": "Green",
+            "details": {
+                "reference": "210.30.42.20.10.001",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 42,
+                "dial": "Green",
+                "bezel": "Green Ceramic",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-datejust-126334",
+            "brand": "rolex",
+            "model": "Datejust 41",
+            "price": 99999,
+            "description": "This Datejust 41 combines an oystersteel case and bracelet with a fluted white-gold bezel and black dial. Reference 126334 · Automatic movement · Oystersteel case · 41 mm case · Black dial · White Gold Fluted bezel · Oyster bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-17.webp",
+                "/demos/high-time-watches/watch-17-2.webp",
+                "/demos/high-time-watches/watch-17-3.webp",
+                "/demos/high-time-watches/watch-17-4.webp",
+                "/demos/high-time-watches/watch-17-5.webp",
+                "/demos/high-time-watches/watch-17-6.webp",
+                "/demos/high-time-watches/watch-17-7.webp",
+                "/demos/high-time-watches/watch-17-8.webp"
+            ],
+            "collection": "classic",
+            "dial": "Black",
+            "details": {
+                "reference": "126334",
+                "movement": "Automatic",
+                "caseMaterial": "Oystersteel",
+                "caseDiameterMm": 41,
+                "dial": "Black",
+                "bezel": "White Gold Fluted",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-daytona-116520",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Reference 116520 · Automatic movement · Stainless Steel case · 40 mm case · Black dial · Steel Tachymeter bezel · Oyster bracelet.",
+            "images": [
+                "/demos/high-time-watches/watch-18.webp",
+                "/demos/high-time-watches/watch-18-2.webp",
+                "/demos/high-time-watches/watch-18-3.webp",
+                "/demos/high-time-watches/watch-18-4.webp",
+                "/demos/high-time-watches/watch-18-5.webp"
+            ],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "reference": "116520",
+                "movement": "Automatic",
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 40,
+                "dial": "Black",
+                "bezel": "Steel Tachymeter",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-126711chnr",
+            "brand": "rolex",
+            "model": "GMT-Master II “Root Beer”",
+            "price": 99999,
+            "description": "Rolex GMT-Master II. Reference 126711CHNR · Automatic movement · Steel & Everose Gold case · 40 mm case · Black dial · Black And Brown Cerachrom bezel · Oyster bracelet.",
+            "images": ["/demos/high-time-watches/watch-19.webp", "/demos/high-time-watches/watch-19-2.webp", "/demos/high-time-watches/watch-19-3.webp", "/demos/high-time-watches/watch-19-4.webp"],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "reference": "126711CHNR",
+                "movement": "Automatic",
+                "caseMaterial": "Steel & Everose Gold",
+                "caseDiameterMm": 40,
+                "dial": "Black",
+                "bezel": "Black And Brown Cerachrom",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "omega-seamaster-210-90-42-20-01-001",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "The 007 edition is made in titanium and has a brown dial, matching brown aluminium bezel and titanium mesh bracelet. it is the seamaster diver 300m model associated with no time to die. Reference 210.90.42.20.01.001 · Automatic movement · Titanium case · 42 mm case · Brown dial · Brown Aluminium Diving bezel · Mesh bracelet.",
+            "images": ["/demos/high-time-watches/watch-20.webp", "/demos/high-time-watches/watch-20-2.webp"],
+            "collection": "diver",
+            "dial": "Brown",
+            "details": {
+                "reference": "210.90.42.20.01.001",
+                "movement": "Automatic",
+                "caseMaterial": "Titanium",
+                "caseDiameterMm": 42,
+                "dial": "Brown",
+                "bezel": "Brown Aluminium Diving",
+                "braceletMaterial": "Mesh bracelet"
+            }
+        }
+    ]
+}

@@ -44,7 +44,7 @@ export default function FadeInObserver({ children, delay = 0 }: { children: Reac
     }, [delay]);
 
     return (
-        <div ref={elementRef} className={isVisible ? "fade-in w-full h-full flex-center flex-col" : "opacity-0 overflow-hidden"}>
+        <div ref={elementRef} className={isVisible ? "fade-in w-full h-full flex-center flex-col blur-none" : "opacity-0 blur-md overflow-hidden"}>
             {children}
         </div>
     );

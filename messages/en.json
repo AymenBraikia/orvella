@@ -331,7 +331,7 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "Your Destination for Fine Jewelry & High-End Watches",
+        "heroSubtitles": ["Timeless Luxury, Reimagined", "Discover Watches Worth Remembering", "Exceptional Timepieces, Timeless Appeal", "Where Every Second Tells a Story", "Iconic Watches. Extraordinary Stories"],
         "discover": "Discover",
         "newArrivalsHeading": "New Arrivals",
         "newArrivalsSubtext": "Our curated collection of pre-owned and new watches is waiting for you.",
@@ -1556,7 +1556,12 @@
             "storefront": {
                 "title": "Dedicated storefront",
                 "label": "Owned",
-                "items": ["Buyer can browse the current collection themselves.", "Every watch can have its own page and details.", "You can send one link instead of a stack of photos.", "Enquiries and appointment requests have a clear destination."]
+                "items": [
+                    "Buyer can browse the current collection themselves.",
+                    "Every watch can have its own page and details.",
+                    "You can send one link instead of a stack of photos.",
+                    "Enquiries and appointment requests have a clear destination."
+                ]
             },
             "footnote": "The point isn't \"having a website.\" The point is removing the gap between attention and action."
         },

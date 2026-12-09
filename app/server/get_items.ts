@@ -41,7 +41,7 @@ const CARD_PROJECTION = {
     ring_size: 1,
     band_width: 1,
     display_name: 1,
-    
+
     weight: 1,
     measurement_unit: 1,
     metal_type: 1,

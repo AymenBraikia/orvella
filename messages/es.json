@@ -330,7 +330,7 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "Tu destino de alta joyería y relojes de lujo",
+        "heroSubtitles": ["Lujo atemporal, reinventado", "Descubre relojes que dejan huella", "Piezas excepcionales con un atractivo eterno", "Donde cada segundo cuenta una historia", "Relojes icónicos. Historias extraordinarias"],
         "discover": "Descubrir",
         "newArrivalsHeading": "Novedades",
         "newArrivalsSubtext": "Nuestra colección seleccionada de relojes nuevos y de segunda mano le está esperando.",
@@ -911,7 +911,10 @@
                         },
                         {
                             "heading": "7.2 Para empresarios",
-                            "items": ["Si el artículo adquirido presenta defectos, el vendedor decide sobre el procedimiento posterior.", "En principio, no se admite ninguna reclamación relativa al funcionamiento de un artículo de segunda mano."]
+                            "items": [
+                                "Si el artículo adquirido presenta defectos, el vendedor decide sobre el procedimiento posterior.",
+                                "En principio, no se admite ninguna reclamación relativa al funcionamiento de un artículo de segunda mano."
+                            ]
                         }
                     ]
                 },

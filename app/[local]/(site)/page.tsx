@@ -16,6 +16,7 @@ import { getLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { site_metadata } from "./lib/site_metadata";
 import { current_demo, demo_brands } from "@/app/server/storefront";
+import Featured from "../components/featured";
 
 // Pitch links (?ref=) are shared here, so the preview shows the dealer's name.
 export async function generateMetadata({ params, searchParams }: PageProps<"/[local]">): Promise<Metadata> {
@@ -47,6 +48,9 @@ export default async function Home() {
                     <Sections />
                 </Suspense>
             )}
+            <Suspense fallback={<NewLoader />}>
+                <Featured />
+            </Suspense>
             <Suspense fallback={<NewLoader />}>
                 <New />
             </Suspense>

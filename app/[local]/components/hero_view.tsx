@@ -1,66 +1,49 @@
-import Image, { getImageProps } from "next/image";
-import Link from "next/link";
-import HeroVideo, { type VideoScreens } from "./hero_video";
+"use client";
 
-/**
- * The full-screen hero: background photo (and optional video), dark overlay, title, subtitle and a
- * "Discover" link. With `desktop_image`, phones get `poster` and wider screens that photo (one
- * download each); `video_screens` says where the video plays.
- */
-export default function HeroView({
-    title,
-    subtitle,
-    discover,
-    href = "#sections",
-    poster,
-    desktop_image,
-    video,
-    video_screens,
-}: {
-    title: string;
-    subtitle: string;
-    discover: string;
-    href?: string;
-    poster: string;
-    desktop_image?: string;
-    video?: string;
-    video_screens?: VideoScreens;
-}) {
+import Link from "next/link";
+import Hero_Background from "./hero_background";
+import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
+
+const sources = ["/banner1.webp", "/banner2.webp", "/banner3.webp", "/banner4.webp", "/banner5.webp"];
+
+export default function HeroView({ title, subtitle, discover, href = "#sections" }: { title: string; subtitle: string; discover: string; href?: string }) {
+    const [index, set_index] = useState(0);
+    const t = useTranslations("home");
+    const subtitles = t.raw("heroSubtitles") as string[];
+
+    useEffect(() => {
+        if (sources.length <= 1) return;
+
+        const timeout = setTimeout(() => set_index((prev) => (prev + 1) % sources.length), 4000);
+
+        return () => clearTimeout(timeout);
+    }, [index, sources.length]);
+
     return (
         <section className="flex-col flex-center w-dvw h-dvh fixed top-0 inset-s-0 text-white">
-            {desktop_image ? <Background poster={poster} desktop_image={desktop_image} /> : <Image src={poster} alt="" aria-hidden="true" fill preload fetchPriority="high" sizes="100vw" quality={100} className="-z-30 object-cover" />}
-            {video && <HeroVideo src={video} poster={poster} screens={video_screens} />}
-            {/* Keeps the headline readable over the bright parts of the photo and video. */}
+            <Hero_Background sources={sources} index={index} />
+
             <div aria-hidden="true" className="absolute inset-0 -z-10 bg-radial dark:from-black/30 dark:to-black/75 from-black/15 to-black/60" />
 
-            <div className="flex-center flex-col font-primary gap-2 text-center px-4">
-                <h1 className="tracking-widest font-light! text-gold text-6xl">{title}</h1>
+            <div className="flex-center flex-col font-primary gap-2 text-center px-4 w-full">
+                <h1 className="tracking-widest font-light! text-gold">{title}</h1>
 
-                <h2 className="sm:title5 title4 tracking-wider dark:text-shine italic font-secondary">{subtitle}</h2>
+                <div className="relative w-full h-12 sm:h-10">
+                    {subtitles.map((sub, i) => (
+                        <p
+                            key={sub}
+                            className={`tracking-wider dark:text-shine italic font-secondary absolute w-full left-1/2 -translate-x-1/2 font-normal! ${i == index ? "opacity-100 blur-none sm:title4 md:title2 title4  transition-long" : "opacity-0 blur-sm sm:title3 title5 "}`}
+                        >
+                            {subtitles[index] || subtitle}
+                        </p>
+                    ))}
+                </div>
 
                 <Link href={href} aria-label={discover} className="underline text-gold tracking-wider title4">
                     {discover}
                 </Link>
             </div>
         </section>
-    );
-}
-
-/** Art direction: `poster` on phones, `desktop_image` from md up. */
-function Background({ poster, desktop_image }: { poster: string; desktop_image: string }) {
-    const common = { alt: "", fill: true, sizes: "100vw", quality: 70 } as const;
-    const {
-        props: { srcSet: desktop },
-    } = getImageProps({ ...common, src: desktop_image });
-    const {
-        props: { srcSet: mobile, ...rest },
-    } = getImageProps({ ...common, src: poster, fetchPriority: "high", loading: "eager" });
-
-    return (
-        <picture>
-            <source media="(min-width: 768px)" srcSet={desktop} />
-            <source media="(max-width: 767px)" srcSet={mobile} />
-            <img {...rest} alt="" aria-hidden="true" className="-z-30 object-cover" />
-        </picture>
     );
 }

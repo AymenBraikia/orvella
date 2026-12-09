@@ -331,7 +331,7 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "Zarif Mücevherler ve Lüks Saatler İçin Adresiniz",
+        "heroSubtitles": ["Yeniden yorumlanan zamansız lüks", "Unutulmaz saatleri keşfedin", "Zamansız çekiciliğe sahip seçkin saatler", "Her saniyenin bir hikâye anlattığı yer", "İkonik saatler. Olağanüstü hikâyeler"],
         "discover": "Keşfedin",
         "newArrivalsHeading": "Yeni Gelenler",
         "newArrivalsSubtext": "İkinci el ve sıfır saatlerden oluşan özenle seçilmiş koleksiyonumuz sizi bekliyor.",
@@ -1557,7 +1557,12 @@
             "storefront": {
                 "title": "Özel vitrin",
                 "label": "Size ait",
-                "items": ["Alıcı mevcut koleksiyona kendi başına göz atabilir.", "Her saatin kendi sayfası ve detayları olabilir.", "Bir dizi fotoğraf yerine tek bir bağlantı gönderebilirsiniz.", "Talepler ve randevular için net bir hedef vardır."]
+                "items": [
+                    "Alıcı mevcut koleksiyona kendi başına göz atabilir.",
+                    "Her saatin kendi sayfası ve detayları olabilir.",
+                    "Bir dizi fotoğraf yerine tek bir bağlantı gönderebilirsiniz.",
+                    "Talepler ve randevular için net bir hedef vardır."
+                ]
             },
             "footnote": "Mesele sadece \"bir web sitesine sahip olmak\" değil. İlgi ile aksiyon arasındaki boşluğu ortadan kaldırmak."
         },

@@ -330,7 +330,13 @@
     },
     "home": {
         "heroTitle": "CORLANE",
-        "heroSubtitle": "Ihre Adresse für feinen Schmuck und Luxusuhren",
+        "heroSubtitles": [
+            "Zeitlose Luxusuhren, neu interpretiert",
+            "Entdecken Sie Uhren, die in Erinnerung bleiben",
+            "Außergewöhnliche Zeitmesser mit zeitlosem Charme",
+            "Wo jede Sekunde eine Geschichte erzählt",
+            "Ikonische Uhren. Außergewöhnliche Geschichten"
+        ],
         "discover": "Entdecken",
         "newArrivalsHeading": "Neu eingetroffen",
         "newArrivalsSubtext": "Unsere kuratierte Auswahl an gebrauchten und neuen Uhren wartet auf Sie.",

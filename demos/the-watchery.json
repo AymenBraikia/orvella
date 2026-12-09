@@ -1,0 +1,397 @@
+{
+    "slug": "the-watchery",
+    "locale": "en",
+    "name": "The Watchery",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for The Watchery · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for The Watchery. Payments are in test mode; no real payment is taken.",
+    "description": "The Watchery: pre-owned luxury watches. Rolex, Tudor, IWC, Panerai, Omega, Vacheron-Constantin, Richard-Mille and Patek-Philippe.",
+    "logo": {
+        "src": "/the-watchery/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "logo_icon": {
+        "src": "/the-watchery/logo.webp",
+        "width": 360,
+        "height": 360
+    },
+    "favicon": "/the-watchery/favicon.ico",
+    "hero": {
+        "title": "THE WATCHERY",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/the-watchery/watch-4.webp"
+            },
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/the-watchery/watch-8.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/the-watchery/watch-1.webp"
+            },
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/the-watchery/watch-3.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/the-watchery/watch-17.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/the-watchery/banner-light.jpg",
+        "dark": "/demos/the-watchery/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "The Watchery is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Tudor, IWC, Panerai, Omega, Vacheron-Constantin, Richard-Mille and Patek-Philippe, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-gmt-master-ii-item-1",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "Rolex GMT-Master II. Black dial · Black And Brown 24-Hour bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-1.webp"],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Black And Brown 24-Hour",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-2",
+            "brand": "rolex",
+            "model": "GMT-Master II “Batman”",
+            "price": 99999,
+            "description": "This GMT-Master II has the blue-and-black bezel commonly associated with the Batman nickname, paired with a black dial and stainless-steel Oyster bracelet. Black dial · Blue And Black 24-Hour bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-2.webp"],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Blue And Black 24-Hour",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "tudor-black-bay-item-3",
+            "brand": "tudor",
+            "model": "Black Bay",
+            "price": 99999,
+            "description": "The black bay ceramic is shown with an all-black case and bezel, dark dial, luminous hour markers and a fabric strap. the photo does not establish the exact reference. Ceramic case · Black dial · Black Ceramic bezel · Fabric strap.",
+            "images": ["/demos/the-watchery/watch-3.webp"],
+            "collection": "diver",
+            "dial": "Black",
+            "details": {
+                "caseMaterial": "Ceramic",
+                "dial": "Black",
+                "bezel": "Black Ceramic",
+                "braceletMaterial": "Fabric strap"
+            }
+        },
+        {
+            "slug": "iwc-portugieser-item-4",
+            "brand": "iwc",
+            "model": "Portugieser",
+            "price": 99999,
+            "description": "IWC Portugieser. White dial · Leather strap.",
+            "images": ["/demos/the-watchery/watch-4.webp"],
+            "collection": "chronograph",
+            "dial": "White",
+            "details": {
+                "dial": "White",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-5",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Champagne dial · Gold-Coloured Tachymeter bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-5.webp"],
+            "collection": "chronograph",
+            "dial": "Champagne",
+            "details": {
+                "dial": "Champagne",
+                "bezel": "Gold-Coloured Tachymeter",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-6",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Black dial · Steel Tachymeter bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-6.webp"],
+            "collection": "chronograph",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Steel Tachymeter",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "panerai-luminor-item-7",
+            "brand": "panerai",
+            "model": "Luminor",
+            "price": 99999,
+            "description": "Panerai Luminor. White dial · Strap.",
+            "images": ["/demos/the-watchery/watch-7.webp"],
+            "collection": "chronograph",
+            "dial": "White",
+            "details": {
+                "dial": "White",
+                "braceletMaterial": "Strap"
+            }
+        },
+        {
+            "slug": "rolex-oyster-perpetual-item-8",
+            "brand": "rolex",
+            "model": "Oyster Perpetual",
+            "price": 99999,
+            "description": "This Oyster perpetual is shown with a lavender dial, applied baton hour markers and a stainless-steel Oyster bracelet. the supplied photo does not establish the case size or reference. Stainless Steel case · Lavender dial · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-8.webp"],
+            "collection": "classic",
+            "dial": "Lavender",
+            "details": {
+                "caseMaterial": "Stainless Steel",
+                "dial": "Lavender",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "omega-speedmaster-item-9",
+            "brand": "omega",
+            "model": "Speedmaster",
+            "price": 99999,
+            "description": "Omega Speedmaster. Green dial · Tachymeter bezel · Strap.",
+            "images": ["/demos/the-watchery/watch-9.webp"],
+            "collection": "chronograph",
+            "dial": "Green",
+            "details": {
+                "dial": "Green",
+                "bezel": "Tachymeter",
+                "braceletMaterial": "Strap"
+            }
+        },
+        {
+            "slug": "iwc-portugieser-item-10",
+            "brand": "iwc",
+            "model": "Portugieser",
+            "price": 99999,
+            "description": "This portugieser perpetual calendar displays multiple calendar indications, including the weekday, date, month and four-digit year. the year shown on the dial is a calendar setting, not a confirmed production year. Blue dial · Leather strap.",
+            "images": ["/demos/the-watchery/watch-10.webp"],
+            "collection": "classic",
+            "dial": "Blue",
+            "details": {
+                "dial": "Blue",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-11",
+            "brand": "rolex",
+            "model": "GMT-Master II “Pepsi”",
+            "price": 99999,
+            "description": "This GMT-Master II has the red-and-blue bezel commonly called Pepsi, a black dial and a stainless-steel Oyster bracelet. Black dial · Red And Blue 24-Hour bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-11.webp"],
+            "collection": "gmt",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Red And Blue 24-Hour",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-12",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Rolex Datejust. Champagne dial · Gold-Coloured Fluted bezel · Jubilee bracelet.",
+            "images": ["/demos/the-watchery/watch-12.webp"],
+            "collection": "classic",
+            "dial": "Champagne",
+            "details": {
+                "dial": "Champagne",
+                "bezel": "Gold-Coloured Fluted",
+                "braceletMaterial": "Jubilee bracelet"
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-13",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "This Datejust pairs a green dial with a fluted bezel and stainless-steel Oyster bracelet. the photo does not establish the exact reference or case size. Stainless Steel case · Green dial · Fluted bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-13.webp"],
+            "collection": "classic",
+            "dial": "Green",
+            "details": {
+                "caseMaterial": "Stainless Steel",
+                "dial": "Green",
+                "bezel": "Fluted",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "vacheron-constantin-calendar-watch-item-14",
+            "brand": "vacheron-constantin",
+            "model": "Calendar Watch",
+            "price": 99999,
+            "description": "This Vacheron Constantin watch has a silver-coloured dial with calendar indications for the day, date and month, arranged across several displays. Silver dial · Leather strap.",
+            "images": ["/demos/the-watchery/watch-14.webp"],
+            "collection": "classic",
+            "dial": "Silver",
+            "details": {
+                "dial": "Silver",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-oyster-perpetual-item-15",
+            "brand": "rolex",
+            "model": "Oyster Perpetual",
+            "price": 99999,
+            "description": "Rolex Oyster Perpetual. Green dial · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-15.webp"],
+            "collection": "classic",
+            "dial": "Green",
+            "details": {
+                "dial": "Green",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "panerai-submersible-item-16",
+            "brand": "panerai",
+            "model": "Submersible",
+            "price": 99999,
+            "description": "Panerai Submersible. Black dial · Black Diving bezel · Rubber strap.",
+            "images": ["/demos/the-watchery/watch-16.webp"],
+            "collection": "diver",
+            "dial": "Black",
+            "details": {
+                "dial": "Black",
+                "bezel": "Black Diving",
+                "braceletMaterial": "Rubber strap"
+            }
+        },
+        {
+            "slug": "rolex-yacht-master-item-17",
+            "brand": "rolex",
+            "model": "Yacht-Master",
+            "price": 99999,
+            "description": "The Yacht-Master is shown with a slate-coloured dial, raised numerals on its rotating bezel and a stainless-steel-coloured Oyster bracelet. the exact reference is not visible. Slate dial · Rotating Graduated bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-17.webp"],
+            "collection": "sport",
+            "dial": "Slate",
+            "details": {
+                "dial": "Slate",
+                "bezel": "Rotating Graduated",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "richard-mille-skeleton-automatic-item-18",
+            "brand": "richard-mille",
+            "model": "Skeleton Automatic",
+            "price": 99999,
+            "description": "This Richard Mille is shown with a tonneau-shaped white case, an exposed skeletonised movement and a matching white strap. the exact model and reference are not established by the photo. Skeletonised dial · Strap.",
+            "images": ["/demos/the-watchery/watch-18.webp"],
+            "collection": "classic",
+            "dial": "Skeletonised",
+            "details": {
+                "dial": "Skeletonised",
+                "braceletMaterial": "Strap"
+            }
+        },
+        {
+            "slug": "patek-philippe-chronograph-item-19",
+            "brand": "patek-philippe",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "This Patek Philippe combines a blue dial with calendar displays for the day, date and month, plus a chronograph counter at six o’clock. the case has a warm rose-coloured appearance in the supplied photo. Blue dial · Leather strap.",
+            "images": ["/demos/the-watchery/watch-19.webp"],
+            "collection": "chronograph",
+            "dial": "Blue",
+            "details": {
+                "dial": "Blue",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-20",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "This cosmograph Daytona has a white chronograph dial, black tachymeter bezel and stainless-steel Oyster bracelet. the photo does not establish the exact reference. White dial · Black Tachymeter bezel · Oyster bracelet.",
+            "images": ["/demos/the-watchery/watch-20.webp"],
+            "collection": "chronograph",
+            "dial": "White",
+            "details": {
+                "dial": "White",
+                "bezel": "Black Tachymeter",
+                "braceletMaterial": "Oyster bracelet"
+            }
+        },
+        {
+            "slug": "rolex-daytona-item-21",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Rolex Daytona. Chocolate dial · Black Tachymeter bezel · Rubber strap.",
+            "images": ["/demos/the-watchery/watch-21.webp"],
+            "collection": "chronograph",
+            "dial": "Chocolate",
+            "details": {
+                "dial": "Chocolate",
+                "bezel": "Black Tachymeter",
+                "braceletMaterial": "Rubber strap"
+            }
+        }
+    ]
+}
