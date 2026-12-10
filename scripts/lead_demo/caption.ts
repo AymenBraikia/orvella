@@ -38,6 +38,8 @@ export interface ParsedCaption {
 /** Brand: how it is written in captions (regex) → store spelling (lowercase, like the catalogue). */
 const BRANDS: [RegExp, string][] = [
     [/\baudemars\s*piguet\b|\bAP\s+ROYAL\b/i, "audemars piguet"],
+    [/\bf\.?\s*p\.?\s*journe\b/i, "f.p. journe"],
+    [/\benicar\b/i, "enicar"],
     [/\bvan\s*cleef\s*(?:&|and)\s*arpels\b/i, "van cleef & arpels"],
     [/\bvacheron\s*constantin\b/i, "vacheron constantin"],
     [/\bjaeger[\s-]*le\s*coultre\b/i, "jaeger-lecoultre"],
@@ -45,6 +47,7 @@ const BRANDS: [RegExp, string][] = [
     [/\brichard\s*mille\b/i, "richard mille"],
     [/\ba\.?\s*lange\b/i, "a. lange & söhne"],
     [/\btag\s*heuer\b/i, "tag heuer"],
+    [/\bheuer\b/i, "heuer"],
     [/\bgrand\s*seiko\b/i, "grand seiko"],
     [/\bulysse\s*nardin\b/i, "ulysse nardin"],
     [/\bfranck\s*muller\b/i, "franck muller"],
@@ -132,6 +135,18 @@ function amount_after_label(tail: string): number | undefined {
 /** Model families, longest first so "GMT-Master II" wins over "GMT". [regex, name, collection]. */
 export type Collection = "diver" | "gmt" | "chronograph" | "classic" | "sport";
 const FAMILIES: [RegExp, string, Collection][] = [
+    [/chronom[èe]tre\s+[àa]\s+ré?sonance/i, "Chronomètre à Résonance", "classic"],
+    [/chronom[èe]tre\s+[àa]\s+tourbillon/i, "Chronomètre à Tourbillon", "chronograph"],
+    [/octa\s*chronographe|octa\s*chronograph/i, "Octa Chronographe", "chronograph"],
+    [/sherpa\s*graph(?:\s*300)?/i, "Sherpa Graph 300", "chronograph"],
+    [/perpetual\s+calendar\s+chronograph/i, "Perpetual Calendar Chronograph", "chronograph"],
+    [/annual\s+calendar\s+chronograph/i, "Annual Calendar Chronograph", "chronograph"],
+    [/portugieser\s+perpetual\s+calendar/i, "Portugieser Perpetual Calendar", "classic"],
+    [/portugieser\s+chronograph/i, "Portugieser Chronograph", "chronograph"],
+    [/\bcrash\b/i, "Crash", "classic"],
+    [/\bcloche\b/i, "Cloche", "classic"],
+    [/\btonneau\b/i, "Tonneau", "classic"],
+    [/oyster\s*perpetual\s*date(?!just)/i, "Oyster Perpetual Date", "classic"],
     [/submariner\s*date/i, "Submariner Date", "diver"],
     [/submariner/i, "Submariner", "diver"],
     [/sea[\s-]*dweller/i, "Sea-Dweller", "diver"],
@@ -180,7 +195,7 @@ const FAMILIES: [RegExp, string, Collection][] = [
     [/portugieser|portuguese/i, "Portugieser", "classic"],
     [/big\s*bang/i, "Big Bang", "chronograph"],
     [/navitimer/i, "Navitimer", "chronograph"],
-    [/chrono(graph)?/i, "Chronograph", "chronograph"],
+    [/\bchronograph\b|\bchrono\b/i, "Chronograph", "chronograph"],
 ];
 
 /** Known nicknames (Rolex mostly), kept in quotes after the model. */
@@ -229,8 +244,8 @@ export function sentence_case(s: string, proper: string[]): string {
 }
 
 const FIELD_LINE = /:-|:\s|^\s*(ref|size|condition|price|mrp|retail|movement)\b/i;
-/** What a descriptive sentence has and a title line does not. */
-const NARRATIVE = /\b(the|featuring|combines|iconic|stunning|true|classic|perfectly|balances|paired|elegant)\b/i;
+/** Short structured attribute rows should become specs, not prose descriptions. */
+const SHORT_SPEC_LINE = /\b(?:dial|bezel|bracelet|strap|case|hour markers|numerals|sub-dials?|display|indication)\b/i;
 const CALL_TO_ACTION = /\b(dm|whatsapp|wa\.me|feel free|shipping|deal|steal|query|queries|details|negotiable|contact|call|price)\b/i;
 
 export function parse_caption(raw: string, default_currency: Currency = "INR"): ParsedCaption {
@@ -324,7 +339,9 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
     // Preserve the dial's actual name/finish while avoiding the preceding brand or case material.
     for (const line of lines) {
         const dial_index = line.search(/\bDIAL\b/i);
-        if (dial_index < 0) continue;
+        // Only parse concise specification rows here. Narrative such as "The dial is signed..."
+        // must not be mistaken for a dial colour.
+        if (dial_index < 0 || line.length > 64 || /[.!?]/.test(line)) continue;
         const before_dial = line.slice(0, dial_index).split(/\s[-–—]\s|\s\|\s|\s\/\s/).at(-1)?.trim() ?? "";
         const words = before_dial.split(/\s+/).filter(Boolean);
         const dial_prefix = words.slice(-5).join(" ");
@@ -343,7 +360,9 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
             // Keep recognised dial descriptors only; don't attach unrelated marketing or Thai text.
             dial = [colour, ...accepted].join(" ");
             if (/^mop$/i.test(colour)) dial = "Mother Of Pearl";
-        } else if (/\b(?:refined|refreshing|design|elegant|timeless|stunning|beautiful|iconic)\b/i.test(dial)) {
+        } else {
+            // No recognised colour/finish: leave the dial unspecified rather than saving
+            // unrelated words such as "The" or "Asymmetric" as its colour.
             dial = "";
         }
         dial = dial.replace(/^(?:the\s+)?(?:stunning|striking|beautiful|elegant|iconic|classic)\s+/i, "").trim();
@@ -424,9 +443,13 @@ export function parse_caption(raw: string, default_currency: Currency = "INR"): 
     const wa = raw.match(/wa\.me\/\+?(\d{8,15})/i) ?? raw.match(/whats\s*app[^\n\d+]*(\+?\d[\d\s]{8,16}\d)/i);
     if (wa) out.whatsapp = wa[1].replace(/\D/g, "");
 
-    // Descriptive sentences: keep the seller's prose but exclude metadata and calls to action.
+    // Descriptive sentences: preserve real product prose without requiring marketing trigger words.
+    // The previous NARRATIVE keyword gate discarded accurate short descriptions from sellers.
     for (const line of lines) {
-        if (line.split(/\s+/).length < 9 || !NARRATIVE.test(line) || FIELD_LINE.test(line) || CALL_TO_ACTION.test(line)) continue;
+        const word_count = line.split(/\s+/).length;
+        if (word_count < 6 || FIELD_LINE.test(line) || CALL_TO_ACTION.test(line)) continue;
+        if (word_count <= 7 && SHORT_SPEC_LINE.test(line)) continue;
+        if (/^#[\p{L}\p{N}_]+/u.test(line)) continue;
         out.sentences.push(line);
     }
 

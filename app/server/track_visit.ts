@@ -20,7 +20,7 @@ const cookie_base = { httpOnly: true, secure: process.env.NODE_ENV === "producti
 type Device = { type: "Desktop" | "Laptop" | "Tablet" | "Mobile"; width: number; height: number; os: string };
 
 export async function track_visit(name: string, device: Device, local_date: Date, proof: { signal: Signal; webdriver?: boolean }) {
-    if (!name) return;
+    if (!name || process.env.NODE_ENV == "development") return;
 
     const cookieStore = await cookies();
     if (cookieStore.get("analytics_session_id")?.value) return;

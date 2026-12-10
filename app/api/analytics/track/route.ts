@@ -6,6 +6,7 @@ export const runtime = "nodejs";
 
 export async function POST(req: NextRequest) {
     try {
+        if(process.env.NODE_ENV == "development") return new NextResponse(null, { status: 200 });
         const cookieStore = await cookies();
         const sessionId = cookieStore.get("analytics_session_id")?.value;
 

@@ -65,7 +65,7 @@
             "saturday": "11:00 – 20:00",
             "sunday": ""
         },
-        "about": "Temps Mieux is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Patek-Philippe, Cartier and Unbranded, and we can help you find a specific model."
+        "about": "Temps Mieux is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Patek-Philippe, Cartier and F.P. Journe, and we can help you find a specific model."
     },
     "pieces": [
         {
@@ -73,25 +73,21 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Red dial.",
-            "images": [
-                "/demos/temps-mieux/watch-1.webp",
-                "/demos/temps-mieux/watch-1-2.webp",
-                "/demos/temps-mieux/watch-1-3.webp",
-                "/demos/temps-mieux/watch-1-4.webp"
-            ],
+            "description": "This Datejust is shown with a red dial, a date window and a yellow-gold-coloured bezel. the bracelet combines gold-coloured and steel-coloured links. Red dial · Yellow-Gold-Tone bezel.",
+            "images": ["/demos/temps-mieux/watch-1.webp", "/demos/temps-mieux/watch-1-2.webp", "/demos/temps-mieux/watch-1-3.webp", "/demos/temps-mieux/watch-1-4.webp"],
             "collection": "classic",
             "dial": "Red",
             "details": {
-                "dial": "Red"
+                "dial": "Red",
+                "bezel": "Yellow-Gold-Tone"
             }
         },
         {
-            "slug": "patek-philippe-chronograph-item-2",
+            "slug": "patek-philippe-annual-calendar-chronograph-item-2",
             "brand": "patek-philippe",
-            "model": "Chronograph",
+            "model": "Annual Calendar Chronograph",
             "price": 99999,
-            "description": "Patek-Philippe Chronograph. Blue dial.",
+            "description": "This Patek Philippe annual calendar chronograph has a blue dial with day and month apertures, a date indication and chronograph sub-dials. the exact reference is not established by the photograph. Blue dial.",
             "images": [
                 "/demos/temps-mieux/watch-2.webp",
                 "/demos/temps-mieux/watch-2-2.webp",
@@ -108,16 +104,12 @@
             }
         },
         {
-            "slug": "cartier-watch-item-3",
+            "slug": "cartier-crash-item-3",
             "brand": "cartier",
-            "model": "Watch",
+            "model": "Crash",
             "price": 99999,
-            "description": "Cartier Watch. Silver dial · Leather strap.",
-            "images": [
-                "/demos/temps-mieux/watch-3.webp",
-                "/demos/temps-mieux/watch-3-2.webp",
-                "/demos/temps-mieux/watch-3-3.webp"
-            ],
+            "description": "This Cartier crash is recognisable by its elongated, asymmetric case and distorted dial layout. the photograph shows a light-coloured dial with dark markings and a black leather strap. Silver dial · Leather strap.",
+            "images": ["/demos/temps-mieux/watch-3.webp", "/demos/temps-mieux/watch-3-2.webp", "/demos/temps-mieux/watch-3-3.webp"],
             "collection": "classic",
             "dial": "Silver",
             "details": {
@@ -130,18 +122,13 @@
             "brand": "rolex",
             "model": "Daytona",
             "price": 99999,
-            "description": "Rolex Daytona. Black dial.",
-            "images": [
-                "/demos/temps-mieux/watch-4.webp",
-                "/demos/temps-mieux/watch-4-2.webp",
-                "/demos/temps-mieux/watch-4-3.webp",
-                "/demos/temps-mieux/watch-4-4.webp",
-                "/demos/temps-mieux/watch-4-5.webp"
-            ],
+            "description": "This cosmograph Daytona is shown with a black chronograph dial, contrasting light sub-dials and a black tachymeter bezel. the case and bracelet have a yellow-gold-coloured appearance. Black dial · Black Tachymeter bezel.",
+            "images": ["/demos/temps-mieux/watch-4.webp", "/demos/temps-mieux/watch-4-2.webp", "/demos/temps-mieux/watch-4-3.webp", "/demos/temps-mieux/watch-4-4.webp", "/demos/temps-mieux/watch-4-5.webp"],
             "collection": "chronograph",
             "dial": "Black",
             "details": {
-                "dial": "Black"
+                "dial": "Black",
+                "bezel": "Black Tachymeter"
             }
         },
         {
@@ -149,19 +136,15 @@
             "brand": "rolex",
             "model": "Daytona",
             "price": 99999,
-            "description": "Rolex Daytona. Stainless Steel case · White dial.",
-            "images": [
-                "/demos/temps-mieux/watch-5.webp",
-                "/demos/temps-mieux/watch-5-2.webp",
-                "/demos/temps-mieux/watch-5-3.webp",
-                "/demos/temps-mieux/watch-5-4.webp",
-                "/demos/temps-mieux/watch-5-5.webp"
-            ],
+            "description": "This cosmograph Daytona has a white dial with black chronograph sub-dials and a black tachymeter bezel. it is shown with a stainless-steel-coloured case and bracelet. Stainless Steel case · White dial · Black Tachymeter bezel · Stainless steel bracelet.",
+            "images": ["/demos/temps-mieux/watch-5.webp", "/demos/temps-mieux/watch-5-2.webp", "/demos/temps-mieux/watch-5-3.webp", "/demos/temps-mieux/watch-5-4.webp", "/demos/temps-mieux/watch-5-5.webp"],
             "collection": "chronograph",
             "dial": "White",
             "details": {
                 "caseMaterial": "Stainless Steel",
-                "dial": "White"
+                "dial": "White",
+                "bezel": "Black Tachymeter",
+                "braceletMaterial": "Stainless steel bracelet"
             }
         },
         {
@@ -169,26 +152,21 @@
             "brand": "rolex",
             "model": "Daytona",
             "price": 99999,
-            "description": "Rolex Daytona. Champagne dial.",
-            "images": [
-                "/demos/temps-mieux/watch-6.webp",
-                "/demos/temps-mieux/watch-6-2.webp",
-                "/demos/temps-mieux/watch-6-3.webp",
-                "/demos/temps-mieux/watch-6-4.webp",
-                "/demos/temps-mieux/watch-6-5.webp"
-            ],
+            "description": "This cosmograph Daytona pairs a champagne-coloured dial with dark chronograph sub-dials and a black tachymeter bezel. the case and bracelet have a yellow-gold-coloured appearance. Champagne dial · Black Tachymeter bezel.",
+            "images": ["/demos/temps-mieux/watch-6.webp", "/demos/temps-mieux/watch-6-2.webp", "/demos/temps-mieux/watch-6-3.webp", "/demos/temps-mieux/watch-6-4.webp", "/demos/temps-mieux/watch-6-5.webp"],
             "collection": "chronograph",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Black Tachymeter"
             }
         },
         {
-            "slug": "unbranded-chronograph-item-7",
-            "brand": "unbranded",
-            "model": "Chronograph",
+            "slug": "f-p-journe-chronometre-a-resonance-item-7",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Résonance",
             "price": 99999,
-            "description": "Unbranded Chronograph. Leather strap.",
+            "description": "The dial is signed F.P. Journe and chronomètre à résonance. its distinctive layout has two separate time displays, two small-seconds indications and a power-reserve display. Leather strap.",
             "images": [
                 "/demos/temps-mieux/watch-7.webp",
                 "/demos/temps-mieux/watch-7-2.webp",
@@ -197,17 +175,17 @@
                 "/demos/temps-mieux/watch-7-5.webp",
                 "/demos/temps-mieux/watch-7-6.webp"
             ],
-            "collection": "chronograph",
+            "collection": "classic",
             "details": {
                 "braceletMaterial": "Leather strap"
             }
         },
         {
-            "slug": "unbranded-watch-item-8",
-            "brand": "unbranded",
-            "model": "Watch",
+            "slug": "f-p-journe-chronometre-a-tourbillon-item-8",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Tourbillon",
             "price": 99999,
-            "description": "F.p. journe wristwatch featuring a remontoire d'égalité display and an exposed regulating mechanism.",
+            "description": "The dial is signed F.P. Journe and identifies the watch as a chronomètre à tourbillon with remontoir d'égalité. the photograph shows an exposed tourbillon and an asymmetric arrangement of indications. Leather strap.",
             "images": [
                 "/demos/temps-mieux/watch-8.webp",
                 "/demos/temps-mieux/watch-8-2.webp",
@@ -216,15 +194,17 @@
                 "/demos/temps-mieux/watch-8-5.webp",
                 "/demos/temps-mieux/watch-8-6.webp"
             ],
-            "collection": "classic",
-            "details": {}
+            "collection": "chronograph",
+            "details": {
+                "braceletMaterial": "Leather strap"
+            }
         },
         {
-            "slug": "unbranded-watch-item-9",
-            "brand": "unbranded",
-            "model": "Watch",
+            "slug": "f-p-journe-octa-chronographe-item-9",
+            "brand": "f.p. journe",
+            "model": "Octa Chronographe",
             "price": 99999,
-            "description": "Unbranded Watch. Journe Wristwatch With An Asymmetric dial.",
+            "description": "The dial is signed F.P. Journe and shows the octa chronographe layout. visible features include a large date display, a central chronograph seconds hand and a separate minute counter. Leather strap.",
             "images": [
                 "/demos/temps-mieux/watch-9.webp",
                 "/demos/temps-mieux/watch-9-2.webp",
@@ -233,25 +213,18 @@
                 "/demos/temps-mieux/watch-9-5.webp",
                 "/demos/temps-mieux/watch-9-6.webp"
             ],
-            "collection": "classic",
-            "dial": "Journe Wristwatch With An Asymmetric",
+            "collection": "chronograph",
             "details": {
-                "dial": "Journe Wristwatch With An Asymmetric"
+                "braceletMaterial": "Leather strap"
             }
         },
         {
-            "slug": "patek-philippe-chronograph-item-10",
+            "slug": "patek-philippe-perpetual-calendar-chronograph-item-10",
             "brand": "patek-philippe",
-            "model": "Chronograph",
+            "model": "Perpetual Calendar Chronograph",
             "price": 99999,
-            "description": "Patek-Philippe Chronograph. Black dial.",
-            "images": [
-                "/demos/temps-mieux/watch-10.webp",
-                "/demos/temps-mieux/watch-10-2.webp",
-                "/demos/temps-mieux/watch-10-3.webp",
-                "/demos/temps-mieux/watch-10-4.webp",
-                "/demos/temps-mieux/watch-10-5.webp"
-            ],
+            "description": "This Patek Philippe perpetual calendar chronograph has a black dial with calendar apertures, a date display and a moon-phase indication. several chronograph and calendar counters are arranged across the dial. Black dial.",
+            "images": ["/demos/temps-mieux/watch-10.webp", "/demos/temps-mieux/watch-10-2.webp", "/demos/temps-mieux/watch-10-3.webp", "/demos/temps-mieux/watch-10-4.webp", "/demos/temps-mieux/watch-10-5.webp"],
             "collection": "chronograph",
             "dial": "Black",
             "details": {
@@ -259,11 +232,11 @@
             }
         },
         {
-            "slug": "patek-philippe-chronograph-item-11",
+            "slug": "patek-philippe-perpetual-calendar-chronograph-item-11",
             "brand": "patek-philippe",
-            "model": "Chronograph",
+            "model": "Perpetual Calendar Chronograph",
             "price": 99999,
-            "description": "Patek-Philippe Chronograph. Calendar Chronograph With A Light dial.",
+            "description": "This Patek Philippe perpetual calendar chronograph is shown with a light dial, calendar displays and a moon-phase indication. the case has a warm rose-coloured appearance in the photograph.",
             "images": [
                 "/demos/temps-mieux/watch-11.webp",
                 "/demos/temps-mieux/watch-11-2.webp",
@@ -273,17 +246,14 @@
                 "/demos/temps-mieux/watch-11-6.webp"
             ],
             "collection": "chronograph",
-            "dial": "Calendar Chronograph With A Light",
-            "details": {
-                "dial": "Calendar Chronograph With A Light"
-            }
+            "details": {}
         },
         {
-            "slug": "patek-philippe-chronograph-item-12",
+            "slug": "patek-philippe-perpetual-calendar-chronograph-item-12",
             "brand": "patek-philippe",
-            "model": "Chronograph",
+            "model": "Perpetual Calendar Chronograph",
             "price": 99999,
-            "description": "Patek-Philippe Chronograph. Calendar Chronograph With A Light dial.",
+            "description": "This Patek Philippe perpetual calendar chronograph has a light silver-coloured dial with calendar apertures, a date display and a moon-phase indication. the case also has a silver-coloured appearance. Silver dial.",
             "images": [
                 "/demos/temps-mieux/watch-12.webp",
                 "/demos/temps-mieux/watch-12-2.webp",
@@ -294,9 +264,9 @@
                 "/demos/temps-mieux/watch-12-7.webp"
             ],
             "collection": "chronograph",
-            "dial": "Calendar Chronograph With A Light",
+            "dial": "Silver",
             "details": {
-                "dial": "Calendar Chronograph With A Light"
+                "dial": "Silver"
             }
         },
         {
@@ -304,18 +274,10 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Rolex Day-Date With A Diamond-Set dial · President bracelet.",
-            "images": [
-                "/demos/temps-mieux/watch-13.webp",
-                "/demos/temps-mieux/watch-13-2.webp",
-                "/demos/temps-mieux/watch-13-3.webp",
-                "/demos/temps-mieux/watch-13-4.webp",
-                "/demos/temps-mieux/watch-13-5.webp"
-            ],
+            "description": "This day-date is shown with a diamond-set dial and day and date displays. the case and president-style bracelet have a yellow-gold-coloured appearance. President bracelet.",
+            "images": ["/demos/temps-mieux/watch-13.webp", "/demos/temps-mieux/watch-13-2.webp", "/demos/temps-mieux/watch-13-3.webp", "/demos/temps-mieux/watch-13-4.webp", "/demos/temps-mieux/watch-13-5.webp"],
             "collection": "classic",
-            "dial": "Rolex Day-Date With A Diamond-Set",
             "details": {
-                "dial": "Rolex Day-Date With A Diamond-Set",
                 "braceletMaterial": "President bracelet"
             }
         },
@@ -324,44 +286,27 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Day-Date With A Purple Stone-Look dial.",
-            "images": [
-                "/demos/temps-mieux/watch-14.webp",
-                "/demos/temps-mieux/watch-14-2.webp",
-                "/demos/temps-mieux/watch-14-3.webp",
-                "/demos/temps-mieux/watch-14-4.webp"
-            ],
+            "description": "This day-date has a purple-toned textured dial with diamond hour markers and day and date displays. the bracelet has a yellow-gold-coloured appearance.",
+            "images": ["/demos/temps-mieux/watch-14.webp", "/demos/temps-mieux/watch-14-2.webp", "/demos/temps-mieux/watch-14-3.webp", "/demos/temps-mieux/watch-14-4.webp"],
             "collection": "classic",
-            "dial": "Day-Date With A Purple Stone-Look",
-            "details": {
-                "dial": "Day-Date With A Purple Stone-Look"
-            }
+            "details": {}
         },
         {
             "slug": "rolex-day-date-item-15",
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Day-Date With A Multicolour Gem-Set dial.",
-            "images": [
-                "/demos/temps-mieux/watch-15.webp",
-                "/demos/temps-mieux/watch-15-2.webp",
-                "/demos/temps-mieux/watch-15-3.webp",
-                "/demos/temps-mieux/watch-15-4.webp",
-                "/demos/temps-mieux/watch-15-5.webp"
-            ],
+            "description": "This day-date is shown with a multicolour gem-set dial and day and date displays. the case and bracelet have a yellow-gold-coloured appearance.",
+            "images": ["/demos/temps-mieux/watch-15.webp", "/demos/temps-mieux/watch-15-2.webp", "/demos/temps-mieux/watch-15-3.webp", "/demos/temps-mieux/watch-15-4.webp", "/demos/temps-mieux/watch-15-5.webp"],
             "collection": "classic",
-            "dial": "Day-Date With A Multicolour Gem-Set",
-            "details": {
-                "dial": "Day-Date With A Multicolour Gem-Set"
-            }
+            "details": {}
         },
         {
-            "slug": "unbranded-chronograph-item-16",
-            "brand": "unbranded",
-            "model": "Chronograph",
+            "slug": "f-p-journe-chronometre-a-resonance-item-16",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Résonance",
             "price": 99999,
-            "description": "Unbranded Chronograph.",
+            "description": "The dial is signed F.P. Journe and chronomètre à résonance. two independent time displays sit above the small-seconds indications, with a power-reserve display also visible. Leather strap.",
             "images": [
                 "/demos/temps-mieux/watch-16.webp",
                 "/demos/temps-mieux/watch-16-2.webp",
@@ -370,75 +315,56 @@
                 "/demos/temps-mieux/watch-16-5.webp",
                 "/demos/temps-mieux/watch-16-6.webp"
             ],
-            "collection": "chronograph",
-            "details": {}
-        },
-        {
-            "slug": "unbranded-chronograph-item-17",
-            "brand": "unbranded",
-            "model": "Chronograph",
-            "price": 99999,
-            "description": "Unbranded Chronograph. Yellow dial.",
-            "images": [
-                "/demos/temps-mieux/watch-17.webp",
-                "/demos/temps-mieux/watch-17-2.webp",
-                "/demos/temps-mieux/watch-17-3.webp",
-                "/demos/temps-mieux/watch-17-4.webp",
-                "/demos/temps-mieux/watch-17-5.webp"
-            ],
-            "collection": "chronograph",
-            "dial": "Yellow",
-            "details": {
-                "dial": "Yellow"
-            }
-        },
-        {
-            "slug": "unbranded-chronograph-item-18",
-            "brand": "unbranded",
-            "model": "Chronograph",
-            "price": 99999,
-            "description": "Unbranded Chronograph.",
-            "images": [
-                "/demos/temps-mieux/watch-18.webp",
-                "/demos/temps-mieux/watch-18-2.webp",
-                "/demos/temps-mieux/watch-18-3.webp",
-                "/demos/temps-mieux/watch-18-4.webp",
-                "/demos/temps-mieux/watch-18-5.webp"
-            ],
-            "collection": "chronograph",
-            "details": {}
-        },
-        {
-            "slug": "cartier-watch-item-19",
-            "brand": "cartier",
-            "model": "Watch",
-            "price": 99999,
-            "description": "Cartier Watch. With An Asymmetric Case, Roman-Numeral dial · Leather strap.",
-            "images": [
-                "/demos/temps-mieux/watch-19.webp",
-                "/demos/temps-mieux/watch-19-2.webp",
-                "/demos/temps-mieux/watch-19-3.webp",
-                "/demos/temps-mieux/watch-19-4.webp"
-            ],
             "collection": "classic",
-            "dial": "With An Asymmetric Case, Roman-Numeral",
             "details": {
-                "dial": "With An Asymmetric Case, Roman-Numeral",
                 "braceletMaterial": "Leather strap"
             }
         },
         {
-            "slug": "cartier-watch-item-20",
-            "brand": "cartier",
-            "model": "Watch",
+            "slug": "f-p-journe-chronometre-a-resonance-item-17",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Résonance",
             "price": 99999,
-            "description": "Cartier Watch. Pink dial · Leather strap.",
-            "images": [
-                "/demos/temps-mieux/watch-20.webp",
-                "/demos/temps-mieux/watch-20-2.webp",
-                "/demos/temps-mieux/watch-20-3.webp",
-                "/demos/temps-mieux/watch-20-4.webp"
-            ],
+            "description": "This F.P. Journe chronomètre à résonance is shown with two separate time displays and two small-seconds indications. the dial has a warm yellow-gold-coloured appearance. Gold dial · Leather strap.",
+            "images": ["/demos/temps-mieux/watch-17.webp", "/demos/temps-mieux/watch-17-2.webp", "/demos/temps-mieux/watch-17-3.webp", "/demos/temps-mieux/watch-17-4.webp", "/demos/temps-mieux/watch-17-5.webp"],
+            "collection": "classic",
+            "dial": "Gold",
+            "details": {
+                "dial": "Gold",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "f-p-journe-chronometre-a-resonance-item-18",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Résonance",
+            "price": 99999,
+            "description": "The dial identifies this watch as an F.P. Journe chronomètre à résonance. its defining layout shows two separate time displays, two small-seconds indications and a power-reserve display. Leather strap.",
+            "images": ["/demos/temps-mieux/watch-18.webp", "/demos/temps-mieux/watch-18-2.webp", "/demos/temps-mieux/watch-18-3.webp", "/demos/temps-mieux/watch-18-4.webp", "/demos/temps-mieux/watch-18-5.webp"],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "cartier-cloche-item-19",
+            "brand": "cartier",
+            "model": "Cloche",
+            "price": 99999,
+            "description": "This Cartier cloche has an asymmetric case inspired by the shape of a bell. the photograph shows a roman-numeral dial and a dark leather strap. Leather strap.",
+            "images": ["/demos/temps-mieux/watch-19.webp", "/demos/temps-mieux/watch-19-2.webp", "/demos/temps-mieux/watch-19-3.webp", "/demos/temps-mieux/watch-19-4.webp"],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "cartier-tank-item-20",
+            "brand": "cartier",
+            "model": "Tank",
+            "price": 99999,
+            "description": "This Cartier Tank has a long rectangular case and a pink-toned dial. it is shown on a dark leather strap; the exact Tank variant and reference are not established by the photograph. Pink dial · Leather strap.",
+            "images": ["/demos/temps-mieux/watch-20.webp", "/demos/temps-mieux/watch-20-2.webp", "/demos/temps-mieux/watch-20-3.webp", "/demos/temps-mieux/watch-20-4.webp"],
             "collection": "classic",
             "dial": "Pink",
             "details": {
@@ -447,22 +373,14 @@
             }
         },
         {
-            "slug": "cartier-watch-item-21",
+            "slug": "cartier-tonneau-item-21",
             "brand": "cartier",
-            "model": "Watch",
+            "model": "Tonneau",
             "price": 99999,
-            "description": "Cartier Watch. Dress Watch With A Roman-Numeral dial · Leather strap.",
-            "images": [
-                "/demos/temps-mieux/watch-21.webp",
-                "/demos/temps-mieux/watch-21-2.webp",
-                "/demos/temps-mieux/watch-21-3.webp",
-                "/demos/temps-mieux/watch-21-4.webp",
-                "/demos/temps-mieux/watch-21-5.webp"
-            ],
+            "description": "This Cartier tonneau is shown with a curved tonneau-shaped case and roman-numeral dial. a blue leather strap completes the visible design. Leather strap.",
+            "images": ["/demos/temps-mieux/watch-21.webp", "/demos/temps-mieux/watch-21-2.webp", "/demos/temps-mieux/watch-21-3.webp", "/demos/temps-mieux/watch-21-4.webp", "/demos/temps-mieux/watch-21-5.webp"],
             "collection": "classic",
-            "dial": "Dress Watch With A Roman-Numeral",
             "details": {
-                "dial": "Dress Watch With A Roman-Numeral",
                 "braceletMaterial": "Leather strap"
             }
         },
@@ -471,17 +389,11 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Rolex Day-Date With A Light dial.",
-            "images": [
-                "/demos/temps-mieux/watch-22.webp",
-                "/demos/temps-mieux/watch-22-2.webp",
-                "/demos/temps-mieux/watch-22-3.webp",
-                "/demos/temps-mieux/watch-22-4.webp"
-            ],
+            "description": "This day-date has a light-coloured dial with day and date displays. the fluted bezel and matching bracelet have a silver-coloured appearance. Fluted bezel.",
+            "images": ["/demos/temps-mieux/watch-22.webp", "/demos/temps-mieux/watch-22-2.webp", "/demos/temps-mieux/watch-22-3.webp", "/demos/temps-mieux/watch-22-4.webp"],
             "collection": "classic",
-            "dial": "Rolex Day-Date With A Light",
             "details": {
-                "dial": "Rolex Day-Date With A Light"
+                "bezel": "Fluted"
             }
         },
         {
@@ -489,17 +401,13 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Champagne dial.",
-            "images": [
-                "/demos/temps-mieux/watch-23.webp",
-                "/demos/temps-mieux/watch-23-2.webp",
-                "/demos/temps-mieux/watch-23-3.webp",
-                "/demos/temps-mieux/watch-23-4.webp"
-            ],
+            "description": "This day-date is shown with a champagne-coloured dial, day and date displays and a fluted gold-coloured bezel. the case and bracelet have a matching yellow-gold-coloured appearance. Champagne dial · Yellow-Gold-Tone Fluted bezel.",
+            "images": ["/demos/temps-mieux/watch-23.webp", "/demos/temps-mieux/watch-23-2.webp", "/demos/temps-mieux/watch-23-3.webp", "/demos/temps-mieux/watch-23-4.webp"],
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted"
             }
         },
         {
@@ -507,36 +415,23 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Rolex Day-Date With A Light dial.",
-            "images": [
-                "/demos/temps-mieux/watch-24.webp",
-                "/demos/temps-mieux/watch-24-2.webp",
-                "/demos/temps-mieux/watch-24-3.webp",
-                "/demos/temps-mieux/watch-24-4.webp"
-            ],
+            "description": "This day-date has a light dial with diamond hour markers and day and date displays. it is shown with a fluted bezel and a stainless-steel-coloured case and bracelet. Stainless Steel case · Fluted bezel.",
+            "images": ["/demos/temps-mieux/watch-24.webp", "/demos/temps-mieux/watch-24-2.webp", "/demos/temps-mieux/watch-24-3.webp", "/demos/temps-mieux/watch-24-4.webp"],
             "collection": "classic",
-            "dial": "Rolex Day-Date With A Light",
             "details": {
-                "dial": "Rolex Day-Date With A Light"
+                "caseMaterial": "Stainless Steel",
+                "bezel": "Fluted"
             }
         },
         {
-            "slug": "unbranded-watch-item-25",
-            "brand": "unbranded",
-            "model": "Watch",
+            "slug": "f-p-journe-chronometre-a-tourbillon-item-25",
+            "brand": "f.p. journe",
+            "model": "Chronomètre à Tourbillon",
             "price": 99999,
-            "description": "Unbranded Watch. Gold dial · Leather strap.",
-            "images": [
-                "/demos/temps-mieux/watch-25.webp",
-                "/demos/temps-mieux/watch-25-2.webp",
-                "/demos/temps-mieux/watch-25-3.webp",
-                "/demos/temps-mieux/watch-25-4.webp",
-                "/demos/temps-mieux/watch-25-5.webp"
-            ],
-            "collection": "classic",
-            "dial": "Gold",
+            "description": "The dial is signed F.P. Journe and identifies the watch as a chronomètre à tourbillon with remontoir d'égalité. the exposed tourbillon sits within an asymmetric dial layout, and the watch is shown on a blue leather strap. Leather strap.",
+            "images": ["/demos/temps-mieux/watch-25.webp", "/demos/temps-mieux/watch-25-2.webp", "/demos/temps-mieux/watch-25-3.webp", "/demos/temps-mieux/watch-25-4.webp", "/demos/temps-mieux/watch-25-5.webp"],
+            "collection": "chronograph",
             "details": {
-                "dial": "Gold",
                 "braceletMaterial": "Leather strap"
             }
         }

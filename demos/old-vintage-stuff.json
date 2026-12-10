@@ -5,7 +5,7 @@
     "accent": "#d1ac6b",
     "label": "Private demo · Prepared for Old Vintage Stuff · Payments in test mode",
     "footer_note": "This page is a private demo prepared for Old Vintage Stuff. Payments are in test mode; no real payment is taken.",
-    "description": "Old Vintage Stuff: pre-owned luxury watches. Rolex and Unbranded.",
+    "description": "Old Vintage Stuff: pre-owned luxury watches. Rolex and Enicar.",
     "logo": {
         "src": "/logo.svg",
         "width": 300,
@@ -75,7 +75,7 @@
             "saturday": "11:00 – 20:00",
             "sunday": ""
         },
-        "about": "Old Vintage Stuff is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex and Unbranded, and we can help you find a specific model."
+        "about": "Old Vintage Stuff is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex and Enicar, and we can help you find a specific model."
     },
     "pieces": [
         {
@@ -83,7 +83,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Grey dial · Jubilee bracelet.",
+            "description": "This Datejust pairs a grey dial with arabic hour numerals, a gold-coloured fluted bezel and a two-tone Jubilee bracelet. the date appears in the window at three o’clock. Grey dial · Yellow-Gold-Tone Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-1.webp",
                 "/demos/old-vintage-stuff/watch-1-2.webp",
@@ -103,15 +103,16 @@
             "dial": "Grey",
             "details": {
                 "dial": "Grey",
+                "bezel": "Yellow-Gold-Tone Fluted",
                 "braceletMaterial": "Jubilee bracelet"
             }
         },
         {
-            "slug": "rolex-oyster-perpetual-item-2",
+            "slug": "rolex-oyster-perpetual-date-item-2",
             "brand": "rolex",
-            "model": "Oyster Perpetual",
+            "model": "Oyster Perpetual Date",
             "price": 99999,
-            "description": "Rolex Oyster Perpetual. Silver dial · Stainless steel bracelet.",
+            "description": "This Oyster perpetual date has a silver sunburst dial and date display. the bezel has an engine-turned finish rather than the fluted design found on many Datejust models. Silver Sunburst dial · Engine-Turned bezel · Stainless steel bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-2.webp",
                 "/demos/old-vintage-stuff/watch-2-2.webp",
@@ -128,9 +129,10 @@
                 "/demos/old-vintage-stuff/watch-2-13.webp"
             ],
             "collection": "classic",
-            "dial": "Silver",
+            "dial": "Silver Sunburst",
             "details": {
-                "dial": "Silver",
+                "dial": "Silver Sunburst",
+                "bezel": "Engine-Turned",
                 "braceletMaterial": "Stainless steel bracelet"
             }
         },
@@ -139,7 +141,7 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Champagne dial.",
+            "description": "This day-date is shown with a champagne-coloured dial, diamond hour markers and day and date displays. it has a fluted bezel and a yellow-gold-coloured president bracelet. Champagne dial · Yellow-Gold-Tone Fluted bezel · President bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-3.webp",
                 "/demos/old-vintage-stuff/watch-3-2.webp",
@@ -160,7 +162,9 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "President bracelet"
             }
         },
         {
@@ -168,7 +172,7 @@
             "brand": "rolex",
             "model": "Explorer II",
             "price": 99999,
-            "description": "Rolex Explorer II. Black dial · Stainless steel bracelet.",
+            "description": "This explorer ii has a black dial, a fixed 24-hour graduated bezel and a red additional time-zone hand. the date is displayed at three o’clock. Black dial · 24-Hour Graduated bezel · Stainless steel bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-4.webp",
                 "/demos/old-vintage-stuff/watch-4-2.webp",
@@ -187,6 +191,7 @@
             "dial": "Black",
             "details": {
                 "dial": "Black",
+                "bezel": "24-Hour Graduated",
                 "braceletMaterial": "Stainless steel bracelet"
             }
         },
@@ -195,7 +200,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust is shown with a patterned gold-coloured dial and diamond hour markers. a fluted gold-coloured bezel and two-tone Jubilee bracelet complete the visible design. Gold dial · Yellow-Gold-Tone Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-5.webp",
                 "/demos/old-vintage-stuff/watch-5-2.webp",
@@ -212,9 +217,11 @@
                 "/demos/old-vintage-stuff/watch-5-13.webp"
             ],
             "collection": "classic",
-            "dial": "Champagne",
+            "dial": "Gold",
             "details": {
-                "dial": "Champagne"
+                "dial": "Gold",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "Jubilee bracelet"
             }
         },
         {
@@ -222,7 +229,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust has a champagne-coloured dial with diamond hour markers and a diamond-set bezel. the bracelet combines steel-coloured and gold-coloured links in a Jubilee pattern. Champagne dial · Diamond-Set bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-6.webp",
                 "/demos/old-vintage-stuff/watch-6-2.webp",
@@ -241,7 +248,9 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Diamond-Set",
+                "braceletMaterial": "Jubilee bracelet"
             }
         },
         {
@@ -249,7 +258,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust is shown with a champagne-coloured dial, date window and fluted gold-coloured bezel. the matching bracelet also has a yellow-gold-coloured appearance. Champagne dial · Yellow-Gold-Tone Fluted bezel.",
             "images": [
                 "/demos/old-vintage-stuff/watch-7.webp",
                 "/demos/old-vintage-stuff/watch-7-2.webp",
@@ -268,7 +277,8 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted"
             }
         },
         {
@@ -276,7 +286,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust has a champagne-coloured dial and a date window at three o’clock. the fluted bezel and bracelet show contrasting steel-coloured and gold-coloured sections. Champagne dial · Fluted bezel · Oyster bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-8.webp",
                 "/demos/old-vintage-stuff/watch-8-2.webp",
@@ -295,7 +305,9 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Fluted",
+                "braceletMaterial": "Oyster bracelet"
             }
         },
         {
@@ -303,26 +315,18 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust is shown with a textured brown dial and date display. its fluted gold-coloured bezel is paired with a two-tone Jubilee bracelet. Brown dial · Yellow-Gold-Tone Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-9.webp",
                 "/demos/old-vintage-stuff/watch-9-2.webp",
-                "/demos/old-vintage-stuff/watch-9-3.webp",
-                "/demos/old-vintage-stuff/watch-9-4.webp",
-                "/demos/old-vintage-stuff/watch-9-5.webp",
-                "/demos/old-vintage-stuff/watch-9-6.webp",
-                "/demos/old-vintage-stuff/watch-9-7.webp",
-                "/demos/old-vintage-stuff/watch-9-8.webp",
-                "/demos/old-vintage-stuff/watch-9-9.webp",
-                "/demos/old-vintage-stuff/watch-9-10.webp",
-                "/demos/old-vintage-stuff/watch-9-11.webp",
-                "/demos/old-vintage-stuff/watch-9-12.webp",
-                "/demos/old-vintage-stuff/watch-9-13.webp"
+                "/demos/old-vintage-stuff/watch-9-3.webp"
             ],
             "collection": "classic",
-            "dial": "Champagne",
+            "dial": "Brown",
             "details": {
-                "dial": "Champagne"
+                "dial": "Brown",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "Jubilee bracelet"
             }
         },
         {
@@ -330,7 +334,7 @@
             "brand": "rolex",
             "model": "Day-Date",
             "price": 99999,
-            "description": "Rolex Day-Date. Champagne dial.",
+            "description": "This yellow-gold-coloured day-date has a champagne dial with the day displayed at twelve o’clock and the date at three. it is fitted with a fluted bezel and president-style bracelet. Champagne dial · Yellow-Gold-Tone Fluted bezel · President bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-10.webp",
                 "/demos/old-vintage-stuff/watch-10-2.webp",
@@ -349,7 +353,9 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "President bracelet"
             }
         },
         {
@@ -357,7 +363,7 @@
             "brand": "rolex",
             "model": "Submariner",
             "price": 99999,
-            "description": "Rolex Submariner. Silver dial.",
+            "description": "This Submariner date is shown with a blue rotating diving bezel, a silver-coloured dial and diamond-set hour markers. the bracelet combines steel-coloured and gold-coloured links. Silver dial · Blue Diving bezel.",
             "images": [
                 "/demos/old-vintage-stuff/watch-11.webp",
                 "/demos/old-vintage-stuff/watch-11-2.webp",
@@ -382,7 +388,8 @@
             "collection": "diver",
             "dial": "Silver",
             "details": {
-                "dial": "Silver"
+                "dial": "Silver",
+                "bezel": "Blue Diving"
             }
         },
         {
@@ -390,7 +397,7 @@
             "brand": "rolex",
             "model": "Submariner",
             "price": 99999,
-            "description": "Rolex Submariner. Black dial · Stainless steel bracelet.",
+            "description": "This Submariner date has a black dial, a black rotating diving bezel and a date window at three o’clock. it is shown on a stainless-steel Oyster bracelet. Black dial · Black Rotating Diving bezel · Oyster bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-12.webp",
                 "/demos/old-vintage-stuff/watch-12-2.webp",
@@ -411,7 +418,8 @@
             "dial": "Black",
             "details": {
                 "dial": "Black",
-                "braceletMaterial": "Stainless steel bracelet"
+                "bezel": "Black Rotating Diving",
+                "braceletMaterial": "Oyster bracelet"
             }
         },
         {
@@ -419,7 +427,7 @@
             "brand": "rolex",
             "model": "Explorer II",
             "price": 99999,
-            "description": "Rolex Explorer II. Black dial · Stainless steel bracelet.",
+            "description": "This explorer ii features a black dial and a fixed 24-hour graduated bezel. the red additional time-zone hand and date display are visible in the photograph. Black dial · 24-Hour Graduated bezel · Stainless steel bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-13.webp",
                 "/demos/old-vintage-stuff/watch-13-2.webp",
@@ -438,15 +446,16 @@
             "dial": "Black",
             "details": {
                 "dial": "Black",
+                "bezel": "24-Hour Graduated",
                 "braceletMaterial": "Stainless steel bracelet"
             }
         },
         {
-            "slug": "rolex-datejust-item-14",
+            "slug": "rolex-oyster-perpetual-date-item-14",
             "brand": "rolex",
-            "model": "Datejust",
+            "model": "Oyster Perpetual Date",
             "price": 99999,
-            "description": "Rolex Datejust. Rolex Datejust With A Light dial.",
+            "description": "The dial is signed Oyster perpetual date, so this is identified as an Oyster perpetual date rather than a Datejust. it has a light silver-coloured dial, a date window, a fluted gold-coloured bezel and a two-tone bracelet. Silver dial · Yellow-Gold-Tone Fluted bezel.",
             "images": [
                 "/demos/old-vintage-stuff/watch-14.webp",
                 "/demos/old-vintage-stuff/watch-14-2.webp",
@@ -463,17 +472,18 @@
                 "/demos/old-vintage-stuff/watch-14-13.webp"
             ],
             "collection": "classic",
-            "dial": "Rolex Datejust With A Light",
+            "dial": "Silver",
             "details": {
-                "dial": "Rolex Datejust With A Light"
+                "dial": "Silver",
+                "bezel": "Yellow-Gold-Tone Fluted"
             }
         },
         {
-            "slug": "rolex-oyster-perpetual-item-15",
+            "slug": "rolex-oyster-perpetual-date-item-15",
             "brand": "rolex",
-            "model": "Oyster Perpetual",
+            "model": "Oyster Perpetual Date",
             "price": 99999,
-            "description": "Rolex Oyster Perpetual. Silver dial · Stainless steel bracelet.",
+            "description": "This Oyster perpetual date has a silver-coloured dial with a date window at three o’clock. the smooth bezel and matching stainless-steel bracelet give it a restrained, simple appearance. Silver dial · Smooth bezel · Stainless steel bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-15.webp",
                 "/demos/old-vintage-stuff/watch-15-2.webp",
@@ -493,6 +503,7 @@
             "dial": "Silver",
             "details": {
                 "dial": "Silver",
+                "bezel": "Smooth",
                 "braceletMaterial": "Stainless steel bracelet"
             }
         },
@@ -501,7 +512,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Rolex Datejust With A Dark dial.",
+            "description": "This Datejust is shown with a dark dial and diamond hour markers. it has a date window, a fluted bezel and a stainless-steel bracelet. Fluted bezel · Stainless steel bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-16.webp",
                 "/demos/old-vintage-stuff/watch-16-2.webp",
@@ -518,9 +529,9 @@
                 "/demos/old-vintage-stuff/watch-16-13.webp"
             ],
             "collection": "classic",
-            "dial": "Rolex Datejust With A Dark",
             "details": {
-                "dial": "Rolex Datejust With A Dark"
+                "bezel": "Fluted",
+                "braceletMaterial": "Stainless steel bracelet"
             }
         },
         {
@@ -528,7 +539,7 @@
             "brand": "rolex",
             "model": "Submariner",
             "price": 99999,
-            "description": "Rolex Submariner. Black dial · Stainless steel bracelet.",
+            "description": "This Submariner date pairs a black dial with a black rotating diving bezel and date display. the watch is shown on a stainless-steel Oyster bracelet. Black dial · Black Rotating Diving bezel · Oyster bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-17.webp",
                 "/demos/old-vintage-stuff/watch-17-2.webp",
@@ -548,15 +559,16 @@
             "dial": "Black",
             "details": {
                 "dial": "Black",
-                "braceletMaterial": "Stainless steel bracelet"
+                "bezel": "Black Rotating Diving",
+                "braceletMaterial": "Oyster bracelet"
             }
         },
         {
-            "slug": "unbranded-chronograph-item-18",
-            "brand": "unbranded",
-            "model": "Chronograph",
+            "slug": "enicar-sherpa-graph-300-item-18",
+            "brand": "enicar",
+            "model": "Sherpa Graph 300",
             "price": 99999,
-            "description": "Unbranded Chronograph. Chronograph Wristwatch With A Dark dial.",
+            "description": "The dial is signed Enicar sherpa graph, and the caseback is engraved sherpa 300. this chronograph has a dark dial with three contrasting sub-dials, a tachymeter scale and a perforated brown leather strap. Black dial · Leather strap.",
             "images": [
                 "/demos/old-vintage-stuff/watch-18.webp",
                 "/demos/old-vintage-stuff/watch-18-2.webp",
@@ -568,9 +580,10 @@
                 "/demos/old-vintage-stuff/watch-18-8.webp"
             ],
             "collection": "chronograph",
-            "dial": "Chronograph Wristwatch With A Dark",
+            "dial": "Black",
             "details": {
-                "dial": "Chronograph Wristwatch With A Dark"
+                "dial": "Black",
+                "braceletMaterial": "Leather strap"
             }
         },
         {
@@ -578,7 +591,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Pink dial.",
+            "description": "This Datejust has a pink-toned patterned dial with diamond hour markers and a date window. the fluted gold-coloured bezel is paired with a two-tone Jubilee bracelet. Pink dial · Yellow-Gold-Tone Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-19.webp",
                 "/demos/old-vintage-stuff/watch-19-2.webp",
@@ -598,7 +611,9 @@
             "collection": "classic",
             "dial": "Pink",
             "details": {
-                "dial": "Pink"
+                "dial": "Pink",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "Jubilee bracelet"
             }
         },
         {
@@ -606,7 +621,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial · Leather strap.",
+            "description": "This Datejust pairs a champagne-coloured dial and date display with a fluted gold-coloured bezel. it is shown on a black leather strap rather than a metal bracelet. Champagne dial · Yellow-Gold-Tone Fluted bezel · Leather strap.",
             "images": [
                 "/demos/old-vintage-stuff/watch-20.webp",
                 "/demos/old-vintage-stuff/watch-20-2.webp",
@@ -622,15 +637,16 @@
             "dial": "Champagne",
             "details": {
                 "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted",
                 "braceletMaterial": "Leather strap"
             }
         },
         {
-            "slug": "rolex-oyster-perpetual-item-21",
+            "slug": "rolex-datejust-item-21",
             "brand": "rolex",
-            "model": "Oyster Perpetual",
+            "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Oyster Perpetual. Silver dial · Jubilee bracelet.",
+            "description": "The dial is signed Oyster perpetual Datejust, identifying this watch as a Datejust. it has a silver-coloured dial, a date window, a fluted bezel and a stainless-steel Jubilee bracelet. Silver dial · Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-21.webp",
                 "/demos/old-vintage-stuff/watch-21-2.webp",
@@ -649,6 +665,7 @@
             "dial": "Silver",
             "details": {
                 "dial": "Silver",
+                "bezel": "Fluted",
                 "braceletMaterial": "Jubilee bracelet"
             }
         },
@@ -657,7 +674,7 @@
             "brand": "rolex",
             "model": "Datejust",
             "price": 99999,
-            "description": "Rolex Datejust. Champagne dial.",
+            "description": "This Datejust is shown with a champagne-coloured dial and date window. its fluted bezel and Jubilee bracelet have contrasting steel-coloured and gold-coloured sections. Champagne dial · Yellow-Gold-Tone Fluted bezel · Jubilee bracelet.",
             "images": [
                 "/demos/old-vintage-stuff/watch-22.webp",
                 "/demos/old-vintage-stuff/watch-22-2.webp",
@@ -677,7 +694,9 @@
             "collection": "classic",
             "dial": "Champagne",
             "details": {
-                "dial": "Champagne"
+                "dial": "Champagne",
+                "bezel": "Yellow-Gold-Tone Fluted",
+                "braceletMaterial": "Jubilee bracelet"
             }
         }
     ]
