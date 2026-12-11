@@ -1,0 +1,450 @@
+{
+    "slug": "watches-qatar",
+    "locale": "en",
+    "name": "Watches Qatar",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for Watches Qatar · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for Watches Qatar. Payments are in test mode; no real payment is taken.",
+    "description": "Watches Qatar: pre-owned luxury watches. Vacheron-Constantin, Cartier, Rolex, Unbranded, Patek-Philippe, Chopard and Hublot.",
+    "logo": {
+        "src": "/logo.svg",
+        "width": 300,
+        "height": 80
+    },
+    "logo_icon": {
+        "src": "/logo_simple.svg",
+        "width": 160,
+        "height": 170
+    },
+    "favicon": "/favicon.ico",
+    "hero": {
+        "title": "WATCHES QATAR",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/watches-qatar/watch-1.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/watches-qatar/watch-3.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/watches-qatar/watch-10.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/watches-qatar/watch-17.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/watches-qatar/banner-light.jpg",
+        "dark": "/demos/watches-qatar/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "Watches Qatar is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Vacheron-Constantin, Cartier, Rolex, Unbranded, Patek-Philippe, Chopard and Hublot, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "vacheron-constantin-watch-4520v",
+            "brand": "vacheron-constantin",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Vacheron constantin overseas ref. 4520v, with a deep blue dial and an integrated steel bracelet. a modern sports watch with unmistakable refinement. Reference 4520V · Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-1.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "4520V",
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "cartier-watch-item-2",
+            "brand": "cartier",
+            "model": "Watch",
+            "price": 99999,
+            "description": "The Cartier drive extra flat brings a slim, elegant profile to a distinctive cushion-shaped case.",
+            "images": [
+                "/demos/watches-qatar/watch-2.webp",
+                "/demos/watches-qatar/watch-2-2.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-3",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "A Rolex GMT-Master II with a two-colour 24-hour bezel and a classic steel bracelet. made for tracking more than one time zone. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-3.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-watch-item-4",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Rolex Watch.",
+            "images": [
+                "/demos/watches-qatar/watch-4.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "vacheron-constantin-watch-3110v",
+            "brand": "vacheron-constantin",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A refined Vacheron Constantin with a triple-calendar display and a classic leather strap. Reference 3110V · Leather strap.",
+            "images": [
+                "/demos/watches-qatar/watch-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "3110V",
+                "braceletMaterial": "Leather strap"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-6",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 300,
+            "description": "A sporty black-dial timepiece with clear numerals and a steel bracelet. Year 2026 · Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-6.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2026,
+                "braceletMaterial": "Stainless steel bracelet",
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-7",
+            "brand": "rolex",
+            "model": "GMT-Master II “Pepsi”",
+            "price": 99999,
+            "description": "Rolex GMT-Master II.",
+            "images": [
+                "/demos/watches-qatar/watch-7.webp"
+            ],
+            "collection": "gmt",
+            "details": {}
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-8",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 650,
+            "description": "A modern Rolex sports watch with a dark dial and a blue-and-black 24-hour bezel.",
+            "images": [
+                "/demos/watches-qatar/watch-8.webp"
+            ],
+            "collection": "gmt",
+            "details": {}
+        },
+        {
+            "slug": "rolex-watch-item-9",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Presented with its factory stickers, this black-dial Rolex sports model has a crisp, unworn look. Year 2026. Unworn.",
+            "images": [
+                "/demos/watches-qatar/watch-9.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2026,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "unbranded-chronograph-item-10",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "Unbranded Chronograph.",
+            "images": [
+                "/demos/watches-qatar/watch-10.webp"
+            ],
+            "collection": "chronograph",
+            "details": {}
+        },
+        {
+            "slug": "rolex-watch-item-11",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A classic Rolex dress-watch profile, with a bright dial, fluted bezel and a polished steel bracelet. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-11.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-watch-item-12",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Rolex Watch. Year 2022.",
+            "images": [
+                "/demos/watches-qatar/watch-12.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2022
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-13",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Watches qatar - a considered selection of timepieces for collectors and everyday enthusiasts. Follow for new arrivals and sourcing enquiries.",
+            "images": [
+                "/demos/watches-qatar/watch-13.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-watch-item-14",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A pistachio-green dial brings a fresh tone to this 2025 Rolex. understated from a distance, distinctive up close. Year 2025.",
+            "images": [
+                "/demos/watches-qatar/watch-14.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2025
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-15",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A black-dial sports watch with a steel bracelet and a bold, functional design. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-15.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "unbranded-chronograph-item-16",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "A classic chronograph layout with a light dial and stainless-steel bracelet. a versatile piece with a clear, balanced display. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-16.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-item-17",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "A Patek Philippe nautilus with a blue dial and integrated steel bracelet. iconic shape, unmistakable wrist presence. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-17.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-watch-item-18",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A gold-tone Rolex with a classic dial and matching bracelet. Unworn.",
+            "images": [
+                "/demos/watches-qatar/watch-18.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "chopard-watch-item-19",
+            "brand": "chopard",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A Chopard with a distinctive green dial and a confident 41 mm case. 41 mm case.",
+            "images": [
+                "/demos/watches-qatar/watch-19.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "caseDiameterMm": 41
+            }
+        },
+        {
+            "slug": "hublot-watch-item-20",
+            "brand": "hublot",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A bold Hublot in black titanium, with a 42 mm case and unmistakably contemporary design. Titanium case · 42 mm case.",
+            "images": [
+                "/demos/watches-qatar/watch-20.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "caseMaterial": "Titanium",
+                "caseDiameterMm": 42
+            }
+        },
+        {
+            "slug": "rolex-watch-item-21",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A green-dial Rolex with a steel bracelet. a simple colour choice that gives a familiar silhouette a fresh feel. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-21.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-watch-item-22",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Rolex Watch.",
+            "images": [
+                "/demos/watches-qatar/watch-22.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-watch-item-23",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A blue-dial Rolex with a polished steel bracelet. a strong, versatile look for everyday wear. Stainless steel bracelet.",
+            "images": [
+                "/demos/watches-qatar/watch-23.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Stainless steel bracelet"
+            }
+        },
+        {
+            "slug": "rolex-watch-item-24",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A steel Rolex sports watch with a dark dial and a clean, purposeful design. Year 2025. Unworn.",
+            "images": [
+                "/demos/watches-qatar/watch-24.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2025,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-25",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Follow for new arrivals and sourcing enquiries.",
+            "images": [
+                "/demos/watches-qatar/watch-25.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-gmt-master-ii-116710ln",
+            "brand": "rolex",
+            "model": "GMT-Master II",
+            "price": 99999,
+            "description": "A classic Rolex GMT-Master II in black. Reference 116710LN.",
+            "images": [
+                "/demos/watches-qatar/watch-26.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "reference": "116710LN"
+            }
+        },
+        {
+            "slug": "rolex-explorer-item-27",
+            "brand": "rolex",
+            "model": "Explorer",
+            "price": 99999,
+            "description": "Rolex Explorer.",
+            "images": [
+                "/demos/watches-qatar/watch-27.webp"
+            ],
+            "collection": "sport",
+            "details": {}
+        }
+    ]
+}

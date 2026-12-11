@@ -1,0 +1,570 @@
+{
+    "slug": "the-watch-box-dxb",
+    "locale": "en",
+    "name": "The Watch Box Dxb",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for The Watch Box Dxb · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for The Watch Box Dxb. Payments are in test mode; no real payment is taken.",
+    "description": "The Watch Box Dxb: pre-owned luxury watches. Cartier, Omega, Rolex, Bvlgari and Breitling.",
+    "logo": {
+        "src": "/logo.svg",
+        "width": 300,
+        "height": 80
+    },
+    "logo_icon": {
+        "src": "/logo_simple.svg",
+        "width": 160,
+        "height": 170
+    },
+    "favicon": "/favicon.ico",
+    "hero": {
+        "title": "THE WATCH BOX DXB",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/the-watch-box-dxb/watch-3.webp"
+            },
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/the-watch-box-dxb/watch-4.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/the-watch-box-dxb/watch-9.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/the-watch-box-dxb/watch-1.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/the-watch-box-dxb/watch-2.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/the-watch-box-dxb/banner-light.jpg",
+        "dark": "/demos/the-watch-box-dxb/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "The Watch Box Dxb is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Cartier, Omega, Rolex, Bvlgari and Breitling, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "cartier-santos-item-1",
+            "brand": "cartier",
+            "model": "Santos",
+            "price": 99999,
+            "description": "An icon with a bold presence. the Cartier santos 100 xl chronograph pairs steel and gold with a roman numeral dial and exposed bezel screws. Automatic chronograph with date | full set | brown leather strap plus additional blue and black straps. Automatic movement · Leather strap. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-1.webp",
+                "/demos/the-watch-box-dxb/watch-1-2.webp",
+                "/demos/the-watch-box-dxb/watch-1-3.webp",
+                "/demos/the-watch-box-dxb/watch-1-4.webp",
+                "/demos/the-watch-box-dxb/watch-1-5.webp",
+                "/demos/the-watch-box-dxb/watch-1-6.webp",
+                "/demos/the-watch-box-dxb/watch-1-7.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "movement": "Automatic",
+                "braceletMaterial": "Leather strap",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "cartier-santos-item-2",
+            "brand": "cartier",
+            "model": "Santos",
+            "price": 99999,
+            "description": "Sold | small in size, timeless in style. this Cartier santos small pairs steel and gold with a roman numeral dial, blue hands and the signature screw-set bezel. Quartz | excellent condition | full set with 2017 warranty card. Quartz movement. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-2.webp",
+                "/demos/the-watch-box-dxb/watch-2-2.webp",
+                "/demos/the-watch-box-dxb/watch-2-3.webp",
+                "/demos/the-watch-box-dxb/watch-2-4.webp",
+                "/demos/the-watch-box-dxb/watch-2-5.webp",
+                "/demos/the-watch-box-dxb/watch-2-6.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "movement": "Quartz",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-constellation-item-3",
+            "brand": "omega",
+            "model": "Constellation",
+            "price": 99999,
+            "description": "Sold | a classic Omega Constellation in stainless steel, with a silver dial, signature bezel claws and an integrated bracelet. Integrated bracelet. Includes the box.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-3.webp",
+                "/demos/the-watch-box-dxb/watch-3-2.webp",
+                "/demos/the-watch-box-dxb/watch-3-3.webp",
+                "/demos/the-watch-box-dxb/watch-3-4.webp",
+                "/demos/the-watch-box-dxb/watch-3-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Integrated bracelet",
+                "box": true
+            }
+        },
+        {
+            "slug": "omega-seamaster-item-4",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "Sourced for a client and now sold. the Omega seamaster aqua terra is a versatile choice, equally at home with a tailored look or everyday wear. Includes the box.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-4.webp",
+                "/demos/the-watch-box-dxb/watch-4-2.webp",
+                "/demos/the-watch-box-dxb/watch-4-3.webp",
+                "/demos/the-watch-box-dxb/watch-4-4.webp",
+                "/demos/the-watch-box-dxb/watch-4-5.webp",
+                "/demos/the-watch-box-dxb/watch-4-6.webp"
+            ],
+            "collection": "diver",
+            "details": {
+                "box": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-5",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "A blue-index Rolex Datejust 41 with the Jubilee bracelet. classic proportions, a crisp dial and an unworn presentation. 2019 | full set with the older-style warranty card. Jubilee bracelet. Includes the box and papers. Unworn.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-5.webp",
+                "/demos/the-watch-box-dxb/watch-5-2.webp",
+                "/demos/the-watch-box-dxb/watch-5-3.webp",
+                "/demos/the-watch-box-dxb/watch-5-4.webp",
+                "/demos/the-watch-box-dxb/watch-5-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "Jubilee bracelet",
+                "condition": "New",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "cartier-santos-item-6",
+            "brand": "cartier",
+            "model": "Santos",
+            "price": 99999,
+            "description": "Sourced and sold. the Cartier santos in steel and gold brings its unmistakable square profile and exposed screws to a new wrist. Includes the box.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-6.webp",
+                "/demos/the-watch-box-dxb/watch-6-2.webp",
+                "/demos/the-watch-box-dxb/watch-6-3.webp",
+                "/demos/the-watch-box-dxb/watch-6-4.webp",
+                "/demos/the-watch-box-dxb/watch-6-5.webp",
+                "/demos/the-watch-box-dxb/watch-6-6.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "box": true
+            }
+        },
+        {
+            "slug": "rolex-watch-item-7",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Vintage charm, everyday proportions. the Rolex oysterdate precision features a 34 mm steel case, smooth bezel and a beautifully aged dial. Pre-owned | watch and Rolex box only. Stainless Steel case · 34 mm case. Includes the box.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-7.webp",
+                "/demos/the-watch-box-dxb/watch-7-2.webp",
+                "/demos/the-watch-box-dxb/watch-7-3.webp",
+                "/demos/the-watch-box-dxb/watch-7-4.webp",
+                "/demos/the-watch-box-dxb/watch-7-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "caseMaterial": "Stainless Steel",
+                "caseDiameterMm": 34,
+                "condition": "Pre-Owned",
+                "box": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-126334",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Sold | Rolex Datejust 41 with a blue roman numeral dial, white-gold fluted bezel and Oyster bracelet. a sharp balance of classic and contemporary. Reference 126334 · Year 2026 · Oyster bracelet. Includes the box and papers. Unworn. With both original tags.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-8.webp",
+                "/demos/the-watch-box-dxb/watch-8-2.webp",
+                "/demos/the-watch-box-dxb/watch-8-3.webp",
+                "/demos/the-watch-box-dxb/watch-8-4.webp",
+                "/demos/the-watch-box-dxb/watch-8-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "126334",
+                "year": 2026,
+                "braceletMaterial": "Oyster bracelet",
+                "condition": "New",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-9",
+            "brand": "rolex",
+            "model": "GMT-Master II “Bruce Wayne”",
+            "price": 99999,
+            "description": "The Rolex GMT-Master II “Bruce Wayne” pairs a grey-and-black bezel with the Jubilee bracelet for a subtle, distinctive look. 2026 | unworn | full set with both tags and original local ad invoice. Year 2026 · Jubilee bracelet. Includes the box and papers. Unworn. With both original tags.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-9.webp",
+                "/demos/the-watch-box-dxb/watch-9-2.webp",
+                "/demos/the-watch-box-dxb/watch-9-3.webp",
+                "/demos/the-watch-box-dxb/watch-9-4.webp",
+                "/demos/the-watch-box-dxb/watch-9-5.webp",
+                "/demos/the-watch-box-dxb/watch-9-6.webp",
+                "/demos/the-watch-box-dxb/watch-9-7.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "year": 2026,
+                "braceletMaterial": "Jubilee bracelet",
+                "condition": "New",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-submariner-item-10",
+            "brand": "rolex",
+            "model": "Submariner “Hulk”",
+            "price": 99999,
+            "description": "The “Hulk” needs no introduction. a Rolex Submariner with a sunburst green dial and matching green ceramic bezel. 2018 | full set | available now. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-10.webp",
+                "/demos/the-watch-box-dxb/watch-10-2.webp",
+                "/demos/the-watch-box-dxb/watch-10-3.webp",
+                "/demos/the-watch-box-dxb/watch-10-4.webp",
+                "/demos/the-watch-box-dxb/watch-10-5.webp",
+                "/demos/the-watch-box-dxb/watch-10-6.webp"
+            ],
+            "collection": "diver",
+            "details": {
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-daytona-116520",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "Black dial | full set with local ad papers | very good pre-owned condition. Reference 116520 · Year 2013. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-11.webp",
+                "/demos/the-watch-box-dxb/watch-11-2.webp",
+                "/demos/the-watch-box-dxb/watch-11-3.webp",
+                "/demos/the-watch-box-dxb/watch-11-4.webp",
+                "/demos/the-watch-box-dxb/watch-11-5.webp",
+                "/demos/the-watch-box-dxb/watch-11-6.webp",
+                "/demos/the-watch-box-dxb/watch-11-7.webp",
+                "/demos/the-watch-box-dxb/watch-11-8.webp",
+                "/demos/the-watch-box-dxb/watch-11-9.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "116520",
+                "year": 2013,
+                "condition": "Pre-Owned",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-seamaster-item-12",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "Sold | the Omega seamaster diver 300m chronograph in a bold blue-and-red combination. 42 mm | 2019 | blue dial with red hands | full set | mint condition. 42 mm case. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-12.webp",
+                "/demos/the-watch-box-dxb/watch-12-2.webp",
+                "/demos/the-watch-box-dxb/watch-12-3.webp",
+                "/demos/the-watch-box-dxb/watch-12-4.webp",
+                "/demos/the-watch-box-dxb/watch-12-5.webp",
+                "/demos/the-watch-box-dxb/watch-12-6.webp",
+                "/demos/the-watch-box-dxb/watch-12-7.webp",
+                "/demos/the-watch-box-dxb/watch-12-8.webp",
+                "/demos/the-watch-box-dxb/watch-12-9.webp"
+            ],
+            "collection": "diver",
+            "details": {
+                "caseDiameterMm": 42,
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-seamaster-item-13",
+            "brand": "omega",
+            "model": "Seamaster",
+            "price": 99999,
+            "description": "Aqua terra versatility with a refined silver teak-pattern dial, blue hands and a navy rubber strap. Omega seamaster aqua terra | 41 mm | 2022 | Co-Axial master chronometer calibre 8900 | 60-hour power reserve | 150m water resistance. like-new condition, full set with original receipt. Year 2022 · Automatic movement · 41 mm case · Rubber strap. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-13.webp",
+                "/demos/the-watch-box-dxb/watch-13-2.webp",
+                "/demos/the-watch-box-dxb/watch-13-3.webp",
+                "/demos/the-watch-box-dxb/watch-13-4.webp",
+                "/demos/the-watch-box-dxb/watch-13-5.webp",
+                "/demos/the-watch-box-dxb/watch-13-6.webp",
+                "/demos/the-watch-box-dxb/watch-13-7.webp",
+                "/demos/the-watch-box-dxb/watch-13-8.webp"
+            ],
+            "collection": "diver",
+            "details": {
+                "year": 2022,
+                "movement": "Automatic",
+                "caseDiameterMm": 41,
+                "braceletMaterial": "Rubber strap",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "bvlgari-watch-item-14",
+            "brand": "bvlgari",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Italian design with a sporty edge. the Bvlgari aluminium combines a lightweight aluminium case with the signature engraved rubber bezel. 40 mm | automatic | white/grey dial | black rubber strap | 2025 | like-new, full set. international warranty active until january 2030. Automatic movement · 40 mm case · Rubber strap. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-14.webp",
+                "/demos/the-watch-box-dxb/watch-14-2.webp",
+                "/demos/the-watch-box-dxb/watch-14-3.webp",
+                "/demos/the-watch-box-dxb/watch-14-4.webp",
+                "/demos/the-watch-box-dxb/watch-14-5.webp",
+                "/demos/the-watch-box-dxb/watch-14-6.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "movement": "Automatic",
+                "caseDiameterMm": 40,
+                "braceletMaterial": "Rubber strap",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-oyster-perpetual-item-15",
+            "brand": "rolex",
+            "model": "Oyster Perpetual",
+            "price": 99999,
+            "description": "Sold | the discontinued Rolex Oyster perpetual 39 in blue sunburst. a clean, versatile configuration that has earned a following among collectors. 2019 | full set with original white tag | very good pre-owned condition. Year 2019. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-15.webp",
+                "/demos/the-watch-box-dxb/watch-15-2.webp",
+                "/demos/the-watch-box-dxb/watch-15-3.webp",
+                "/demos/the-watch-box-dxb/watch-15-4.webp",
+                "/demos/the-watch-box-dxb/watch-15-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2019,
+                "condition": "Pre-Owned",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-16",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "Sourced and sold. this Rolex Datejust 41 pairs a green dial with a Jubilee bracelet and smooth bezel. 08/2026 | full set. thank you to our client for trusting the watch box dxb. Year 2026 · Jubilee bracelet. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-16.webp",
+                "/demos/the-watch-box-dxb/watch-16-2.webp",
+                "/demos/the-watch-box-dxb/watch-16-3.webp",
+                "/demos/the-watch-box-dxb/watch-16-4.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2026,
+                "braceletMaterial": "Jubilee bracelet",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-submariner-item-17",
+            "brand": "rolex",
+            "model": "Submariner “Hulk”",
+            "price": 99999,
+            "description": "2018 | full set | mint condition. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-17.webp",
+                "/demos/the-watch-box-dxb/watch-17-2.webp",
+                "/demos/the-watch-box-dxb/watch-17-3.webp",
+                "/demos/the-watch-box-dxb/watch-17-4.webp",
+                "/demos/the-watch-box-dxb/watch-17-5.webp",
+                "/demos/the-watch-box-dxb/watch-17-6.webp"
+            ],
+            "collection": "diver",
+            "details": {
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "bvlgari-watch-item-18",
+            "brand": "bvlgari",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Sold | the Bvlgari aluminium keeps things clean and contemporary, pairing a black rubber strap with a lightweight case. 38 mm | automatic | used, mint condition | full set. Automatic movement · 38 mm case · Rubber strap. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-18.webp",
+                "/demos/the-watch-box-dxb/watch-18-2.webp",
+                "/demos/the-watch-box-dxb/watch-18-3.webp",
+                "/demos/the-watch-box-dxb/watch-18-4.webp",
+                "/demos/the-watch-box-dxb/watch-18-5.webp",
+                "/demos/the-watch-box-dxb/watch-18-6.webp",
+                "/demos/the-watch-box-dxb/watch-18-7.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "movement": "Automatic",
+                "caseDiameterMm": 38,
+                "braceletMaterial": "Rubber strap",
+                "condition": "Pre-Owned",
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "breitling-watch-item-19",
+            "brand": "breitling",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Sold | built for the cockpit, the vintage Breitling aerospace combines lightweight titanium construction with cosc-certified superquartz precision and practical aviation functions. Includes the box.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-19.webp",
+                "/demos/the-watch-box-dxb/watch-19-2.webp",
+                "/demos/the-watch-box-dxb/watch-19-3.webp",
+                "/demos/the-watch-box-dxb/watch-19-4.webp",
+                "/demos/the-watch-box-dxb/watch-19-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "box": true
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-20",
+            "brand": "rolex",
+            "model": "GMT-Master II “Root Beer”",
+            "price": 99999,
+            "description": "Sold | the Rolex GMT-Master II “Root Beer” brings together Everose Rolesor, a black dial and the signature two-tone bezel. 40 mm | 2023 | mint condition | full set with box and papers. 40 mm case. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-20.webp",
+                "/demos/the-watch-box-dxb/watch-20-2.webp",
+                "/demos/the-watch-box-dxb/watch-20-3.webp",
+                "/demos/the-watch-box-dxb/watch-20-4.webp",
+                "/demos/the-watch-box-dxb/watch-20-5.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "caseDiameterMm": 40,
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-21",
+            "brand": "rolex",
+            "model": "GMT-Master II “Root Beer”",
+            "price": 99999,
+            "description": "40 mm | 2023 | mint condition | full set with box and papers. 40 mm case. Includes the box and papers.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-21.webp",
+                "/demos/the-watch-box-dxb/watch-21-2.webp",
+                "/demos/the-watch-box-dxb/watch-21-3.webp",
+                "/demos/the-watch-box-dxb/watch-21-4.webp",
+                "/demos/the-watch-box-dxb/watch-21-5.webp",
+                "/demos/the-watch-box-dxb/watch-21-6.webp",
+                "/demos/the-watch-box-dxb/watch-21-7.webp",
+                "/demos/the-watch-box-dxb/watch-21-8.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "caseDiameterMm": 40,
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "omega-constellation-15043500",
+            "brand": "omega",
+            "model": "Constellation 35.5",
+            "price": 99999,
+            "description": "Sold | an anniversary edition Omega Constellation with a diamond dial and classic steel bracelet. Reference 15043500 · Year 2009 · Automatic movement · 35.5 mm case · Stainless steel bracelet. Includes the box and papers. Unworn.",
+            "images": [
+                "/demos/the-watch-box-dxb/watch-22.webp",
+                "/demos/the-watch-box-dxb/watch-22-2.webp",
+                "/demos/the-watch-box-dxb/watch-22-3.webp",
+                "/demos/the-watch-box-dxb/watch-22-4.webp",
+                "/demos/the-watch-box-dxb/watch-22-5.webp",
+                "/demos/the-watch-box-dxb/watch-22-6.webp",
+                "/demos/the-watch-box-dxb/watch-22-7.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "15043500",
+                "year": 2009,
+                "movement": "Automatic",
+                "caseDiameterMm": 35.5,
+                "braceletMaterial": "Stainless steel bracelet",
+                "condition": "New",
+                "box": true,
+                "papers": true
+            }
+        }
+    ]
+}

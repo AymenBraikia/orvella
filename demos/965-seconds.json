@@ -1,0 +1,311 @@
+{
+    "slug": "965-seconds",
+    "locale": "en",
+    "name": "965 Seconds",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for 965 Seconds · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for 965 Seconds. Payments are in test mode; no real payment is taken.",
+    "description": "965 Seconds: pre-owned luxury watches. Rolex, Patek-Philippe, Audemars-Piguet and Unbranded.",
+    "logo": {
+        "src": "/logo.svg",
+        "width": 300,
+        "height": 80
+    },
+    "logo_icon": {
+        "src": "/logo_simple.svg",
+        "width": 160,
+        "height": 170
+    },
+    "favicon": "/favicon.ico",
+    "hero": {
+        "title": "965 SECONDS",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/965-seconds/watch-1.webp"
+            },
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/965-seconds/watch-4.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/965-seconds/watch-8.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/965-seconds/banner-light.jpg",
+        "dark": "/demos/965-seconds/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "965 Seconds is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Rolex, Patek-Philippe, Audemars-Piguet and Unbranded, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "rolex-land-dweller-127336",
+            "brand": "rolex",
+            "model": "Land-Dweller",
+            "price": 99999,
+            "description": "Sourced and sold. the Rolex land-dweller in platinum, finished with an ice-blue dial, is a rare sight. Reference 127336.",
+            "images": [
+                "/demos/965-seconds/watch-1.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "127336"
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-66611432",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "Rose gold gives this 32 mm Patek Philippe nautilus a warmer, more refined presence. Independent pre-owned watch dealer; not affiliated with the brands shown. Reference 66611432 · 32 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-2.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "66611432",
+                "caseDiameterMm": 32,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-15551st",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "An ice-blue dial on a 37 mm Audemars Piguet royal oak. clean, crisp and easy to recognise. Reference 15551ST · 37 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-3.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "15551ST",
+                "caseDiameterMm": 37
+            }
+        },
+        {
+            "slug": "patek-philippe-twenty-4-7300-1200r",
+            "brand": "patek-philippe",
+            "model": "Twenty~4",
+            "price": 99999,
+            "description": "The Patek Philippe twenty~4 in rose gold brings an elegant profile to a watch designed for everyday wear. Reference 7300/1200R.",
+            "images": [
+                "/demos/965-seconds/watch-4.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "7300/1200R"
+            }
+        },
+        {
+            "slug": "patek-philippe-watch-5205g",
+            "brand": "patek-philippe",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A complication worth a closer look. the Patek Philippe annual calendar pairs a blue dial with a balanced calendar display. Reference 5205G · 40 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "5205G",
+                "caseDiameterMm": 40
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-7010r",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "The 32 mm Patek Philippe nautilus ref. 7010r brings the collection’s familiar shape into a more compact size. Reference 7010R · 32 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-6.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "7010R",
+                "caseDiameterMm": 32
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-66611432",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "The Audemars Piguet royal oak needs little introduction. this 41 mm example pairs the signature case with a blue dial. Reference 66611432 · 41 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-7.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "66611432",
+                "caseDiameterMm": 41
+            }
+        },
+        {
+            "slug": "rolex-daytona-66611432",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "A meteorite dial never looks quite the same twice. here it catches the light on a yellow-gold Rolex Daytona. Reference 66611432.",
+            "images": [
+                "/demos/965-seconds/watch-8.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "66611432"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-15407st",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "Openworked mechanics take centre stage on the Audemars Piguet royal oak. Reference 15407ST · 41 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-9.webp",
+                "/demos/965-seconds/watch-9-2.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "15407ST",
+                "caseDiameterMm": 41
+            }
+        },
+        {
+            "slug": "rolex-day-date-128348rbr",
+            "brand": "rolex",
+            "model": "Day-Date 36",
+            "price": 99999,
+            "description": "Turquoise stone, diamond-set bezel and the unmistakable day-date profile. a striking Rolex with plenty of character. Reference 128348RBR · 36 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-10.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "128348RBR",
+                "caseDiameterMm": 36
+            }
+        },
+        {
+            "slug": "rolex-day-date-66611432",
+            "brand": "rolex",
+            "model": "Day-Date 36",
+            "price": 99999,
+            "description": "A blue-dial Rolex day-date in the classic 36 mm size. a familiar silhouette with a fresh dial choice. Reference 66611432 · 36 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-11.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "66611432",
+                "caseDiameterMm": 36
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-66611432-12",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "Gold on gold, with the signature royal oak design. this Audemars Piguet x 1017 alyx 9sm edition is limited to 194 pieces. Reference 66611432 · 37 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-12.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "66611432",
+                "caseDiameterMm": 37
+            }
+        },
+        {
+            "slug": "rolex-daytona-126508g",
+            "brand": "rolex",
+            "model": "Daytona",
+            "price": 99999,
+            "description": "A black-dial Daytona with diamond hour markers and a 40 mm presence. Rolex cosmograph Daytona | ref. 126508g | 40 mm. Reference 126508G · 40 mm case.",
+            "images": [
+                "/demos/965-seconds/watch-13.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "126508G",
+                "caseDiameterMm": 40
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-14",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "965 seconds luxury timepieces. a curated eye for watches, from everyday icons to exceptional collector pieces. Follow @kuwait.lux.watches for new arrivals and sourcing enquiries.",
+            "images": [
+                "/demos/965-seconds/watch-14.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "patek-philippe-nautilus-7010r-012",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "A discontinued Patek Philippe nautilus in rose gold, finished with a champagne dial. Reference 7010R-012.",
+            "images": [
+                "/demos/965-seconds/watch-15.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "7010R-012"
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-5712-1r",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "The Patek Philippe nautilus ref. 5712/1r brings a distinctive mix of complications to the collection’s iconic shape. Reference 5712/1R.",
+            "images": [
+                "/demos/965-seconds/watch-16.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "5712/1R"
+            }
+        }
+    ]
+}

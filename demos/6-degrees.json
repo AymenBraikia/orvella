@@ -1,0 +1,578 @@
+{
+    "slug": "6-degrees",
+    "locale": "en",
+    "name": "6 Degrees",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for 6 Degrees · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for 6 Degrees. Payments are in test mode; no real payment is taken.",
+    "description": "6 Degrees: pre-owned luxury watches. Unbranded, Richard-Mille, Richard Mille, Rolex, Patek-Philippe, IWC, Audemars-Piguet, F.P. Journe, A. Lange & Söhne, Vacheron-Constantin and Audemars Piguet.",
+    "logo": {
+        "src": "/logo.svg",
+        "width": 300,
+        "height": 80
+    },
+    "logo_icon": {
+        "src": "/logo_simple.svg",
+        "width": 160,
+        "height": 170
+    },
+    "favicon": "/favicon.ico",
+    "hero": {
+        "title": "6 DEGREES",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/6-degrees/watch-2.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/6-degrees/watch-10.webp"
+            },
+            {
+                "key": "chronograph",
+                "name": "Chronograph",
+                "image": "/demos/6-degrees/watch-1.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/6-degrees/watch-25.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/6-degrees/banner-light.jpg",
+        "dark": "/demos/6-degrees/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "6 Degrees is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Unbranded, Richard-Mille, Richard Mille, Rolex, Patek-Philippe, IWC, Audemars-Piguet, F.P. Journe, A. Lange & Söhne, Vacheron-Constantin and Audemars Piguet, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "unbranded-chronograph-item-1",
+            "brand": "unbranded",
+            "model": "Chronograph",
+            "price": 99999,
+            "description": "A detailed silver chronograph, finished with a rich burgundy strap. understated at first glance, distinctive when you take a closer look. Strap.",
+            "images": [
+                "/demos/6-degrees/watch-1.webp",
+                "/demos/6-degrees/watch-1-2.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "braceletMaterial": "Strap"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-2",
+            "brand": "richard-mille",
+            "model": "Watch “Wayde Van Niekerk”",
+            "price": 99999,
+            "description": "Colour and performance meet in the Richard Mille rm 67-02 “Wayde Van Niekerk”. Year 2018.",
+            "images": [
+                "/demos/6-degrees/watch-2.webp",
+                "/demos/6-degrees/watch-2-2.webp",
+                "/demos/6-degrees/watch-2-3.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2018,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-3",
+            "brand": "richard mille",
+            "model": "Watch",
+            "price": 99999,
+            "description": "The rm 07-04 brings a bold, technical look to the wrist, with an openworked display and striking yellow finish. Year 2023.",
+            "images": [
+                "/demos/6-degrees/watch-3.webp",
+                "/demos/6-degrees/watch-3-2.webp",
+                "/demos/6-degrees/watch-3-3.webp",
+                "/demos/6-degrees/watch-3-4.webp",
+                "/demos/6-degrees/watch-3-5.webp",
+                "/demos/6-degrees/watch-3-6.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2023,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "rolex-daytona-116578saco",
+            "brand": "rolex",
+            "model": "Daytona “Orange Sapphire”",
+            "price": 99999,
+            "description": "The Rolex Daytona “Orange Sapphire” is anything but understated. a striking take on the iconic chronograph. Reference 116578SACO · Year 2019. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-4.webp",
+                "/demos/6-degrees/watch-4-2.webp",
+                "/demos/6-degrees/watch-4-3.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "116578SACO",
+                "year": 2019,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "richard-mille-skeleton-automatic-item-5",
+            "brand": "richard-mille",
+            "model": "Skeleton Automatic",
+            "price": 99999,
+            "description": "Built around a bold skeleton display, the Richard Mille rm 35-02 rafael nadal has unmistakable presence. Year 2018.",
+            "images": [
+                "/demos/6-degrees/watch-5.webp",
+                "/demos/6-degrees/watch-5-2.webp",
+                "/demos/6-degrees/watch-5-3.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2018,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-6",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Follow 6 degrees lagos for the next find.",
+            "images": [
+                "/demos/6-degrees/watch-6.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "patek-philippe-calatrava-6119r-001",
+            "brand": "patek-philippe",
+            "model": "Calatrava",
+            "price": 99999,
+            "description": "Patek-Philippe Calatrava. Reference 6119R-001 · Year 2024. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-7.webp",
+                "/demos/6-degrees/watch-7-2.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "6119R-001",
+                "year": 2024,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "iwc-portugieser-perpetual-calendar-iw503505",
+            "brand": "iwc",
+            "model": "Portugieser Perpetual Calendar",
+            "price": 99999,
+            "description": "IWC Portugieser Perpetual Calendar. Reference IW503505 · Year 2019.",
+            "images": [
+                "/demos/6-degrees/watch-8.webp",
+                "/demos/6-degrees/watch-8-2.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "IW503505",
+                "year": 2019,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "rolex-day-date-228206",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Platinum presence, unmistakable day-date character. this Rolex day-date 40 keeps the look clean and confident. Reference 228206 · Year 2020. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-9.webp",
+                "/demos/6-degrees/watch-9-2.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "228206",
+                "year": 2020,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-5724r-001",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "A nautilus with an extra layer of complexity. the Patek Philippe moonphase brings a distinctive complication to an already iconic design. Reference 5724R-001 · Year 2016. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-10.webp",
+                "/demos/6-degrees/watch-10-2.webp",
+                "/demos/6-degrees/watch-10-3.webp",
+                "/demos/6-degrees/watch-10-4.webp",
+                "/demos/6-degrees/watch-10-5.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "5724R-001",
+                "year": 2016,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "rolex-day-date-228396tbr",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "The day-date 40 in platinum, elevated with a diamond-set finish. a strong statement from Rolex without losing its classic silhouette. Reference 228396TBR · Year 2018. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-11.webp",
+                "/demos/6-degrees/watch-11-2.webp",
+                "/demos/6-degrees/watch-11-3.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "228396TBR",
+                "year": 2018,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-12",
+            "brand": "richard-mille",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Created for the world of endurance racing, the Richard Mille rm 029 le mans classic is a rare collector’s piece. limited to 150 examples. Year 2022.",
+            "images": [
+                "/demos/6-degrees/watch-12.webp",
+                "/demos/6-degrees/watch-12-2.webp",
+                "/demos/6-degrees/watch-12-3.webp",
+                "/demos/6-degrees/watch-12-4.webp",
+                "/demos/6-degrees/watch-12-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2022,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "rolex-watch-52506",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Rolex Watch. Reference 52506 · Year 2025. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-13.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "52506",
+                "year": 2025,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-15416cd-oo-1225cd-01",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "The Audemars Piguet royal oak double balance wheel openworked in bleu nuit nuage 50 puts its mechanics on full display. Reference 15416CD.OO.1225CD.01 · Year 2026. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-14.webp",
+                "/demos/6-degrees/watch-14-2.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "15416CD.OO.1225CD.01",
+                "year": 2026,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "f-p-journe-watch-item-15",
+            "brand": "f.p. journe",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Warm brown tones meet the restrained elegance of the F.P. Journe classique chronomètre souverain. a watch for those who appreciate precision and proportion. Year 2026. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-15.webp",
+                "/demos/6-degrees/watch-15-2.webp",
+                "/demos/6-degrees/watch-15-3.webp",
+                "/demos/6-degrees/watch-15-4.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2026,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "a-lange-sohne-watch-211-032",
+            "brand": "a. lange & söhne",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Nothing unnecessary. the A. Lange & Söhne saxonia thin is all about clean lines, balance and quiet refinement. Reference 211.032 · Year 2019.",
+            "images": [
+                "/demos/6-degrees/watch-16.webp",
+                "/demos/6-degrees/watch-16-2.webp",
+                "/demos/6-degrees/watch-16-3.webp",
+                "/demos/6-degrees/watch-16-4.webp",
+                "/demos/6-degrees/watch-16-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "211.032",
+                "year": 2019,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "vacheron-constantin-watch-82035-000p-b168",
+            "brand": "vacheron-constantin",
+            "model": "Watch",
+            "price": 99999,
+            "description": "The Vacheron Constantin historiques american 1921 is instantly recognisable for its angled dial and distinctive form. this example is crafted in platinum. Reference 82035/000P-B168 · Year 2019.",
+            "images": [
+                "/demos/6-degrees/watch-17.webp",
+                "/demos/6-degrees/watch-17-2.webp",
+                "/demos/6-degrees/watch-17-3.webp",
+                "/demos/6-degrees/watch-17-4.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "82035/000P-B168",
+                "year": 2019,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-67630ba-gg-1312ba-01",
+            "brand": "audemars piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "A compact interpretation of the royal oak, with the unmistakable octagonal case and integrated bracelet. Audemars piguet royal oak mini, quartz | ref. 67630ba.gg.1312ba.01 | 2025 | pre-owned, pristine condition. Reference 67630BA.GG.1312BA.01 · Year 2025 · Quartz movement · Integrated bracelet.",
+            "images": [
+                "/demos/6-degrees/watch-18.webp",
+                "/demos/6-degrees/watch-18-2.webp",
+                "/demos/6-degrees/watch-18-3.webp",
+                "/demos/6-degrees/watch-18-4.webp",
+                "/demos/6-degrees/watch-18-5.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "67630BA.GG.1312BA.01",
+                "year": 2025,
+                "movement": "Quartz",
+                "braceletMaterial": "Integrated bracelet",
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-offshore-26238bc-oo-2000bc-01",
+            "brand": "audemars-piguet",
+            "model": "Royal Oak Offshore “1017 Alyx 9sm”",
+            "price": 99999,
+            "description": "Audemars-Piguet Royal Oak Offshore. Reference 26238BC.OO.2000BC.01 · Year 2024. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-19.webp",
+                "/demos/6-degrees/watch-19-2.webp",
+                "/demos/6-degrees/watch-19-3.webp"
+            ],
+            "collection": "chronograph",
+            "details": {
+                "reference": "26238BC.OO.2000BC.01",
+                "year": 2024,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-20",
+            "brand": "richard-mille",
+            "model": "Watch “Sébastien Ogier”",
+            "price": 99999,
+            "description": "The Richard Mille rm 67-02 “Sébastien Ogier” pairs a lightweight sports-watch character with a vivid, high-contrast look. Year 2025. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-20.webp",
+                "/demos/6-degrees/watch-20-2.webp",
+                "/demos/6-degrees/watch-20-3.webp",
+                "/demos/6-degrees/watch-20-4.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2025,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "vacheron-constantin-watch-4520v-210a-b128",
+            "brand": "vacheron-constantin",
+            "model": "Watch",
+            "price": 99999,
+            "description": "A blue-dial Vacheron Constantin overseas with the clean, versatile design that makes the collection so recognisable. Reference 4520V/210A-B128 · Year 2025. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-21.webp",
+                "/demos/6-degrees/watch-21-2.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "reference": "4520V/210A-B128",
+                "year": 2025,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "audemars-piguet-royal-oak-26240ba-oo-1320ba-01",
+            "brand": "audemars piguet",
+            "model": "Royal Oak",
+            "price": 99999,
+            "description": "A bold royal oak in yellow gold, created in collaboration with 1017 alyx 9sm. Reference 26240BA.OO.1320BA.01 · Year 2023. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-22.webp",
+                "/demos/6-degrees/watch-22-2.webp",
+                "/demos/6-degrees/watch-22-3.webp",
+                "/demos/6-degrees/watch-22-4.webp",
+                "/demos/6-degrees/watch-22-5.webp",
+                "/demos/6-degrees/watch-22-6.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "26240BA.OO.1320BA.01",
+                "year": 2023,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "patek-philippe-aquanaut-5968a",
+            "brand": "patek-philippe",
+            "model": "Aquanaut",
+            "price": 99999,
+            "description": "Patek-Philippe Aquanaut. Reference 5968A · Year 2021. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-23.webp",
+                "/demos/6-degrees/watch-23-2.webp",
+                "/demos/6-degrees/watch-23-3.webp",
+                "/demos/6-degrees/watch-23-4.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "5968A",
+                "year": 2021,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "unbranded-watch-item-24",
+            "brand": "unbranded",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Follow 6 degrees lagos for curated timepieces.",
+            "images": [
+                "/demos/6-degrees/watch-24.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "patek-philippe-world-time-5930p-001",
+            "brand": "patek-philippe",
+            "model": "World Time",
+            "price": 99999,
+            "description": "A world-time complication wrapped in platinum. the Patek Philippe world time brings function and elegance together in one refined piece. Reference 5930P-001 · Year 2023. Unworn.",
+            "images": [
+                "/demos/6-degrees/watch-25.webp",
+                "/demos/6-degrees/watch-25-2.webp",
+                "/demos/6-degrees/watch-25-3.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "reference": "5930P-001",
+                "year": 2023,
+                "condition": "New"
+            }
+        },
+        {
+            "slug": "patek-philippe-nautilus-5712-1r-001",
+            "brand": "patek-philippe",
+            "model": "Nautilus",
+            "price": 99999,
+            "description": "The Patek Philippe nautilus moonphase combines the collection’s unmistakable profile with a sophisticated complication. Reference 5712/1R-001 · Year 2022.",
+            "images": [
+                "/demos/6-degrees/watch-26.webp",
+                "/demos/6-degrees/watch-26-2.webp",
+                "/demos/6-degrees/watch-26-3.webp"
+            ],
+            "collection": "sport",
+            "details": {
+                "reference": "5712/1R-001",
+                "year": 2022,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-27",
+            "brand": "richard-mille",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Technical in every sense. the Richard Mille rm 35-01 rafael nadal in black carbon tpt has a bold, lightweight sports-watch presence. Year 2015.",
+            "images": [
+                "/demos/6-degrees/watch-27.webp",
+                "/demos/6-degrees/watch-27-2.webp",
+                "/demos/6-degrees/watch-27-3.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2015,
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "richard-mille-watch-item-28",
+            "brand": "richard-mille",
+            "model": "Watch “Alexis Pinturault”",
+            "price": 99999,
+            "description": "Richard-Mille Watch. Year 2023.",
+            "images": [
+                "/demos/6-degrees/watch-28.webp",
+                "/demos/6-degrees/watch-28-2.webp",
+                "/demos/6-degrees/watch-28-3.webp",
+                "/demos/6-degrees/watch-28-4.webp",
+                "/demos/6-degrees/watch-28-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "year": 2023,
+                "condition": "Pre-Owned"
+            }
+        }
+    ]
+}
