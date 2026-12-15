@@ -16,7 +16,8 @@ const SITE_SEGMENTS = [
     // public/…
     "brands", "new", "previews", "spares", "uploads", "dev-uploads",
     // words that would look like part of the site
-    "demo", "demos", "home", "login", "logout", "signup", "account", "corlane", "orvella", "arvell",
+    "demo", "demos", "home", "login", "logout", "signup", "account", 
+    // "corlane", "orvella", "arvell",
 ];
 
 export const RESERVED_SLUGS: ReadonlySet<string> = new Set([...SITE_SEGMENTS, ...LOCALES]);
