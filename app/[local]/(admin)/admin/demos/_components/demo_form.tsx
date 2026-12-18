@@ -138,6 +138,7 @@ export default function DemoForm({ id, initial, is_new }: { id: string; initial:
 
         const parsed = demo_schema.safeParse(payload);
         if (!parsed.success) {
+            
             const next: Record<string, string> = {};
             for (const issue of parsed.error.issues) next[issue.path.join(".")] ??= issue.message;
             set_errors(next);

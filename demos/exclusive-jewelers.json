@@ -1,0 +1,296 @@
+{
+    "slug": "exclusive-jewelers",
+    "locale": "en",
+    "name": "Exclusive Jewelers",
+    "accent": "#d1ac6b",
+    "label": "Private demo · Prepared for Exclusive Jewelers · Payments in test mode",
+    "footer_note": "This page is a private demo prepared for Exclusive Jewelers. Payments are in test mode; no real payment is taken.",
+    "description": "Exclusive Jewelers: pre-owned luxury watches. Cartier, Rolex and Unbranded.",
+    "logo": {
+        "src": "/logo.svg",
+        "width": 300,
+        "height": 80
+    },
+    "logo_icon": {
+        "src": "/logo_simple.svg",
+        "width": 160,
+        "height": 170
+    },
+    "favicon": "/favicon.ico",
+    "hero": {
+        "title": "EXCLUSIVE JEWELERS",
+        "subtitle": "Pre-owned luxury watches",
+        "poster": "/custom_banner.webp",
+        "desktop_image": "/custom_banner.webp"
+    },
+    "new_arrivals": {
+        "heading": "New Arrivals",
+        "subtext": "The latest watches to join our collection."
+    },
+    "brands_subtext": "Our selection from the world's leading watchmakers.",
+    "collections": {
+        "heading": "Collections",
+        "subtext": "Explore our watches by collection.",
+        "items": [
+            {
+                "key": "classic",
+                "name": "Classic",
+                "image": "/demos/exclusive-jewelers/watch-1.webp"
+            },
+            {
+                "key": "gmt",
+                "name": "GMT",
+                "image": "/demos/exclusive-jewelers/watch-2.webp"
+            },
+            {
+                "key": "diver",
+                "name": "Diver",
+                "image": "/demos/exclusive-jewelers/watch-7.webp"
+            },
+            {
+                "key": "sport",
+                "name": "Sport",
+                "image": "/demos/exclusive-jewelers/watch-9.webp"
+            }
+        ]
+    },
+    "trade_image": "/custom_banner2.webp",
+    "banner": {
+        "light": "/demos/exclusive-jewelers/banner-light.jpg",
+        "dark": "/demos/exclusive-jewelers/banner-dark.jpg"
+    },
+    "store": {
+        "address": {
+            "street": "",
+            "postcode": "",
+            "city": "",
+            "country": ""
+        },
+        "opening_hours": {
+            "monday": "11:00 – 20:00",
+            "tuesday": "11:00 – 20:00",
+            "wednesday": "11:00 – 20:00",
+            "thursday": "11:00 – 20:00",
+            "friday": "11:00 – 20:00",
+            "saturday": "11:00 – 20:00",
+            "sunday": ""
+        },
+        "about": "Exclusive Jewelers is a dealer of pre-owned luxury watches. Every watch is inspected before it is offered: authenticity, movement and condition are checked one by one, and most come as full sets with box and papers.\n\nWe specialise in Cartier, Rolex and Unbranded, and we can help you find a specific model."
+    },
+    "pieces": [
+        {
+            "slug": "cartier-tank-item-1",
+            "brand": "cartier",
+            "model": "Tank",
+            "price": 99999,
+            "description": "The photo shows a rectangular dress watch with a white roman-numeral dial and a gold-tone bracelet. the seller identifies it as a Cartier Tank louis, but the dial signature and exact reference are too small to verify from this single image. Confirm the case reference, serial number, hallmarks and supporting paperwork before describing the watch as a specific Tank louis reference or claiming solid-gold construction.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-1.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        {
+            "slug": "rolex-gmt-master-ii-item-2",
+            "brand": "rolex",
+            "model": "GMT-Master II “Pepsi”",
+            "price": 99999,
+            "description": "Rolex GMT-Master II. Jubilee bracelet. Includes the papers.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-2.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "braceletMaterial": "Jubilee bracelet",
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-3",
+            "brand": "rolex",
+            "model": "Datejust",
+            "price": 99999,
+            "description": "The Rolex branding, date display and diamond-style hour markers are visible. case size, reference, diamond specifications and bracelet originality should be confirmed before purchase.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-3.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+        
+        {
+            "slug": "cartier-tank-item-5",
+            "brand": "cartier",
+            "model": "Tank",
+            "price": 99999,
+            "description": "The Cartier name is visible on the dial. the seller identifies it as a Tank louis and states that box and papers are included; confirm the exact reference, metal hallmarks and included documents before purchase. Includes the box and papers.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-5.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "box": true,
+                "papers": true
+            }
+        },
+        {
+            "slug": "rolex-gmt-master-16753",
+            "brand": "rolex",
+            "model": "GMT-Master",
+            "price": 99999,
+            "description": "The Rolex crown is visible on the clasp, but the watch head and dial are not shown. the exact model, bezel configuration and reference therefore cannot be identified from this photo. the seller’s earlier gmt-master/16753 description should only be used after matching it to full watch and caseback photographs. Reference 16753.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-6.webp"
+            ],
+            "collection": "gmt",
+            "details": {
+                "reference": "16753",
+                "condition": "Pre-Owned"
+            }
+        },
+        {
+            "slug": "rolex-submariner-item-7",
+            "brand": "rolex",
+            "model": "Submariner",
+            "price": 99999,
+            "description": "Rolex Submariner. Green dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-7.webp"
+            ],
+            "collection": "diver",
+            "dial": "Green",
+            "details": {
+                "dial": "Green"
+            }
+        },
+        {
+            "slug": "rolex-day-date-item-8",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. President bracelet.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-8.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "braceletMaterial": "President bracelet"
+            }
+        },
+        {
+            "slug": "rolex-land-dweller-item-9",
+            "brand": "rolex",
+            "model": "Land-Dweller",
+            "price": 99999,
+            "description": "Land-dweller” is printed on the dial. the case and bracelet appear silver-toned in the supplied photo, so an Everose-gold description is not supported by this image. confirm the exact metal, reference and size from the serial/reference and paperwork. White dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-9.webp"
+            ],
+            "collection": "sport",
+            "dial": "White",
+            "details": {
+                "dial": "White"
+            }
+        },
+        {
+            "slug": "rolex-cellini-item-10",
+            "brand": "rolex",
+            "model": "Cellini",
+            "price": 99999,
+            "description": "Rolex Cellini. White Gold case · Black dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-10.webp"
+            ],
+            "collection": "classic",
+            "dial": "Black",
+            "details": {
+                "caseMaterial": "White Gold",
+                "dial": "Black"
+            }
+        },
+        {
+            "slug": "rolex-datejust-item-11",
+            "brand": "rolex",
+            "model": "Datejust “Chrome Hearts-Style”",
+            "price": 99999,
+            "description": "The Rolex Datejust branding is visible. the decorative bracelet appears custom or aftermarket; the “Chrome Hearts-Style” description refers to its look only and does not imply an official Rolex and chrome hearts collaboration. Grey dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-11.webp"
+            ],
+            "collection": "classic",
+            "dial": "Grey",
+            "details": {
+                "dial": "Grey"
+            }
+        },
+        {
+            "slug": "rolex-cellini-item-12",
+            "brand": "rolex",
+            "model": "Cellini",
+            "price": 99999,
+            "description": "The Rolex and cellini names are visible on the dial. confirm the exact reference, case and bracelet metal, movement condition and service history before purchase. Champagne dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-12.webp"
+            ],
+            "collection": "classic",
+            "dial": "Champagne",
+            "details": {
+                "dial": "Champagne"
+            }
+        },
+       
+        {
+            "slug": "rolex-watch-item-14",
+            "brand": "rolex",
+            "model": "Watch",
+            "price": 99999,
+            "description": "Vintage Rolex, Cartier & Patek Philippe watch selection - mixed collection. The photos show a group of vintage dress watches with readable Rolex, Cartier and Patek Philippe dial signatures, including Rolex precision, Cartier and Patek Philippe genève examples. some additional watches in the group do not have sufficiently legible maker text in the supplied photos, so they are not individually assigned a brand. do not assume every watch in the group is one of the named brands. request separate dial, caseback and movement photos for each piece before listing individual models or references.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-14.webp",
+                "/demos/exclusive-jewelers/watch-14-2.webp",
+                "/demos/exclusive-jewelers/watch-14-3.webp",
+                "/demos/exclusive-jewelers/watch-14-4.webp"
+            ],
+            "collection": "classic",
+            "details": {}
+        },
+
+        {
+            "slug": "rolex-datejust-item-16",
+            "brand": "rolex",
+            "model": "Datejust 28",
+            "price": 99999,
+            "description": "Both watches are shown with two-tone Jubilee-style bracelets. the seller lists sizes of 28 mm and 31 mm; confirm which size belongs to each watch, along with the references and availability. 28 mm case · Jubilee bracelet.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-16.webp",
+                "/demos/exclusive-jewelers/watch-16-2.webp",
+                "/demos/exclusive-jewelers/watch-16-3.webp",
+                "/demos/exclusive-jewelers/watch-16-4.webp",
+                "/demos/exclusive-jewelers/watch-16-5.webp",
+                "/demos/exclusive-jewelers/watch-16-6.webp",
+                "/demos/exclusive-jewelers/watch-16-7.webp"
+            ],
+            "collection": "classic",
+            "details": {
+                "caseDiameterMm": 28,
+                "braceletMaterial": "Jubilee bracelet"
+            }
+        },
+       
+        {
+            "slug": "rolex-day-date-item-19",
+            "brand": "rolex",
+            "model": "Day-Date",
+            "price": 99999,
+            "description": "Rolex Day-Date. Yellow dial.",
+            "images": [
+                "/demos/exclusive-jewelers/watch-19.webp"
+            ],
+            "collection": "classic",
+            "dial": "Yellow",
+            "details": {
+                "dial": "Yellow"
+            }
+        }
+    ]
+}
