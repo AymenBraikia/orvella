@@ -85,7 +85,6 @@
             "price": 99999,
             "description": "ดีไซน์ day-date พร้อมช่องแสดงวันและวันที่ ขอบตัวเรือนแบบร่อง และสาย president ตามภาพ. ผู้ขายระบุขนาด 40 มม. ปี 2020 และ full set กรุณาตรวจสอบ reference, serial number, วัสดุตัวเรือน และอุปกรณ์ให้ตรงกับเอกสารก่อนซื้อ รายละเอียดเหล่านี้ไม่สามารถยืนยันได้จากภาพเพียงอย่างเดียว. Green dial · President bracelet. Includes the box and papers.",
             "images": [
-                "/demos/sw-watch/watch-1.webp",
                 "/demos/sw-watch/watch-1-2.webp",
                 "/demos/sw-watch/watch-1-3.webp",
                 "/demos/sw-watch/watch-1-4.webp",
@@ -110,7 +109,6 @@
             "price": 99999,
             "description": "รายละเอียดที่เห็นได้จากภาพคือช่องวันที่พร้อมเลนส์ cyclops และข้อความ “Swiss-T<25” บริเวณตําแหน่ง 6 นาฬิกา. ผู้ขายระบุ reference 16610 และขนาด 40 มม. ควรตรวจสอบเลข reference และ serial number จากตัวเรือน รวมถึงสภาพของหน้าปัด เข็ม bezel และกลไกก่อนซื้อ. Reference 16610 · Black dial.",
             "images": [
-                "/demos/sw-watch/watch-2.webp",
                 "/demos/sw-watch/watch-2-2.webp",
                 "/demos/sw-watch/watch-2-3.webp",
                 "/demos/sw-watch/watch-2-4.webp",
@@ -132,15 +130,7 @@
             "model": "World Time",
             "price": 99999,
             "description": "หน้าปัดสีอ่อนพร้อมหน้าปัดย่อย chronograph และวงแสดงเวลาเมืองต่าง ๆ ตัวเรือนโทน rose gold พร้อมสายหนังสีน้ําตาลตามภาพ. ผู้ขายระบุขนาด 46 มม. และแจ้งว่ามีกล่อง เอกสาร และประกัน กรุณาตรวจสอบ reference วัสดุตัวเรือน และเอกสารประกันก่อนซื้อ.",
-            "images": [
-                "/demos/sw-watch/watch-3.webp",
-                "/demos/sw-watch/watch-3-2.webp",
-                "/demos/sw-watch/watch-3-3.webp",
-                "/demos/sw-watch/watch-3-4.webp",
-                "/demos/sw-watch/watch-3-5.webp",
-                "/demos/sw-watch/watch-3-6.webp",
-                "/demos/sw-watch/watch-3-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-3-2.webp", "/demos/sw-watch/watch-3-3.webp", "/demos/sw-watch/watch-3-4.webp", "/demos/sw-watch/watch-3-5.webp", "/demos/sw-watch/watch-3-6.webp", "/demos/sw-watch/watch-3-7.webp"],
             "collection": "chronograph",
             "details": {}
         },
@@ -151,7 +141,6 @@
             "price": 99999,
             "description": "หน้าปัดสีเขียวลายธรรมชาติ พร้อมกรอบและตัวเรือนทรงสี่เหลี่ยมประดับเพชร สายหนังสีดําตามภาพ ชื่อ Delaneau อ่านได้บนหน้าปัด. ผู้ขายระบุว่าหน้าปัดเป็น nephrite jade ขนาด 24 × 36 มม. และเพชรประดับมีน้ําหนักรวม 0.46 ct กรุณาขอเอกสารอัญมณีและเอกสารรับประกันเพื่อยืนยันชนิดหินและรายละเอียดเพชร. Green dial.",
             "images": [
-                "/demos/sw-watch/watch-5.webp",
                 "/demos/sw-watch/watch-5-2.webp",
                 "/demos/sw-watch/watch-5-3.webp",
                 "/demos/sw-watch/watch-5-4.webp",
@@ -180,15 +169,7 @@
             "model": "Aquanaut",
             "price": 99999,
             "description": "ภาพแสดงตัวเรือนทรง cushion พร้อมหน้าปัดสีขาว เลขโรมันสีทอง ช่องวันที่ และสายหนังสีน้ําตาล ชื่อ Patek Philippe genève ปรากฏบนหน้าปัด. Reference 5060SJ.",
-            "images": [
-                "/demos/sw-watch/watch-6.webp",
-                "/demos/sw-watch/watch-6-2.webp",
-                "/demos/sw-watch/watch-6-3.webp",
-                "/demos/sw-watch/watch-6-4.webp",
-                "/demos/sw-watch/watch-6-5.webp",
-                "/demos/sw-watch/watch-6-6.webp",
-                "/demos/sw-watch/watch-6-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-6-2.webp", "/demos/sw-watch/watch-6-3.webp", "/demos/sw-watch/watch-6-4.webp", "/demos/sw-watch/watch-6-5.webp", "/demos/sw-watch/watch-6-6.webp", "/demos/sw-watch/watch-6-7.webp"],
             "collection": "sport",
             "details": {
                 "reference": "5060SJ"
@@ -211,7 +192,6 @@
             "price": 99999,
             "description": "หน้าปัดสีเงินพร้อมเข็มวินาทีสีแดง ขอบ bezel แพลทินัมแบบหมุนได้ และสาย Oyster ตามภาพ รุ่น rolesium ใช้การผสมผสานระหว่างสเตนเลสสตีลและแพลทินัมตามข้อมูลรุ่นที่ผู้ขายระบุ. ผู้ขายแจ้งว่ามีกล่องและเอกสารครบชุด และตัวเรือนไม่ผ่านการขัดเงา (unpolished) กรุณาตรวจสอบ reference, serial number, เอกสาร และสภาพพื้นผิวจริงก่อนซื้อ.",
             "images": [
-                "/demos/sw-watch/watch-8.webp",
                 "/demos/sw-watch/watch-8-2.webp",
                 "/demos/sw-watch/watch-8-3.webp",
                 "/demos/sw-watch/watch-8-4.webp",
@@ -229,15 +209,7 @@
             "model": "Datejust",
             "price": 99999,
             "description": "ตัวเรือนและสายแบบ two-tone พร้อมขอบ fluted bezel หน้าปัดสีทอง ช่องวันที่ และหลักชั่วโมงประดับตามภาพ. ผู้ขายระบุ reference 69173 และขนาด 26 มม. พร้อมแจ้งว่าไม่มีเอกสาร กรุณาตรวจสอบ reference, serial number, วัสดุ และสภาพของหน้าปัดกับสายก่อนซื้อ. Reference 69173 · Gold dial.",
-            "images": [
-                "/demos/sw-watch/watch-9.webp",
-                "/demos/sw-watch/watch-9-2.webp",
-                "/demos/sw-watch/watch-9-3.webp",
-                "/demos/sw-watch/watch-9-4.webp",
-                "/demos/sw-watch/watch-9-5.webp",
-                "/demos/sw-watch/watch-9-6.webp",
-                "/demos/sw-watch/watch-9-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-9-2.webp", "/demos/sw-watch/watch-9-3.webp", "/demos/sw-watch/watch-9-4.webp", "/demos/sw-watch/watch-9-5.webp", "/demos/sw-watch/watch-9-6.webp", "/demos/sw-watch/watch-9-7.webp"],
             "collection": "classic",
             "dial": "Gold",
             "details": {
@@ -251,15 +223,7 @@
             "model": "Datejust",
             "price": 99999,
             "description": "ผู้ขายระบุขนาด 31 มม. และเรียกรุ่นนี้ว่า Datejust tridor กรุณาตรวจสอบ reference และวัสดุของแต่ละส่วนจากตัวเรือนและเอกสารก่อนซื้อ เนื่องจากภาพไม่สามารถยืนยันส่วนผสมโลหะได้.",
-            "images": [
-                "/demos/sw-watch/watch-10.webp",
-                "/demos/sw-watch/watch-10-2.webp",
-                "/demos/sw-watch/watch-10-3.webp",
-                "/demos/sw-watch/watch-10-4.webp",
-                "/demos/sw-watch/watch-10-5.webp",
-                "/demos/sw-watch/watch-10-6.webp",
-                "/demos/sw-watch/watch-10-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-10-2.webp", "/demos/sw-watch/watch-10-3.webp", "/demos/sw-watch/watch-10-4.webp", "/demos/sw-watch/watch-10-5.webp", "/demos/sw-watch/watch-10-6.webp", "/demos/sw-watch/watch-10-7.webp"],
             "collection": "classic",
             "details": {}
         },
@@ -281,15 +245,7 @@
             "model": "Royal Oak",
             "price": 99999,
             "description": "ผู้ขายระบุขนาด 33 มม. ระบบ quartz และแจ้งว่าเพชรเป็นงานประดับจากโรงงาน กรุณาตรวจสอบ reference เอกสาร และรายละเอียดเพชรเพื่อยืนยันก่อนซื้อ. Quartz movement · Audemars Piguet Royal Oak - Diamond bezel.",
-            "images": [
-                "/demos/sw-watch/watch-12.webp",
-                "/demos/sw-watch/watch-12-2.webp",
-                "/demos/sw-watch/watch-12-3.webp",
-                "/demos/sw-watch/watch-12-4.webp",
-                "/demos/sw-watch/watch-12-5.webp",
-                "/demos/sw-watch/watch-12-6.webp",
-                "/demos/sw-watch/watch-12-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-12-2.webp", "/demos/sw-watch/watch-12-3.webp", "/demos/sw-watch/watch-12-4.webp", "/demos/sw-watch/watch-12-5.webp", "/demos/sw-watch/watch-12-6.webp", "/demos/sw-watch/watch-12-7.webp"],
             "collection": "sport",
             "details": {
                 "movement": "Quartz",
@@ -302,15 +258,7 @@
             "model": "Tank",
             "price": 99999,
             "description": "ตัวเรือนทรงสี่เหลี่ยมผืนผ้า หน้าปัดสีเงิน เลขโรมัน และสายโลหะเข้าชุดตามภาพ ชื่อ Cartier ปรากฏบนหน้าปัด. ผู้ขายระบุขนาด 20 × 25 มม. และระบบ quartz พร้อมแจ้งว่าไม่มีกล่องหรือใบรับประกัน กรุณาตรวจสอบ reference สภาพตัวเรือน และการทํางานก่อนซื้อ. Quartz movement.",
-            "images": [
-                "/demos/sw-watch/watch-13.webp",
-                "/demos/sw-watch/watch-13-2.webp",
-                "/demos/sw-watch/watch-13-3.webp",
-                "/demos/sw-watch/watch-13-4.webp",
-                "/demos/sw-watch/watch-13-5.webp",
-                "/demos/sw-watch/watch-13-6.webp",
-                "/demos/sw-watch/watch-13-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-13-2.webp", "/demos/sw-watch/watch-13-3.webp", "/demos/sw-watch/watch-13-4.webp", "/demos/sw-watch/watch-13-5.webp", "/demos/sw-watch/watch-13-6.webp", "/demos/sw-watch/watch-13-7.webp"],
             "collection": "classic",
             "details": {
                 "movement": "Quartz"
@@ -322,15 +270,7 @@
             "model": "Watch",
             "price": 99999,
             "description": "หน้าปัดสีน้ําเงิน ตัวเรือนโทน yellow gold และทรง ellipse ตามภาพ ชื่อ Patek Philippe ปรากฏบนหน้าปัด. ผู้ขายระบุว่าเป็นตัวเรือน yellow gold 18k ขนาด 27 × 32 มม. ระบบไขลาน และติดตั้งสาย/กําไล aftermarket ภายหลัง พร้อมแจ้งว่าไม่มีใบรับประกันและกล่อง กรุณาตรวจสอบ reference วัสดุ และความเป็นของแท้ของชิ้นส่วนก่อนซื้อ. Blue dial.",
-            "images": [
-                "/demos/sw-watch/watch-14.webp",
-                "/demos/sw-watch/watch-14-2.webp",
-                "/demos/sw-watch/watch-14-3.webp",
-                "/demos/sw-watch/watch-14-4.webp",
-                "/demos/sw-watch/watch-14-5.webp",
-                "/demos/sw-watch/watch-14-6.webp",
-                "/demos/sw-watch/watch-14-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-14-2.webp", "/demos/sw-watch/watch-14-3.webp", "/demos/sw-watch/watch-14-4.webp", "/demos/sw-watch/watch-14-5.webp", "/demos/sw-watch/watch-14-6.webp", "/demos/sw-watch/watch-14-7.webp"],
             "collection": "classic",
             "dial": "Blue",
             "details": {
@@ -344,7 +284,6 @@
             "price": 99999,
             "description": "Patek philippe chronograph - white-gold tone. หน้าปัด chronograph พร้อมหน้าปัดย่อยสองวงและ tachymeter scale ตัวเรือนโทน white gold พร้อมสายหนังสีดําตามภาพ. ผู้ขายระบุขนาด 42 มม. ระบบไขลาน ปี 2005 และมีกล่องกับเอกสารครบชุด รวมถึงระบุ calibre ch 27-70 กรุณาตรวจสอบ reference, serial number, กลไก และเอกสารประกอบก่อนซื้อ. Automatic movement.",
             "images": [
-                "/demos/sw-watch/watch-15.webp",
                 "/demos/sw-watch/watch-15-2.webp",
                 "/demos/sw-watch/watch-15-3.webp",
                 "/demos/sw-watch/watch-15-4.webp",
@@ -365,7 +304,6 @@
             "price": 99999,
             "description": "ตัวเรือนทรงรีโทน rose gold หน้าปัดสีน้ําเงินพร้อมหน้าปัดย่อย chronograph และสายหนังตามภาพ. ผู้ขายระบุว่าเป็นตัวเรือน rose gold 18k ขนาด 47 มม. ระบบ automatic มีกล่องและเอกสารครบชุด และไม่ผ่านการขัดเงา (unpolished) กรุณาตรวจสอบเอกสารและสภาพจริงก่อนซื้อ. Automatic movement.",
             "images": [
-                "/demos/sw-watch/watch-16.webp",
                 "/demos/sw-watch/watch-16-2.webp",
                 "/demos/sw-watch/watch-16-3.webp",
                 "/demos/sw-watch/watch-16-4.webp",
@@ -385,15 +323,7 @@
             "model": "Portugieser Perpetual Calendar",
             "price": 99999,
             "description": "หน้าปัดสีอ่อนพร้อมหน้าปัดย่อยแสดงข้อมูลปฏิทินและ moonphase ตัวเรือนโทน rose gold พร้อมสายหนังสีน้ําตาลตามภาพ. ผู้ขายระบุว่าเป็นตัวเรือน rose gold 18k ขนาด 44 มม. ระบบ automatic in-house movement และมีกล่องกับเอกสารครบชุด กรุณาตรวจสอบ reference, serial number, การทํางานของปฏิทิน และประวัติบริการก่อนซื้อ. Automatic movement.",
-            "images": [
-                "/demos/sw-watch/watch-17.webp",
-                "/demos/sw-watch/watch-17-2.webp",
-                "/demos/sw-watch/watch-17-3.webp",
-                "/demos/sw-watch/watch-17-4.webp",
-                "/demos/sw-watch/watch-17-5.webp",
-                "/demos/sw-watch/watch-17-6.webp",
-                "/demos/sw-watch/watch-17-7.webp"
-            ],
+            "images": ["/demos/sw-watch/watch-17-2.webp", "/demos/sw-watch/watch-17-3.webp", "/demos/sw-watch/watch-17-4.webp", "/demos/sw-watch/watch-17-5.webp", "/demos/sw-watch/watch-17-6.webp", "/demos/sw-watch/watch-17-7.webp"],
             "collection": "classic",
             "details": {
                 "movement": "Automatic"
